@@ -27,7 +27,7 @@
   "packageManager": "yarn@4.16.0",
   "dependencies": {
     "@actions/core": "^3.0.1",
-    "ioredis": "^5.11.1",
+    "ioredis": "^6.0.0",
     "kafkajs": "^2.2.4",
     "mongodb": "^7.2.0",
     "nats": "^2.29.3",
