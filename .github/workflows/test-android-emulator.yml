@@ -21,6 +21,7 @@ jobs:
           - 5555:5555
         options: >-
           --device /dev/kvm
+          --health-start-period 300s
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v7
@@ -72,6 +73,7 @@ jobs:
           - 5555:5555
         options: >-
           --device /dev/kvm
+          --health-start-period 300s
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v7
