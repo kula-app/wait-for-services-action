@@ -139,49 +139,37 @@ run_with_timeout() {
 # ---------------------------------------------------------------------------
 
 resolve_runtime() {
-  local runtimes_json
+  local runtimes_json devices_json runtime
   runtimes_json=$(xcrun simctl list runtimes -j 2>/dev/null)
+  devices_json=$(xcrun simctl list devices available -j 2>/dev/null)
 
-  if [ -n "$OS_VERSION" ]; then
-    local runtime
-    runtime=$(echo "$runtimes_json" | jq -r --arg p "$PLATFORM" --arg v "$OS_VERSION" '
-      [.runtimes[]
-        | select(.isAvailable == true)
-        | select(
-            .platform == $p
-            or ($p == "visionOS" and .platform == "xrOS")
-            or ($p == "xrOS" and .platform == "visionOS")
-          )
-        | select(.version == $v or (.version | startswith($v + ".")))
-      ] | sort_by(.version) | last // empty
-    ')
+  runtime=$(echo "$runtimes_json" | jq -r \
+    --arg p "$PLATFORM" --arg v "$OS_VERSION" --arg device "$DEVICE" \
+    --argjson devices "$devices_json" '
+    [.runtimes[]
+      | select(.isAvailable == true)
+      | select(
+          .platform == $p
+          or ($p == "visionOS" and .platform == "xrOS")
+          or ($p == "xrOS" and .platform == "visionOS")
+        )
+      | select($v == "" or .version == $v or (.version | startswith($v + ".")))
+    ] | sort_by(.version) as $runtimes
+    | [$runtimes[]
+        | . as $runtime
+        | select(any($devices.devices[$runtime.identifier][]?; .name == $device))
+      ]
+    # Retain a runtime when the model is missing so device resolution reports
+    # the error without triggering the runtime-recovery path.
+    | last // $runtimes[-1] // empty
+  ')
 
-    if [ -z "$runtime" ] || [ "$runtime" = "null" ]; then
-      return 1
-    fi
-
-    RESOLVED_RUNTIME_VERSION=$(echo "$runtime" | jq -r '.version')
-    RESOLVED_RUNTIME_ID=$(echo "$runtime" | jq -r '.identifier')
-  else
-    local runtime
-    runtime=$(echo "$runtimes_json" | jq -r --arg p "$PLATFORM" '
-      [.runtimes[]
-        | select(.isAvailable == true)
-        | select(
-            .platform == $p
-            or ($p == "visionOS" and .platform == "xrOS")
-            or ($p == "xrOS" and .platform == "visionOS")
-          )
-      ] | sort_by(.version) | last // empty
-    ')
-
-    if [ -z "$runtime" ] || [ "$runtime" = "null" ]; then
-      return 1
-    fi
-
-    RESOLVED_RUNTIME_VERSION=$(echo "$runtime" | jq -r '.version')
-    RESOLVED_RUNTIME_ID=$(echo "$runtime" | jq -r '.identifier')
+  if [ -z "$runtime" ] || [ "$runtime" = "null" ]; then
+    return 1
   fi
+
+  RESOLVED_RUNTIME_VERSION=$(echo "$runtime" | jq -r '.version')
+  RESOLVED_RUNTIME_ID=$(echo "$runtime" | jq -r '.identifier')
 
   return 0
 }
