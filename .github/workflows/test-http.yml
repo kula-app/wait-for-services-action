@@ -19,7 +19,7 @@ jobs:
         image: ghcr.io/mccutchen/go-httpbin:2.23.0
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Patch action.yml
         run: |
@@ -43,7 +43,7 @@ jobs:
         image: ghcr.io/mccutchen/go-httpbin:2.23.0
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Patch action.yml
         run: |
@@ -67,7 +67,7 @@ jobs:
         image: ghcr.io/mccutchen/go-httpbin:2.23.0
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Patch action.yml
         run: |
@@ -94,7 +94,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Start HTTP test server
         run: node .github/scripts/http-test-server.mjs > http-test-server.log 2>&1 &
@@ -115,7 +115,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Start HTTP test server
         run: node .github/scripts/http-test-server.mjs > http-test-server.log 2>&1 &
@@ -136,7 +136,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Start HTTP test server
         run: node .github/scripts/http-test-server.mjs > http-test-server.log 2>&1 &
