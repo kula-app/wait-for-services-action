@@ -6,7 +6,11 @@ var __getOwnPropNames = Object.getOwnPropertyNames;
 var __getProtoOf = Object.getPrototypeOf;
 var __hasOwnProp = Object.prototype.hasOwnProperty;
 var __commonJS = (cb, mod) => function __require() {
-  return mod || (0, cb[__getOwnPropNames(cb)[0]])((mod = { exports: {} }).exports, mod), mod.exports;
+  try {
+    return mod || (0, cb[__getOwnPropNames(cb)[0]])((mod = { exports: {} }).exports, mod), mod.exports;
+  } catch (e) {
+    throw mod = 0, e;
+  }
 };
 var __copyProps = (to, from, except, desc) => {
   if (from && typeof from === "object" || typeof from === "function") {
@@ -266,71 +270,71 @@ var require_tunnel2 = __commonJS({
 var require_symbols = __commonJS({
   "node_modules/undici/lib/core/symbols.js"(exports2, module2) {
     module2.exports = {
-      kClose: Symbol("close"),
-      kDestroy: Symbol("destroy"),
-      kDispatch: Symbol("dispatch"),
-      kUrl: Symbol("url"),
-      kWriting: Symbol("writing"),
-      kResuming: Symbol("resuming"),
-      kQueue: Symbol("queue"),
-      kConnect: Symbol("connect"),
-      kConnecting: Symbol("connecting"),
-      kKeepAliveDefaultTimeout: Symbol("default keep alive timeout"),
-      kKeepAliveMaxTimeout: Symbol("max keep alive timeout"),
-      kKeepAliveTimeoutThreshold: Symbol("keep alive timeout threshold"),
-      kKeepAliveTimeoutValue: Symbol("keep alive timeout"),
-      kKeepAlive: Symbol("keep alive"),
-      kHeadersTimeout: Symbol("headers timeout"),
-      kBodyTimeout: Symbol("body timeout"),
-      kServerName: Symbol("server name"),
-      kLocalAddress: Symbol("local address"),
-      kHost: Symbol("host"),
-      kNoRef: Symbol("no ref"),
-      kBodyUsed: Symbol("used"),
-      kBody: Symbol("abstracted request body"),
-      kRunning: Symbol("running"),
-      kBlocking: Symbol("blocking"),
-      kPending: Symbol("pending"),
-      kSize: Symbol("size"),
-      kBusy: Symbol("busy"),
-      kQueued: Symbol("queued"),
-      kFree: Symbol("free"),
-      kConnected: Symbol("connected"),
-      kClosed: Symbol("closed"),
-      kNeedDrain: Symbol("need drain"),
-      kReset: Symbol("reset"),
-      kDestroyed: Symbol.for("nodejs.stream.destroyed"),
-      kResume: Symbol("resume"),
-      kOnError: Symbol("on error"),
-      kMaxHeadersSize: Symbol("max headers size"),
-      kRunningIdx: Symbol("running index"),
-      kPendingIdx: Symbol("pending index"),
-      kError: Symbol("error"),
-      kClients: Symbol("clients"),
-      kClient: Symbol("client"),
-      kParser: Symbol("parser"),
-      kOnDestroyed: Symbol("destroy callbacks"),
-      kPipelining: Symbol("pipelining"),
-      kSocket: Symbol("socket"),
-      kHostHeader: Symbol("host header"),
-      kConnector: Symbol("connector"),
-      kStrictContentLength: Symbol("strict content length"),
-      kMaxRedirections: Symbol("maxRedirections"),
-      kMaxRequests: Symbol("maxRequestsPerClient"),
-      kProxy: Symbol("proxy agent options"),
-      kCounter: Symbol("socket request counter"),
-      kInterceptors: Symbol("dispatch interceptors"),
-      kMaxResponseSize: Symbol("max response size"),
-      kHTTP2Session: Symbol("http2Session"),
-      kHTTP2SessionState: Symbol("http2Session state"),
-      kRetryHandlerDefaultRetry: Symbol("retry agent default retry"),
-      kConstruct: Symbol("constructable"),
-      kListeners: Symbol("listeners"),
-      kHTTPContext: Symbol("http context"),
-      kMaxConcurrentStreams: Symbol("max concurrent streams"),
-      kNoProxyAgent: Symbol("no proxy agent"),
-      kHttpProxyAgent: Symbol("http proxy agent"),
-      kHttpsProxyAgent: Symbol("https proxy agent")
+      kClose: /* @__PURE__ */ Symbol("close"),
+      kDestroy: /* @__PURE__ */ Symbol("destroy"),
+      kDispatch: /* @__PURE__ */ Symbol("dispatch"),
+      kUrl: /* @__PURE__ */ Symbol("url"),
+      kWriting: /* @__PURE__ */ Symbol("writing"),
+      kResuming: /* @__PURE__ */ Symbol("resuming"),
+      kQueue: /* @__PURE__ */ Symbol("queue"),
+      kConnect: /* @__PURE__ */ Symbol("connect"),
+      kConnecting: /* @__PURE__ */ Symbol("connecting"),
+      kKeepAliveDefaultTimeout: /* @__PURE__ */ Symbol("default keep alive timeout"),
+      kKeepAliveMaxTimeout: /* @__PURE__ */ Symbol("max keep alive timeout"),
+      kKeepAliveTimeoutThreshold: /* @__PURE__ */ Symbol("keep alive timeout threshold"),
+      kKeepAliveTimeoutValue: /* @__PURE__ */ Symbol("keep alive timeout"),
+      kKeepAlive: /* @__PURE__ */ Symbol("keep alive"),
+      kHeadersTimeout: /* @__PURE__ */ Symbol("headers timeout"),
+      kBodyTimeout: /* @__PURE__ */ Symbol("body timeout"),
+      kServerName: /* @__PURE__ */ Symbol("server name"),
+      kLocalAddress: /* @__PURE__ */ Symbol("local address"),
+      kHost: /* @__PURE__ */ Symbol("host"),
+      kNoRef: /* @__PURE__ */ Symbol("no ref"),
+      kBodyUsed: /* @__PURE__ */ Symbol("used"),
+      kBody: /* @__PURE__ */ Symbol("abstracted request body"),
+      kRunning: /* @__PURE__ */ Symbol("running"),
+      kBlocking: /* @__PURE__ */ Symbol("blocking"),
+      kPending: /* @__PURE__ */ Symbol("pending"),
+      kSize: /* @__PURE__ */ Symbol("size"),
+      kBusy: /* @__PURE__ */ Symbol("busy"),
+      kQueued: /* @__PURE__ */ Symbol("queued"),
+      kFree: /* @__PURE__ */ Symbol("free"),
+      kConnected: /* @__PURE__ */ Symbol("connected"),
+      kClosed: /* @__PURE__ */ Symbol("closed"),
+      kNeedDrain: /* @__PURE__ */ Symbol("need drain"),
+      kReset: /* @__PURE__ */ Symbol("reset"),
+      kDestroyed: /* @__PURE__ */ Symbol.for("nodejs.stream.destroyed"),
+      kResume: /* @__PURE__ */ Symbol("resume"),
+      kOnError: /* @__PURE__ */ Symbol("on error"),
+      kMaxHeadersSize: /* @__PURE__ */ Symbol("max headers size"),
+      kRunningIdx: /* @__PURE__ */ Symbol("running index"),
+      kPendingIdx: /* @__PURE__ */ Symbol("pending index"),
+      kError: /* @__PURE__ */ Symbol("error"),
+      kClients: /* @__PURE__ */ Symbol("clients"),
+      kClient: /* @__PURE__ */ Symbol("client"),
+      kParser: /* @__PURE__ */ Symbol("parser"),
+      kOnDestroyed: /* @__PURE__ */ Symbol("destroy callbacks"),
+      kPipelining: /* @__PURE__ */ Symbol("pipelining"),
+      kSocket: /* @__PURE__ */ Symbol("socket"),
+      kHostHeader: /* @__PURE__ */ Symbol("host header"),
+      kConnector: /* @__PURE__ */ Symbol("connector"),
+      kStrictContentLength: /* @__PURE__ */ Symbol("strict content length"),
+      kMaxRedirections: /* @__PURE__ */ Symbol("maxRedirections"),
+      kMaxRequests: /* @__PURE__ */ Symbol("maxRequestsPerClient"),
+      kProxy: /* @__PURE__ */ Symbol("proxy agent options"),
+      kCounter: /* @__PURE__ */ Symbol("socket request counter"),
+      kInterceptors: /* @__PURE__ */ Symbol("dispatch interceptors"),
+      kMaxResponseSize: /* @__PURE__ */ Symbol("max response size"),
+      kHTTP2Session: /* @__PURE__ */ Symbol("http2Session"),
+      kHTTP2SessionState: /* @__PURE__ */ Symbol("http2Session state"),
+      kRetryHandlerDefaultRetry: /* @__PURE__ */ Symbol("retry agent default retry"),
+      kConstruct: /* @__PURE__ */ Symbol("constructable"),
+      kListeners: /* @__PURE__ */ Symbol("listeners"),
+      kHTTPContext: /* @__PURE__ */ Symbol("http context"),
+      kMaxConcurrentStreams: /* @__PURE__ */ Symbol("max concurrent streams"),
+      kNoProxyAgent: /* @__PURE__ */ Symbol("no proxy agent"),
+      kHttpProxyAgent: /* @__PURE__ */ Symbol("http proxy agent"),
+      kHttpsProxyAgent: /* @__PURE__ */ Symbol("https proxy agent")
     };
   }
 });
@@ -339,7 +343,7 @@ var require_symbols = __commonJS({
 var require_errors = __commonJS({
   "node_modules/undici/lib/core/errors.js"(exports2, module2) {
     "use strict";
-    var kUndiciError = Symbol.for("undici.error.UND_ERR");
+    var kUndiciError = /* @__PURE__ */ Symbol.for("undici.error.UND_ERR");
     var UndiciError = class extends Error {
       constructor(message) {
         super(message);
@@ -351,7 +355,7 @@ var require_errors = __commonJS({
       }
       [kUndiciError] = true;
     };
-    var kConnectTimeoutError = Symbol.for("undici.error.UND_ERR_CONNECT_TIMEOUT");
+    var kConnectTimeoutError = /* @__PURE__ */ Symbol.for("undici.error.UND_ERR_CONNECT_TIMEOUT");
     var ConnectTimeoutError = class extends UndiciError {
       constructor(message) {
         super(message);
@@ -364,7 +368,7 @@ var require_errors = __commonJS({
       }
       [kConnectTimeoutError] = true;
     };
-    var kHeadersTimeoutError = Symbol.for("undici.error.UND_ERR_HEADERS_TIMEOUT");
+    var kHeadersTimeoutError = /* @__PURE__ */ Symbol.for("undici.error.UND_ERR_HEADERS_TIMEOUT");
     var HeadersTimeoutError = class extends UndiciError {
       constructor(message) {
         super(message);
@@ -377,7 +381,7 @@ var require_errors = __commonJS({
       }
       [kHeadersTimeoutError] = true;
     };
-    var kHeadersOverflowError = Symbol.for("undici.error.UND_ERR_HEADERS_OVERFLOW");
+    var kHeadersOverflowError = /* @__PURE__ */ Symbol.for("undici.error.UND_ERR_HEADERS_OVERFLOW");
     var HeadersOverflowError = class extends UndiciError {
       constructor(message) {
         super(message);
@@ -390,7 +394,7 @@ var require_errors = __commonJS({
       }
       [kHeadersOverflowError] = true;
     };
-    var kBodyTimeoutError = Symbol.for("undici.error.UND_ERR_BODY_TIMEOUT");
+    var kBodyTimeoutError = /* @__PURE__ */ Symbol.for("undici.error.UND_ERR_BODY_TIMEOUT");
     var BodyTimeoutError = class extends UndiciError {
       constructor(message) {
         super(message);
@@ -403,7 +407,7 @@ var require_errors = __commonJS({
       }
       [kBodyTimeoutError] = true;
     };
-    var kResponseStatusCodeError = Symbol.for("undici.error.UND_ERR_RESPONSE_STATUS_CODE");
+    var kResponseStatusCodeError = /* @__PURE__ */ Symbol.for("undici.error.UND_ERR_RESPONSE_STATUS_CODE");
     var ResponseStatusCodeError = class extends UndiciError {
       constructor(message, statusCode, headers, body) {
         super(message);
@@ -420,7 +424,7 @@ var require_errors = __commonJS({
       }
       [kResponseStatusCodeError] = true;
     };
-    var kInvalidArgumentError = Symbol.for("undici.error.UND_ERR_INVALID_ARG");
+    var kInvalidArgumentError = /* @__PURE__ */ Symbol.for("undici.error.UND_ERR_INVALID_ARG");
     var InvalidArgumentError = class extends UndiciError {
       constructor(message) {
         super(message);
@@ -433,7 +437,7 @@ var require_errors = __commonJS({
       }
       [kInvalidArgumentError] = true;
     };
-    var kInvalidReturnValueError = Symbol.for("undici.error.UND_ERR_INVALID_RETURN_VALUE");
+    var kInvalidReturnValueError = /* @__PURE__ */ Symbol.for("undici.error.UND_ERR_INVALID_RETURN_VALUE");
     var InvalidReturnValueError = class extends UndiciError {
       constructor(message) {
         super(message);
@@ -446,7 +450,7 @@ var require_errors = __commonJS({
       }
       [kInvalidReturnValueError] = true;
     };
-    var kAbortError = Symbol.for("undici.error.UND_ERR_ABORT");
+    var kAbortError = /* @__PURE__ */ Symbol.for("undici.error.UND_ERR_ABORT");
     var AbortError = class extends UndiciError {
       constructor(message) {
         super(message);
@@ -459,7 +463,7 @@ var require_errors = __commonJS({
       }
       [kAbortError] = true;
     };
-    var kRequestAbortedError = Symbol.for("undici.error.UND_ERR_ABORTED");
+    var kRequestAbortedError = /* @__PURE__ */ Symbol.for("undici.error.UND_ERR_ABORTED");
     var RequestAbortedError = class extends AbortError {
       constructor(message) {
         super(message);
@@ -472,7 +476,7 @@ var require_errors = __commonJS({
       }
       [kRequestAbortedError] = true;
     };
-    var kInformationalError = Symbol.for("undici.error.UND_ERR_INFO");
+    var kInformationalError = /* @__PURE__ */ Symbol.for("undici.error.UND_ERR_INFO");
     var InformationalError = class extends UndiciError {
       constructor(message) {
         super(message);
@@ -485,7 +489,7 @@ var require_errors = __commonJS({
       }
       [kInformationalError] = true;
     };
-    var kRequestContentLengthMismatchError = Symbol.for("undici.error.UND_ERR_REQ_CONTENT_LENGTH_MISMATCH");
+    var kRequestContentLengthMismatchError = /* @__PURE__ */ Symbol.for("undici.error.UND_ERR_REQ_CONTENT_LENGTH_MISMATCH");
     var RequestContentLengthMismatchError = class extends UndiciError {
       constructor(message) {
         super(message);
@@ -498,7 +502,7 @@ var require_errors = __commonJS({
       }
       [kRequestContentLengthMismatchError] = true;
     };
-    var kResponseContentLengthMismatchError = Symbol.for("undici.error.UND_ERR_RES_CONTENT_LENGTH_MISMATCH");
+    var kResponseContentLengthMismatchError = /* @__PURE__ */ Symbol.for("undici.error.UND_ERR_RES_CONTENT_LENGTH_MISMATCH");
     var ResponseContentLengthMismatchError = class extends UndiciError {
       constructor(message) {
         super(message);
@@ -511,7 +515,7 @@ var require_errors = __commonJS({
       }
       [kResponseContentLengthMismatchError] = true;
     };
-    var kClientDestroyedError = Symbol.for("undici.error.UND_ERR_DESTROYED");
+    var kClientDestroyedError = /* @__PURE__ */ Symbol.for("undici.error.UND_ERR_DESTROYED");
     var ClientDestroyedError = class extends UndiciError {
       constructor(message) {
         super(message);
@@ -524,7 +528,7 @@ var require_errors = __commonJS({
       }
       [kClientDestroyedError] = true;
     };
-    var kClientClosedError = Symbol.for("undici.error.UND_ERR_CLOSED");
+    var kClientClosedError = /* @__PURE__ */ Symbol.for("undici.error.UND_ERR_CLOSED");
     var ClientClosedError = class extends UndiciError {
       constructor(message) {
         super(message);
@@ -537,7 +541,7 @@ var require_errors = __commonJS({
       }
       [kClientClosedError] = true;
     };
-    var kSocketError = Symbol.for("undici.error.UND_ERR_SOCKET");
+    var kSocketError = /* @__PURE__ */ Symbol.for("undici.error.UND_ERR_SOCKET");
     var SocketError = class extends UndiciError {
       constructor(message, socket) {
         super(message);
@@ -551,7 +555,7 @@ var require_errors = __commonJS({
       }
       [kSocketError] = true;
     };
-    var kNotSupportedError = Symbol.for("undici.error.UND_ERR_NOT_SUPPORTED");
+    var kNotSupportedError = /* @__PURE__ */ Symbol.for("undici.error.UND_ERR_NOT_SUPPORTED");
     var NotSupportedError = class extends UndiciError {
       constructor(message) {
         super(message);
@@ -564,7 +568,7 @@ var require_errors = __commonJS({
       }
       [kNotSupportedError] = true;
     };
-    var kBalancedPoolMissingUpstreamError = Symbol.for("undici.error.UND_ERR_BPL_MISSING_UPSTREAM");
+    var kBalancedPoolMissingUpstreamError = /* @__PURE__ */ Symbol.for("undici.error.UND_ERR_BPL_MISSING_UPSTREAM");
     var BalancedPoolMissingUpstreamError = class extends UndiciError {
       constructor(message) {
         super(message);
@@ -577,7 +581,7 @@ var require_errors = __commonJS({
       }
       [kBalancedPoolMissingUpstreamError] = true;
     };
-    var kHTTPParserError = Symbol.for("undici.error.UND_ERR_HTTP_PARSER");
+    var kHTTPParserError = /* @__PURE__ */ Symbol.for("undici.error.UND_ERR_HTTP_PARSER");
     var HTTPParserError = class extends Error {
       constructor(message, code, data) {
         super(message);
@@ -590,7 +594,7 @@ var require_errors = __commonJS({
       }
       [kHTTPParserError] = true;
     };
-    var kResponseExceededMaxSizeError = Symbol.for("undici.error.UND_ERR_RES_EXCEEDED_MAX_SIZE");
+    var kResponseExceededMaxSizeError = /* @__PURE__ */ Symbol.for("undici.error.UND_ERR_RES_EXCEEDED_MAX_SIZE");
     var ResponseExceededMaxSizeError = class extends UndiciError {
       constructor(message) {
         super(message);
@@ -603,7 +607,7 @@ var require_errors = __commonJS({
       }
       [kResponseExceededMaxSizeError] = true;
     };
-    var kRequestRetryError = Symbol.for("undici.error.UND_ERR_REQ_RETRY");
+    var kRequestRetryError = /* @__PURE__ */ Symbol.for("undici.error.UND_ERR_REQ_RETRY");
     var RequestRetryError = class extends UndiciError {
       constructor(message, code, { headers, data }) {
         super(message);
@@ -619,7 +623,7 @@ var require_errors = __commonJS({
       }
       [kRequestRetryError] = true;
     };
-    var kResponseError = Symbol.for("undici.error.UND_ERR_RESPONSE");
+    var kResponseError = /* @__PURE__ */ Symbol.for("undici.error.UND_ERR_RESPONSE");
     var ResponseError = class extends UndiciError {
       constructor(message, code, { headers, data }) {
         super(message);
@@ -635,7 +639,7 @@ var require_errors = __commonJS({
       }
       [kResponseError] = true;
     };
-    var kSecureProxyConnectionError = Symbol.for("undici.error.UND_ERR_PRX_TLS");
+    var kSecureProxyConnectionError = /* @__PURE__ */ Symbol.for("undici.error.UND_ERR_PRX_TLS");
     var SecureProxyConnectionError = class extends UndiciError {
       constructor(cause, message, options) {
         super(message, { cause, ...options ?? {} });
@@ -649,7 +653,7 @@ var require_errors = __commonJS({
       }
       [kSecureProxyConnectionError] = true;
     };
-    var kMessageSizeExceededError = Symbol.for("undici.error.UND_ERR_WS_MESSAGE_SIZE_EXCEEDED");
+    var kMessageSizeExceededError = /* @__PURE__ */ Symbol.for("undici.error.UND_ERR_WS_MESSAGE_SIZE_EXCEEDED");
     var MessageSizeExceededError = class extends UndiciError {
       constructor(message) {
         super(message);
@@ -1665,7 +1669,7 @@ var require_request = __commonJS({
     var { channels } = require_diagnostics();
     var { headerNameLowerCasedRecord } = require_constants();
     var invalidPathRegex = /[^\u0021-\u00ff]/;
-    var kHandler = Symbol("handler");
+    var kHandler = /* @__PURE__ */ Symbol("handler");
     var Request = class {
       constructor(origin, {
         path,
@@ -2038,9 +2042,9 @@ var require_dispatcher_base = __commonJS({
       InvalidArgumentError
     } = require_errors();
     var { kDestroy, kClose, kClosed, kDestroyed, kDispatch, kInterceptors } = require_symbols();
-    var kOnDestroyed = Symbol("onDestroyed");
-    var kOnClosed = Symbol("onClosed");
-    var kInterceptedDispatch = Symbol("Intercepted Dispatch");
+    var kOnDestroyed = /* @__PURE__ */ Symbol("onDestroyed");
+    var kOnClosed = /* @__PURE__ */ Symbol("onClosed");
+    var kInterceptedDispatch = /* @__PURE__ */ Symbol("Intercepted Dispatch");
     var DispatcherBase = class extends Dispatcher {
       constructor() {
         super();
@@ -2196,7 +2200,7 @@ var require_timers = __commonJS({
     var RESOLUTION_MS = 1e3;
     var TICK_MS = (RESOLUTION_MS >> 1) - 1;
     var fastNowTimeout;
-    var kFastTimer = Symbol("kFastTimer");
+    var kFastTimer = /* @__PURE__ */ Symbol("kFastTimer");
     var fastTimers = [];
     var NOT_IN_LIST = -2;
     var TO_BE_CLEARED = -1;
@@ -3180,7 +3184,7 @@ var require_constants3 = __commonJS({
 var require_global = __commonJS({
   "node_modules/undici/lib/web/fetch/global.js"(exports2, module2) {
     "use strict";
-    var globalOrigin = Symbol.for("undici.globalOrigin.1");
+    var globalOrigin = /* @__PURE__ */ Symbol.for("undici.globalOrigin.1");
     function getGlobalOrigin() {
       return globalThis[globalOrigin];
     }
@@ -4858,11 +4862,11 @@ var require_symbols2 = __commonJS({
   "node_modules/undici/lib/web/fetch/symbols.js"(exports2, module2) {
     "use strict";
     module2.exports = {
-      kUrl: Symbol("url"),
-      kHeaders: Symbol("headers"),
-      kSignal: Symbol("signal"),
-      kState: Symbol("state"),
-      kDispatcher: Symbol("dispatcher")
+      kUrl: /* @__PURE__ */ Symbol("url"),
+      kHeaders: /* @__PURE__ */ Symbol("headers"),
+      kSignal: /* @__PURE__ */ Symbol("signal"),
+      kState: /* @__PURE__ */ Symbol("state"),
+      kDispatcher: /* @__PURE__ */ Symbol("dispatcher")
     };
   }
 });
@@ -6694,7 +6698,7 @@ var require_client_h2 = __commonJS({
       kSize,
       kHTTPContext
     } = require_symbols();
-    var kOpenStreams = Symbol("open streams");
+    var kOpenStreams = /* @__PURE__ */ Symbol("open streams");
     var extractBody;
     var h2ExperimentalWarned = false;
     var http2;
@@ -7213,7 +7217,7 @@ var require_redirect_handler = __commonJS({
     var { InvalidArgumentError } = require_errors();
     var EE = require("node:events");
     var redirectableStatusCodes = [300, 301, 302, 303, 307, 308];
-    var kBody = Symbol("body");
+    var kBody = /* @__PURE__ */ Symbol("body");
     var BodyAsyncIterable = class {
       constructor(body) {
         this[kBody] = body;
@@ -7446,7 +7450,7 @@ var require_client = __commonJS({
     var connectH1 = require_client_h1();
     var connectH2 = require_client_h2();
     var deprecatedInterceptorWarned = false;
-    var kClosedResolve = Symbol("kClosedResolve");
+    var kClosedResolve = /* @__PURE__ */ Symbol("kClosedResolve");
     var noop = () => {
     };
     function getPipelining(client) {
@@ -7945,7 +7949,7 @@ var require_fixed_queue = __commonJS({
 var require_pool_stats = __commonJS({
   "node_modules/undici/lib/dispatcher/pool-stats.js"(exports2, module2) {
     var { kFree, kConnected, kPending, kQueued, kRunning, kSize } = require_symbols();
-    var kPool = Symbol("pool");
+    var kPool = /* @__PURE__ */ Symbol("pool");
     var PoolStats = class {
       constructor(pool) {
         this[kPool] = pool;
@@ -7981,18 +7985,18 @@ var require_pool_base = __commonJS({
     var FixedQueue = require_fixed_queue();
     var { kConnected, kSize, kRunning, kPending, kQueued, kBusy, kFree, kUrl, kClose, kDestroy, kDispatch } = require_symbols();
     var PoolStats = require_pool_stats();
-    var kClients = Symbol("clients");
-    var kNeedDrain = Symbol("needDrain");
-    var kQueue = Symbol("queue");
-    var kClosedResolve = Symbol("closed resolve");
-    var kOnDrain = Symbol("onDrain");
-    var kOnConnect = Symbol("onConnect");
-    var kOnDisconnect = Symbol("onDisconnect");
-    var kOnConnectionError = Symbol("onConnectionError");
-    var kGetDispatcher = Symbol("get dispatcher");
-    var kAddClient = Symbol("add client");
-    var kRemoveClient = Symbol("remove client");
-    var kStats = Symbol("stats");
+    var kClients = /* @__PURE__ */ Symbol("clients");
+    var kNeedDrain = /* @__PURE__ */ Symbol("needDrain");
+    var kQueue = /* @__PURE__ */ Symbol("queue");
+    var kClosedResolve = /* @__PURE__ */ Symbol("closed resolve");
+    var kOnDrain = /* @__PURE__ */ Symbol("onDrain");
+    var kOnConnect = /* @__PURE__ */ Symbol("onConnect");
+    var kOnDisconnect = /* @__PURE__ */ Symbol("onDisconnect");
+    var kOnConnectionError = /* @__PURE__ */ Symbol("onConnectionError");
+    var kGetDispatcher = /* @__PURE__ */ Symbol("get dispatcher");
+    var kAddClient = /* @__PURE__ */ Symbol("add client");
+    var kRemoveClient = /* @__PURE__ */ Symbol("remove client");
+    var kStats = /* @__PURE__ */ Symbol("stats");
     var PoolBase = class extends DispatcherBase {
       constructor() {
         super();
@@ -8146,9 +8150,9 @@ var require_pool = __commonJS({
     var util = require_util();
     var { kUrl, kInterceptors } = require_symbols();
     var buildConnector = require_connect();
-    var kOptions = Symbol("options");
-    var kConnections = Symbol("connections");
-    var kFactory = Symbol("factory");
+    var kOptions = /* @__PURE__ */ Symbol("options");
+    var kConnections = /* @__PURE__ */ Symbol("connections");
+    var kFactory = /* @__PURE__ */ Symbol("factory");
     function defaultFactory(origin, opts) {
       return new Client(origin, opts);
     }
@@ -8238,14 +8242,14 @@ var require_balanced_pool = __commonJS({
     var Pool = require_pool();
     var { kUrl, kInterceptors } = require_symbols();
     var { parseOrigin } = require_util();
-    var kFactory = Symbol("factory");
-    var kOptions = Symbol("options");
-    var kGreatestCommonDivisor = Symbol("kGreatestCommonDivisor");
-    var kCurrentWeight = Symbol("kCurrentWeight");
-    var kIndex = Symbol("kIndex");
-    var kWeight = Symbol("kWeight");
-    var kMaxWeightPerServer = Symbol("kMaxWeightPerServer");
-    var kErrorPenalty = Symbol("kErrorPenalty");
+    var kFactory = /* @__PURE__ */ Symbol("factory");
+    var kOptions = /* @__PURE__ */ Symbol("options");
+    var kGreatestCommonDivisor = /* @__PURE__ */ Symbol("kGreatestCommonDivisor");
+    var kCurrentWeight = /* @__PURE__ */ Symbol("kCurrentWeight");
+    var kIndex = /* @__PURE__ */ Symbol("kIndex");
+    var kWeight = /* @__PURE__ */ Symbol("kWeight");
+    var kMaxWeightPerServer = /* @__PURE__ */ Symbol("kMaxWeightPerServer");
+    var kErrorPenalty = /* @__PURE__ */ Symbol("kErrorPenalty");
     function getGreatestCommonDivisor(a, b) {
       if (a === 0) return b;
       while (b !== 0) {
@@ -8374,13 +8378,13 @@ var require_agent = __commonJS({
     var Client = require_client();
     var util = require_util();
     var createRedirectInterceptor = require_redirect_interceptor();
-    var kOnConnect = Symbol("onConnect");
-    var kOnDisconnect = Symbol("onDisconnect");
-    var kOnConnectionError = Symbol("onConnectionError");
-    var kMaxRedirections = Symbol("maxRedirections");
-    var kOnDrain = Symbol("onDrain");
-    var kFactory = Symbol("factory");
-    var kOptions = Symbol("options");
+    var kOnConnect = /* @__PURE__ */ Symbol("onConnect");
+    var kOnDisconnect = /* @__PURE__ */ Symbol("onDisconnect");
+    var kOnConnectionError = /* @__PURE__ */ Symbol("onConnectionError");
+    var kMaxRedirections = /* @__PURE__ */ Symbol("maxRedirections");
+    var kOnDrain = /* @__PURE__ */ Symbol("onDrain");
+    var kFactory = /* @__PURE__ */ Symbol("factory");
+    var kOptions = /* @__PURE__ */ Symbol("options");
     function defaultFactory(origin, opts) {
       return opts && opts.connections === 1 ? new Client(origin, opts) : new Pool(origin, opts);
     }
@@ -8472,13 +8476,13 @@ var require_proxy_agent = __commonJS({
     var { InvalidArgumentError, RequestAbortedError, SecureProxyConnectionError } = require_errors();
     var buildConnector = require_connect();
     var Client = require_client();
-    var kAgent = Symbol("proxy agent");
-    var kClient = Symbol("proxy client");
-    var kProxyHeaders = Symbol("proxy headers");
-    var kRequestTls = Symbol("request tls settings");
-    var kProxyTls = Symbol("proxy tls settings");
-    var kConnectEndpoint = Symbol("connect endpoint function");
-    var kTunnelProxy = Symbol("tunnel proxy");
+    var kAgent = /* @__PURE__ */ Symbol("proxy agent");
+    var kClient = /* @__PURE__ */ Symbol("proxy client");
+    var kProxyHeaders = /* @__PURE__ */ Symbol("proxy headers");
+    var kRequestTls = /* @__PURE__ */ Symbol("request tls settings");
+    var kProxyTls = /* @__PURE__ */ Symbol("proxy tls settings");
+    var kConnectEndpoint = /* @__PURE__ */ Symbol("connect endpoint function");
+    var kTunnelProxy = /* @__PURE__ */ Symbol("tunnel proxy");
     function defaultProtocolPort(protocol) {
       return protocol === "https:" ? 443 : 80;
     }
@@ -9161,12 +9165,12 @@ var require_readable = __commonJS({
     var { RequestAbortedError, NotSupportedError, InvalidArgumentError, AbortError } = require_errors();
     var util = require_util();
     var { ReadableStreamFrom } = require_util();
-    var kConsume = Symbol("kConsume");
-    var kReading = Symbol("kReading");
-    var kBody = Symbol("kBody");
-    var kAbort = Symbol("kAbort");
-    var kContentType = Symbol("kContentType");
-    var kContentLength = Symbol("kContentLength");
+    var kConsume = /* @__PURE__ */ Symbol("kConsume");
+    var kReading = /* @__PURE__ */ Symbol("kReading");
+    var kBody = /* @__PURE__ */ Symbol("kBody");
+    var kAbort = /* @__PURE__ */ Symbol("kAbort");
+    var kContentType = /* @__PURE__ */ Symbol("kContentType");
+    var kContentLength = /* @__PURE__ */ Symbol("kContentLength");
     var noop = () => {
     };
     var BodyReadable = class extends Readable {
@@ -9697,8 +9701,8 @@ var require_abort_signal = __commonJS({
   "node_modules/undici/lib/api/abort-signal.js"(exports2, module2) {
     var { addAbortListener } = require_util();
     var { RequestAbortedError } = require_errors();
-    var kListener = Symbol("kListener");
-    var kSignal = Symbol("kSignal");
+    var kListener = /* @__PURE__ */ Symbol("kListener");
+    var kSignal = /* @__PURE__ */ Symbol("kSignal");
     function abort(self) {
       if (self.abort) {
         self.abort(self[kSignal]?.reason);
@@ -9934,7 +9938,7 @@ var require_api_pipeline = __commonJS({
     var { AsyncResource } = require("node:async_hooks");
     var { addSignal, removeSignal } = require_abort_signal();
     var assert = require("node:assert");
-    var kResume = Symbol("resume");
+    var kResume = /* @__PURE__ */ Symbol("resume");
     var PipelineRequest = class extends Readable {
       constructor() {
         super({ autoDestroy: true });
@@ -10315,7 +10319,7 @@ var require_mock_errors = __commonJS({
   "node_modules/undici/lib/mock/mock-errors.js"(exports2, module2) {
     "use strict";
     var { UndiciError } = require_errors();
-    var kMockNotMatchedError = Symbol.for("undici.error.UND_MOCK_ERR_MOCK_NOT_MATCHED");
+    var kMockNotMatchedError = /* @__PURE__ */ Symbol.for("undici.error.UND_MOCK_ERR_MOCK_NOT_MATCHED");
     var MockNotMatchedError = class _MockNotMatchedError extends UndiciError {
       constructor(message) {
         super(message);
@@ -10340,25 +10344,25 @@ var require_mock_symbols = __commonJS({
   "node_modules/undici/lib/mock/mock-symbols.js"(exports2, module2) {
     "use strict";
     module2.exports = {
-      kAgent: Symbol("agent"),
-      kOptions: Symbol("options"),
-      kFactory: Symbol("factory"),
-      kDispatches: Symbol("dispatches"),
-      kDispatchKey: Symbol("dispatch key"),
-      kDefaultHeaders: Symbol("default headers"),
-      kDefaultTrailers: Symbol("default trailers"),
-      kContentLength: Symbol("content length"),
-      kMockAgent: Symbol("mock agent"),
-      kMockAgentSet: Symbol("mock agent set"),
-      kMockAgentGet: Symbol("mock agent get"),
-      kMockDispatch: Symbol("mock dispatch"),
-      kClose: Symbol("close"),
-      kOriginalClose: Symbol("original agent close"),
-      kOrigin: Symbol("origin"),
-      kIsMockActive: Symbol("is mock active"),
-      kNetConnect: Symbol("net connect"),
-      kGetNetConnect: Symbol("get net connect"),
-      kConnected: Symbol("connected")
+      kAgent: /* @__PURE__ */ Symbol("agent"),
+      kOptions: /* @__PURE__ */ Symbol("options"),
+      kFactory: /* @__PURE__ */ Symbol("factory"),
+      kDispatches: /* @__PURE__ */ Symbol("dispatches"),
+      kDispatchKey: /* @__PURE__ */ Symbol("dispatch key"),
+      kDefaultHeaders: /* @__PURE__ */ Symbol("default headers"),
+      kDefaultTrailers: /* @__PURE__ */ Symbol("default trailers"),
+      kContentLength: /* @__PURE__ */ Symbol("content length"),
+      kMockAgent: /* @__PURE__ */ Symbol("mock agent"),
+      kMockAgentSet: /* @__PURE__ */ Symbol("mock agent set"),
+      kMockAgentGet: /* @__PURE__ */ Symbol("mock agent get"),
+      kMockDispatch: /* @__PURE__ */ Symbol("mock dispatch"),
+      kClose: /* @__PURE__ */ Symbol("close"),
+      kOriginalClose: /* @__PURE__ */ Symbol("original agent close"),
+      kOrigin: /* @__PURE__ */ Symbol("origin"),
+      kIsMockActive: /* @__PURE__ */ Symbol("is mock active"),
+      kNetConnect: /* @__PURE__ */ Symbol("net connect"),
+      kGetNetConnect: /* @__PURE__ */ Symbol("get net connect"),
+      kConnected: /* @__PURE__ */ Symbol("connected")
     };
   }
 });
@@ -11133,7 +11137,7 @@ ${pendingInterceptorsFormatter.format(pending)}
 var require_global2 = __commonJS({
   "node_modules/undici/lib/global.js"(exports2, module2) {
     "use strict";
-    var globalDispatcher = Symbol.for("undici.globalDispatcher.1");
+    var globalDispatcher = /* @__PURE__ */ Symbol.for("undici.globalDispatcher.1");
     var { InvalidArgumentError } = require_errors();
     var Agent = require_agent();
     if (getGlobalDispatcher() === void 0) {
@@ -11651,8 +11655,8 @@ var require_headers = __commonJS({
     var { webidl } = require_webidl();
     var assert = require("node:assert");
     var util = require("node:util");
-    var kHeadersMap = Symbol("headers map");
-    var kHeadersSortedMap = Symbol("headers map sorted");
+    var kHeadersMap = /* @__PURE__ */ Symbol("headers map");
+    var kHeadersSortedMap = /* @__PURE__ */ Symbol("headers map sorted");
     function isHTTPWhiteSpaceCharCode(code) {
       return code === 10 || code === 13 || code === 9 || code === 32;
     }
@@ -12553,7 +12557,7 @@ var require_request2 = __commonJS({
     var { kConstruct } = require_symbols();
     var assert = require("node:assert");
     var { getMaxListeners, setMaxListeners, getEventListeners, defaultMaxListeners } = require("node:events");
-    var kAbortController = Symbol("abortController");
+    var kAbortController = /* @__PURE__ */ Symbol("abortController");
     var requestFinalizer = new FinalizationRegistry2(({ signal, abort }) => {
       signal.removeEventListener("abort", abort);
     });
@@ -14289,12 +14293,12 @@ var require_symbols3 = __commonJS({
   "node_modules/undici/lib/web/fileapi/symbols.js"(exports2, module2) {
     "use strict";
     module2.exports = {
-      kState: Symbol("FileReader state"),
-      kResult: Symbol("FileReader result"),
-      kError: Symbol("FileReader error"),
-      kLastProgressEventFired: Symbol("FileReader last progress event fired timestamp"),
-      kEvents: Symbol("FileReader events"),
-      kAborted: Symbol("FileReader aborted")
+      kState: /* @__PURE__ */ Symbol("FileReader state"),
+      kResult: /* @__PURE__ */ Symbol("FileReader result"),
+      kError: /* @__PURE__ */ Symbol("FileReader error"),
+      kLastProgressEventFired: /* @__PURE__ */ Symbol("FileReader last progress event fired timestamp"),
+      kEvents: /* @__PURE__ */ Symbol("FileReader events"),
+      kAborted: /* @__PURE__ */ Symbol("FileReader aborted")
     };
   }
 });
@@ -14304,7 +14308,7 @@ var require_progressevent = __commonJS({
   "node_modules/undici/lib/web/fileapi/progressevent.js"(exports2, module2) {
     "use strict";
     var { webidl } = require_webidl();
-    var kState = Symbol("ProgressEvent state");
+    var kState = /* @__PURE__ */ Symbol("ProgressEvent state");
     var ProgressEvent = class _ProgressEvent extends Event {
       constructor(type, eventInitDict = {}) {
         type = webidl.converters.DOMString(type, "ProgressEvent constructor", "type");
@@ -16572,14 +16576,14 @@ var require_symbols5 = __commonJS({
   "node_modules/undici/lib/web/websocket/symbols.js"(exports2, module2) {
     "use strict";
     module2.exports = {
-      kWebSocketURL: Symbol("url"),
-      kReadyState: Symbol("ready state"),
-      kController: Symbol("controller"),
-      kResponse: Symbol("response"),
-      kBinaryType: Symbol("binary type"),
-      kSentClose: Symbol("sent close"),
-      kReceivedClose: Symbol("received close"),
-      kByteParser: Symbol("byte parser")
+      kWebSocketURL: /* @__PURE__ */ Symbol("url"),
+      kReadyState: /* @__PURE__ */ Symbol("ready state"),
+      kController: /* @__PURE__ */ Symbol("controller"),
+      kResponse: /* @__PURE__ */ Symbol("response"),
+      kBinaryType: /* @__PURE__ */ Symbol("binary type"),
+      kSentClose: /* @__PURE__ */ Symbol("sent close"),
+      kReceivedClose: /* @__PURE__ */ Symbol("received close"),
+      kByteParser: /* @__PURE__ */ Symbol("byte parser")
     };
   }
 });
@@ -17027,8 +17031,8 @@ var require_permessage_deflate = __commonJS({
     var { isValidClientWindowBits } = require_util7();
     var { MessageSizeExceededError } = require_errors();
     var tail = Buffer.from([0, 0, 255, 255]);
-    var kBuffer = Symbol("kBuffer");
-    var kLength = Symbol("kLength");
+    var kBuffer = /* @__PURE__ */ Symbol("kBuffer");
+    var kLength = /* @__PURE__ */ Symbol("kLength");
     var kDefaultMaxDecompressedSize = 4 * 1024 * 1024;
     var PerMessageDeflate = class {
       /** @type {import('node:zlib').InflateRaw} */
@@ -18587,150 +18591,171 @@ var require_undici = __commonJS({
 var require_commands = __commonJS({
   "node_modules/@ioredis/commands/built/commands.json"(exports2, module2) {
     module2.exports = {
-      vadd: {
-        arity: -5,
-        flags: [
-          "write",
-          "denyoom",
-          "module"
-        ],
-        keyStart: 1,
-        keyStop: 1,
-        step: 1
-      },
-      vcard: {
-        arity: 2,
-        flags: [
-          "readonly",
-          "module",
-          "fast"
-        ],
-        keyStart: 1,
-        keyStop: 1,
-        step: 1
-      },
-      vdim: {
-        arity: 2,
-        flags: [
-          "readonly",
-          "module",
-          "fast"
-        ],
-        keyStart: 1,
-        keyStop: 1,
-        step: 1
-      },
-      vemb: {
-        arity: -3,
-        flags: [
-          "readonly",
-          "module",
-          "fast"
-        ],
-        keyStart: 1,
-        keyStop: 1,
-        step: 1
-      },
-      vgetattr: {
-        arity: 3,
-        flags: [
-          "readonly",
-          "module",
-          "fast"
-        ],
-        keyStart: 1,
-        keyStop: 1,
-        step: 1
-      },
-      vinfo: {
-        arity: 2,
-        flags: [
-          "readonly",
-          "module",
-          "fast"
-        ],
-        keyStart: 1,
-        keyStop: 1,
-        step: 1
-      },
-      vismember: {
-        arity: 3,
-        flags: [
-          "readonly",
-          "module"
-        ],
-        keyStart: 1,
-        keyStop: 1,
-        step: 1
-      },
-      vlinks: {
-        arity: -3,
-        flags: [
-          "readonly",
-          "module",
-          "fast"
-        ],
-        keyStart: 1,
-        keyStop: 1,
-        step: 1
-      },
-      vrandmember: {
-        arity: -2,
-        flags: [
-          "readonly",
-          "module"
-        ],
-        keyStart: 1,
-        keyStop: 1,
-        step: 1
-      },
-      vrange: {
-        arity: -4,
-        flags: [
-          "readonly",
-          "module"
-        ],
-        keyStart: 1,
-        keyStop: 1,
-        step: 1
-      },
-      vrem: {
-        arity: 3,
-        flags: [
-          "write",
-          "module"
-        ],
-        keyStart: 1,
-        keyStop: 1,
-        step: 1
-      },
-      vsetattr: {
-        arity: 4,
-        flags: [
-          "write",
-          "module",
-          "fast"
-        ],
-        keyStart: 1,
-        keyStop: 1,
-        step: 1
-      },
-      vsim: {
-        arity: -4,
-        flags: [
-          "readonly",
-          "module"
-        ],
-        keyStart: 1,
-        keyStop: 1,
-        step: 1
-      },
       acl: {
         arity: -2,
         flags: [],
         keyStart: 0,
         keyStop: 0,
-        step: 0
+        step: 0,
+        subcommands: {
+          cat: {
+            arity: -2,
+            flags: [
+              "noscript",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          deluser: {
+            arity: -3,
+            flags: [
+              "admin",
+              "noscript",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            requestPolicy: "all_nodes",
+            responsePolicy: "all_succeeded",
+            step: 0
+          },
+          dryrun: {
+            arity: -4,
+            flags: [
+              "admin",
+              "noscript",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          genpass: {
+            arity: -2,
+            flags: [
+              "noscript",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          getuser: {
+            arity: 3,
+            flags: [
+              "admin",
+              "noscript",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          help: {
+            arity: 2,
+            flags: [
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          list: {
+            arity: 2,
+            flags: [
+              "admin",
+              "noscript",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          load: {
+            arity: 2,
+            flags: [
+              "admin",
+              "noscript",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          log: {
+            arity: -2,
+            flags: [
+              "admin",
+              "noscript",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          save: {
+            arity: 2,
+            flags: [
+              "admin",
+              "noscript",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            requestPolicy: "all_nodes",
+            responsePolicy: "all_succeeded",
+            step: 0
+          },
+          setuser: {
+            arity: -3,
+            flags: [
+              "admin",
+              "noscript",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            requestPolicy: "all_nodes",
+            responsePolicy: "all_succeeded",
+            step: 0
+          },
+          users: {
+            arity: 2,
+            flags: [
+              "admin",
+              "noscript",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          whoami: {
+            arity: 2,
+            flags: [
+              "noscript",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          }
+        }
       },
       append: {
         arity: 3,
@@ -18942,6 +18967,85 @@ var require_commands = __commonJS({
         keyStop: 0,
         step: 0
       },
+      backup: {
+        arity: 2,
+        flags: [],
+        keyStart: 0,
+        keyStop: 0,
+        step: 0,
+        subcommands: {
+          abort: {
+            arity: 2,
+            flags: [
+              "admin",
+              "noscript"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          cleanup: {
+            arity: 2,
+            flags: [
+              "admin",
+              "noscript"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          help: {
+            arity: 2,
+            flags: [
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          list: {
+            arity: 2,
+            flags: [
+              "admin",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          seal: {
+            arity: 2,
+            flags: [
+              "admin",
+              "noscript"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          start: {
+            arity: 2,
+            flags: [
+              "admin",
+              "noscript"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          status: {
+            arity: 2,
+            flags: [
+              "admin",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          }
+        }
+      },
       bgrewriteaof: {
         arity: 1,
         flags: [
@@ -19012,12 +19116,79 @@ var require_commands = __commonJS({
         keyStop: 1,
         step: 1
       },
+      bitrangeintarray: {
+        arity: -4,
+        flags: [
+          "readonly"
+        ],
+        keyStart: 1,
+        keyStop: 1,
+        step: 1
+      },
+      bless: {
+        arity: -2,
+        flags: [],
+        keyStart: 0,
+        keyStop: 0,
+        step: 0,
+        subcommands: {
+          clear: {
+            arity: 4,
+            flags: [
+              "write",
+              "fast"
+            ],
+            keyStart: 2,
+            keyStop: 2,
+            step: 1
+          },
+          get: {
+            arity: 3,
+            flags: [
+              "fast"
+            ],
+            keyStart: 2,
+            keyStop: 2,
+            step: 1
+          },
+          scan: {
+            arity: -4,
+            flags: [],
+            keyStart: 0,
+            keyStop: 0,
+            requestPolicy: "special",
+            responsePolicy: "special",
+            step: 0
+          },
+          set: {
+            arity: 4,
+            flags: [
+              "write",
+              "denyoom",
+              "fast"
+            ],
+            keyStart: 2,
+            keyStop: 2,
+            step: 1
+          }
+        }
+      },
       blmove: {
         arity: 6,
         flags: [
           "write",
           "denyoom",
-          "noscript",
+          "blocking"
+        ],
+        keyStart: 1,
+        keyStop: 2,
+        step: 1
+      },
+      blmovem: {
+        arity: -6,
+        flags: [
+          "write",
+          "denyoom",
           "blocking"
         ],
         keyStart: 1,
@@ -19039,7 +19210,6 @@ var require_commands = __commonJS({
         arity: -3,
         flags: [
           "write",
-          "noscript",
           "blocking"
         ],
         keyStart: 1,
@@ -19050,7 +19220,6 @@ var require_commands = __commonJS({
         arity: -3,
         flags: [
           "write",
-          "noscript",
           "blocking"
         ],
         keyStart: 1,
@@ -19062,7 +19231,17 @@ var require_commands = __commonJS({
         flags: [
           "write",
           "denyoom",
-          "noscript",
+          "blocking"
+        ],
+        keyStart: 1,
+        keyStop: 2,
+        step: 1
+      },
+      bzmove: {
+        arity: -5,
+        flags: [
+          "write",
+          "denyoom",
           "blocking"
         ],
         keyStart: 1,
@@ -19084,7 +19263,6 @@ var require_commands = __commonJS({
         arity: -3,
         flags: [
           "write",
-          "noscript",
           "blocking",
           "fast"
         ],
@@ -19096,7 +19274,6 @@ var require_commands = __commonJS({
         arity: -3,
         flags: [
           "write",
-          "noscript",
           "blocking",
           "fast"
         ],
@@ -19109,14 +19286,553 @@ var require_commands = __commonJS({
         flags: [],
         keyStart: 0,
         keyStop: 0,
-        step: 0
+        step: 0,
+        subcommands: {
+          caching: {
+            arity: 3,
+            flags: [
+              "noscript",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          getname: {
+            arity: 2,
+            flags: [
+              "noscript",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          getredir: {
+            arity: 2,
+            flags: [
+              "noscript",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          help: {
+            arity: 2,
+            flags: [
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          id: {
+            arity: 2,
+            flags: [
+              "noscript",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          info: {
+            arity: 2,
+            flags: [
+              "noscript",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          kill: {
+            arity: -3,
+            flags: [
+              "admin",
+              "noscript",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          list: {
+            arity: -2,
+            flags: [
+              "admin",
+              "noscript",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          "no-evict": {
+            arity: 3,
+            flags: [
+              "admin",
+              "noscript",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          "no-touch": {
+            arity: 3,
+            flags: [
+              "noscript",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          pause: {
+            arity: -3,
+            flags: [
+              "admin",
+              "noscript",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          reply: {
+            arity: 3,
+            flags: [
+              "noscript",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          setinfo: {
+            arity: 4,
+            flags: [
+              "noscript",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            requestPolicy: "all_nodes",
+            responsePolicy: "all_succeeded",
+            step: 0
+          },
+          setname: {
+            arity: 3,
+            flags: [
+              "noscript",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            requestPolicy: "all_nodes",
+            responsePolicy: "all_succeeded",
+            step: 0
+          },
+          tracking: {
+            arity: -3,
+            flags: [
+              "noscript",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          trackinginfo: {
+            arity: 2,
+            flags: [
+              "noscript",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          unblock: {
+            arity: -3,
+            flags: [
+              "admin",
+              "noscript",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          unpause: {
+            arity: 2,
+            flags: [
+              "admin",
+              "noscript",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          }
+        }
       },
       cluster: {
         arity: -2,
         flags: [],
         keyStart: 0,
         keyStop: 0,
-        step: 0
+        step: 0,
+        subcommands: {
+          addslots: {
+            arity: -3,
+            flags: [
+              "admin",
+              "stale",
+              "no_async_loading"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          addslotsrange: {
+            arity: -4,
+            flags: [
+              "admin",
+              "stale",
+              "no_async_loading"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          bumpepoch: {
+            arity: 2,
+            flags: [
+              "admin",
+              "stale",
+              "no_async_loading"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          "count-failure-reports": {
+            arity: 3,
+            flags: [
+              "admin",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          countkeysinslot: {
+            arity: 3,
+            flags: [
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          delslots: {
+            arity: -3,
+            flags: [
+              "admin",
+              "stale",
+              "no_async_loading"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          delslotsrange: {
+            arity: -4,
+            flags: [
+              "admin",
+              "stale",
+              "no_async_loading"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          failover: {
+            arity: -2,
+            flags: [
+              "admin",
+              "stale",
+              "no_async_loading"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          flushslots: {
+            arity: 2,
+            flags: [
+              "admin",
+              "stale",
+              "no_async_loading"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          forget: {
+            arity: 3,
+            flags: [
+              "admin",
+              "stale",
+              "no_async_loading"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          getkeysinslot: {
+            arity: 4,
+            flags: [
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          help: {
+            arity: 2,
+            flags: [
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          info: {
+            arity: 2,
+            flags: [
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          keyslot: {
+            arity: 3,
+            flags: [
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          links: {
+            arity: 2,
+            flags: [
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          meet: {
+            arity: -4,
+            flags: [
+              "admin",
+              "stale",
+              "no_async_loading"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          migration: {
+            arity: -4,
+            flags: [
+              "admin",
+              "stale",
+              "no_async_loading"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          myid: {
+            arity: 2,
+            flags: [
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          myshardid: {
+            arity: 2,
+            flags: [
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          nodes: {
+            arity: 2,
+            flags: [
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          replicas: {
+            arity: 3,
+            flags: [
+              "admin",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          replicate: {
+            arity: 3,
+            flags: [
+              "admin",
+              "stale",
+              "no_async_loading"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          reset: {
+            arity: -2,
+            flags: [
+              "admin",
+              "noscript",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          saveconfig: {
+            arity: 2,
+            flags: [
+              "admin",
+              "stale",
+              "no_async_loading"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          "set-config-epoch": {
+            arity: 3,
+            flags: [
+              "admin",
+              "stale",
+              "no_async_loading"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          setslot: {
+            arity: -4,
+            flags: [
+              "admin",
+              "stale",
+              "no_async_loading"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          shards: {
+            arity: 2,
+            flags: [
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          slaves: {
+            arity: 3,
+            flags: [
+              "admin",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          "slot-stats": {
+            arity: -4,
+            flags: [
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            requestPolicy: "all_shards",
+            step: 0
+          },
+          slots: {
+            arity: 2,
+            flags: [
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          syncslots: {
+            arity: -3,
+            flags: [
+              "admin",
+              "stale",
+              "no_async_loading"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          }
+        }
       },
       command: {
         arity: -1,
@@ -19126,14 +19842,152 @@ var require_commands = __commonJS({
         ],
         keyStart: 0,
         keyStop: 0,
-        step: 0
+        step: 0,
+        subcommands: {
+          count: {
+            arity: 2,
+            flags: [
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          docs: {
+            arity: -2,
+            flags: [
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          getkeys: {
+            arity: -3,
+            flags: [
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          getkeysandflags: {
+            arity: -3,
+            flags: [
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          help: {
+            arity: 2,
+            flags: [
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          info: {
+            arity: -2,
+            flags: [
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          list: {
+            arity: -2,
+            flags: [
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          }
+        }
       },
       config: {
         arity: -2,
         flags: [],
         keyStart: 0,
         keyStop: 0,
-        step: 0
+        step: 0,
+        subcommands: {
+          get: {
+            arity: -3,
+            flags: [
+              "admin",
+              "noscript",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          help: {
+            arity: 2,
+            flags: [
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          resetstat: {
+            arity: 2,
+            flags: [
+              "admin",
+              "noscript",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            requestPolicy: "all_nodes",
+            responsePolicy: "all_succeeded",
+            step: 0
+          },
+          rewrite: {
+            arity: 2,
+            flags: [
+              "admin",
+              "noscript",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            requestPolicy: "all_nodes",
+            responsePolicy: "all_succeeded",
+            step: 0
+          },
+          set: {
+            arity: -4,
+            flags: [
+              "admin",
+              "noscript",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            requestPolicy: "all_nodes",
+            responsePolicy: "all_succeeded",
+            step: 0
+          }
+        }
       },
       copy: {
         arity: -3,
@@ -19153,6 +20007,8 @@ var require_commands = __commonJS({
         ],
         keyStart: 0,
         keyStop: 0,
+        requestPolicy: "all_shards",
+        responsePolicy: "agg_sum",
         step: 0
       },
       debug: {
@@ -19196,6 +20052,28 @@ var require_commands = __commonJS({
         ],
         keyStart: 1,
         keyStop: -1,
+        requestPolicy: "multi_shard",
+        responsePolicy: "agg_sum",
+        step: 1
+      },
+      delex: {
+        arity: -2,
+        flags: [
+          "write",
+          "fast"
+        ],
+        keyStart: 1,
+        keyStop: 1,
+        step: 1
+      },
+      digest: {
+        arity: 2,
+        flags: [
+          "readonly",
+          "fast"
+        ],
+        keyStart: 1,
+        keyStop: 1,
         step: 1
       },
       discard: {
@@ -19223,6 +20101,8 @@ var require_commands = __commonJS({
       echo: {
         arity: 2,
         flags: [
+          "loading",
+          "stale",
           "fast"
         ],
         keyStart: 0,
@@ -19236,7 +20116,8 @@ var require_commands = __commonJS({
           "stale",
           "skip_monitor",
           "no_mandatory_keys",
-          "movablekeys"
+          "movablekeys",
+          "script_runner"
         ],
         keyStart: 0,
         keyStop: 0,
@@ -19250,7 +20131,8 @@ var require_commands = __commonJS({
           "stale",
           "skip_monitor",
           "no_mandatory_keys",
-          "movablekeys"
+          "movablekeys",
+          "script_runner"
         ],
         keyStart: 0,
         keyStop: 0,
@@ -19263,7 +20145,8 @@ var require_commands = __commonJS({
           "stale",
           "skip_monitor",
           "no_mandatory_keys",
-          "movablekeys"
+          "movablekeys",
+          "script_runner"
         ],
         keyStart: 0,
         keyStop: 0,
@@ -19277,7 +20160,8 @@ var require_commands = __commonJS({
           "stale",
           "skip_monitor",
           "no_mandatory_keys",
-          "movablekeys"
+          "movablekeys",
+          "script_runner"
         ],
         keyStart: 0,
         keyStop: 0,
@@ -19303,6 +20187,8 @@ var require_commands = __commonJS({
         ],
         keyStart: 1,
         keyStop: -1,
+        requestPolicy: "multi_shard",
+        responsePolicy: "agg_sum",
         step: 1
       },
       expire: {
@@ -19353,7 +20239,8 @@ var require_commands = __commonJS({
           "stale",
           "skip_monitor",
           "no_mandatory_keys",
-          "movablekeys"
+          "movablekeys",
+          "script_runner"
         ],
         keyStart: 0,
         keyStop: 0,
@@ -19367,7 +20254,8 @@ var require_commands = __commonJS({
           "stale",
           "skip_monitor",
           "no_mandatory_keys",
-          "movablekeys"
+          "movablekeys",
+          "script_runner"
         ],
         keyStart: 0,
         keyStop: 0,
@@ -19380,6 +20268,8 @@ var require_commands = __commonJS({
         ],
         keyStart: 0,
         keyStop: 0,
+        requestPolicy: "all_shards",
+        responsePolicy: "all_succeeded",
         step: 0
       },
       flushdb: {
@@ -19389,6 +20279,8 @@ var require_commands = __commonJS({
         ],
         keyStart: 0,
         keyStop: 0,
+        requestPolicy: "all_shards",
+        responsePolicy: "all_succeeded",
         step: 0
       },
       function: {
@@ -19396,7 +20288,111 @@ var require_commands = __commonJS({
         flags: [],
         keyStart: 0,
         keyStop: 0,
-        step: 0
+        step: 0,
+        subcommands: {
+          delete: {
+            arity: 3,
+            flags: [
+              "write",
+              "noscript"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            requestPolicy: "all_shards",
+            responsePolicy: "all_succeeded",
+            step: 0
+          },
+          dump: {
+            arity: 2,
+            flags: [
+              "noscript"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          flush: {
+            arity: -2,
+            flags: [
+              "write",
+              "noscript"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            requestPolicy: "all_shards",
+            responsePolicy: "all_succeeded",
+            step: 0
+          },
+          help: {
+            arity: 2,
+            flags: [
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          kill: {
+            arity: 2,
+            flags: [
+              "noscript",
+              "allow_busy"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            requestPolicy: "all_shards",
+            responsePolicy: "one_succeeded",
+            step: 0
+          },
+          list: {
+            arity: -2,
+            flags: [
+              "noscript"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          load: {
+            arity: -3,
+            flags: [
+              "write",
+              "denyoom",
+              "noscript"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            requestPolicy: "all_shards",
+            responsePolicy: "all_succeeded",
+            step: 0
+          },
+          restore: {
+            arity: -3,
+            flags: [
+              "write",
+              "denyoom",
+              "noscript"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            requestPolicy: "all_shards",
+            responsePolicy: "all_succeeded",
+            step: 0
+          },
+          stats: {
+            arity: 2,
+            flags: [
+              "noscript",
+              "allow_busy"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            requestPolicy: "all_shards",
+            responsePolicy: "special",
+            step: 0
+          }
+        }
       },
       geoadd: {
         arity: -5,
@@ -19657,6 +20653,51 @@ var require_commands = __commonJS({
         keyStop: 1,
         step: 1
       },
+      himport: {
+        arity: -2,
+        flags: [],
+        keyStart: 0,
+        keyStop: 0,
+        step: 0,
+        subcommands: {
+          discard: {
+            arity: 3,
+            flags: [],
+            keyStart: 0,
+            keyStop: 0,
+            requestPolicy: "all_shards",
+            step: 0
+          },
+          discardall: {
+            arity: 2,
+            flags: [],
+            keyStart: 0,
+            keyStop: 0,
+            requestPolicy: "all_shards",
+            step: 0
+          },
+          prepare: {
+            arity: -4,
+            flags: [
+              "denyoom"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            requestPolicy: "all_shards",
+            step: 0
+          },
+          set: {
+            arity: -5,
+            flags: [
+              "write",
+              "denyoom"
+            ],
+            keyStart: 2,
+            keyStop: 2,
+            step: 1
+          }
+        }
+      },
       hincrby: {
         arity: 4,
         flags: [
@@ -19718,6 +20759,70 @@ var require_commands = __commonJS({
         keyStart: 1,
         keyStop: 1,
         step: 1
+      },
+      hotkeys: {
+        arity: -2,
+        flags: [],
+        keyStart: 0,
+        keyStop: 0,
+        step: 0,
+        subcommands: {
+          get: {
+            arity: 2,
+            flags: [
+              "admin",
+              "noscript"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            requestPolicy: "special",
+            responsePolicy: "special",
+            step: 0
+          },
+          help: {
+            arity: 2,
+            flags: [
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          reset: {
+            arity: 2,
+            flags: [
+              "admin",
+              "noscript"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            requestPolicy: "special",
+            step: 0
+          },
+          start: {
+            arity: -2,
+            flags: [
+              "admin",
+              "noscript"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            requestPolicy: "special",
+            step: 0
+          },
+          stop: {
+            arity: 2,
+            flags: [
+              "admin",
+              "noscript"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            requestPolicy: "special",
+            step: 0
+          }
+        }
       },
       hpersist: {
         arity: -5,
@@ -19901,6 +21006,8 @@ var require_commands = __commonJS({
         ],
         keyStart: 0,
         keyStop: 0,
+        requestPolicy: "all_shards",
+        responsePolicy: "special",
         step: 0
       },
       keys: {
@@ -19910,6 +21017,7 @@ var require_commands = __commonJS({
         ],
         keyStart: 0,
         keyStop: 0,
+        requestPolicy: "all_shards",
         step: 0
       },
       lastsave: {
@@ -19928,7 +21036,103 @@ var require_commands = __commonJS({
         flags: [],
         keyStart: 0,
         keyStop: 0,
-        step: 0
+        step: 0,
+        subcommands: {
+          doctor: {
+            arity: 2,
+            flags: [
+              "admin",
+              "noscript",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            requestPolicy: "all_nodes",
+            responsePolicy: "special",
+            step: 0
+          },
+          graph: {
+            arity: 3,
+            flags: [
+              "admin",
+              "noscript",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            requestPolicy: "all_nodes",
+            responsePolicy: "special",
+            step: 0
+          },
+          help: {
+            arity: 2,
+            flags: [
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          histogram: {
+            arity: -2,
+            flags: [
+              "admin",
+              "noscript",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            requestPolicy: "all_nodes",
+            responsePolicy: "special",
+            step: 0
+          },
+          history: {
+            arity: 3,
+            flags: [
+              "admin",
+              "noscript",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            requestPolicy: "all_nodes",
+            responsePolicy: "special",
+            step: 0
+          },
+          latest: {
+            arity: 2,
+            flags: [
+              "admin",
+              "noscript",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            requestPolicy: "all_nodes",
+            responsePolicy: "special",
+            step: 0
+          },
+          reset: {
+            arity: -2,
+            flags: [
+              "admin",
+              "noscript",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            requestPolicy: "all_nodes",
+            responsePolicy: "agg_sum",
+            step: 0
+          }
+        }
       },
       lcs: {
         arity: -3,
@@ -19970,6 +21174,16 @@ var require_commands = __commonJS({
       },
       lmove: {
         arity: 5,
+        flags: [
+          "write",
+          "denyoom"
+        ],
+        keyStart: 1,
+        keyStop: 2,
+        step: 1
+      },
+      lmovem: {
+        arity: -5,
         flags: [
           "write",
           "denyoom"
@@ -20081,7 +21295,64 @@ var require_commands = __commonJS({
         flags: [],
         keyStart: 0,
         keyStop: 0,
-        step: 0
+        step: 0,
+        subcommands: {
+          doctor: {
+            arity: 2,
+            flags: [],
+            keyStart: 0,
+            keyStop: 0,
+            requestPolicy: "all_shards",
+            responsePolicy: "special",
+            step: 0
+          },
+          help: {
+            arity: 2,
+            flags: [
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          "malloc-stats": {
+            arity: 2,
+            flags: [],
+            keyStart: 0,
+            keyStop: 0,
+            requestPolicy: "all_shards",
+            responsePolicy: "special",
+            step: 0
+          },
+          purge: {
+            arity: 2,
+            flags: [],
+            keyStart: 0,
+            keyStop: 0,
+            requestPolicy: "all_shards",
+            responsePolicy: "all_succeeded",
+            step: 0
+          },
+          stats: {
+            arity: 2,
+            flags: [],
+            keyStart: 0,
+            keyStop: 0,
+            requestPolicy: "all_shards",
+            responsePolicy: "special",
+            step: 0
+          },
+          usage: {
+            arity: -3,
+            flags: [
+              "readonly"
+            ],
+            keyStart: 2,
+            keyStop: 2,
+            step: 1
+          }
+        }
       },
       mget: {
         arity: -2,
@@ -20091,6 +21362,7 @@ var require_commands = __commonJS({
         ],
         keyStart: 1,
         keyStop: -1,
+        requestPolicy: "multi_shard",
         step: 1
       },
       migrate: {
@@ -20108,7 +21380,62 @@ var require_commands = __commonJS({
         flags: [],
         keyStart: 0,
         keyStop: 0,
-        step: 0
+        step: 0,
+        subcommands: {
+          help: {
+            arity: 2,
+            flags: [
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          list: {
+            arity: 2,
+            flags: [
+              "admin",
+              "noscript"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          load: {
+            arity: -3,
+            flags: [
+              "admin",
+              "noscript",
+              "no_async_loading"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          loadex: {
+            arity: -3,
+            flags: [
+              "admin",
+              "noscript",
+              "no_async_loading"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          unload: {
+            arity: 3,
+            flags: [
+              "admin",
+              "noscript",
+              "no_async_loading"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          }
+        }
       },
       monitor: {
         arity: 1,
@@ -20140,6 +21467,8 @@ var require_commands = __commonJS({
         ],
         keyStart: 1,
         keyStop: -1,
+        requestPolicy: "multi_shard",
+        responsePolicy: "all_succeeded",
         step: 2
       },
       msetex: {
@@ -20151,6 +21480,8 @@ var require_commands = __commonJS({
         ],
         keyStart: 0,
         keyStop: 0,
+        requestPolicy: "multi_shard",
+        responsePolicy: "all_succeeded",
         step: 0
       },
       msetnx: {
@@ -20181,7 +21512,55 @@ var require_commands = __commonJS({
         flags: [],
         keyStart: 0,
         keyStop: 0,
-        step: 0
+        step: 0,
+        subcommands: {
+          encoding: {
+            arity: 3,
+            flags: [
+              "readonly"
+            ],
+            keyStart: 2,
+            keyStop: 2,
+            step: 1
+          },
+          freq: {
+            arity: 3,
+            flags: [
+              "readonly"
+            ],
+            keyStart: 2,
+            keyStop: 2,
+            step: 1
+          },
+          help: {
+            arity: 2,
+            flags: [
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          idletime: {
+            arity: 3,
+            flags: [
+              "readonly"
+            ],
+            keyStart: 2,
+            keyStop: 2,
+            step: 1
+          },
+          refcount: {
+            arity: 3,
+            flags: [
+              "readonly"
+            ],
+            keyStart: 2,
+            keyStop: 2,
+            step: 1
+          }
+        }
       },
       persist: {
         arity: 2,
@@ -20280,6 +21659,8 @@ var require_commands = __commonJS({
         ],
         keyStart: 0,
         keyStop: 0,
+        requestPolicy: "all_shards",
+        responsePolicy: "all_succeeded",
         step: 0
       },
       psetex: {
@@ -20295,6 +21676,7 @@ var require_commands = __commonJS({
       psubscribe: {
         arity: -2,
         flags: [
+          "denyoom",
           "pubsub",
           "noscript",
           "loading",
@@ -20343,7 +21725,74 @@ var require_commands = __commonJS({
         flags: [],
         keyStart: 0,
         keyStop: 0,
-        step: 0
+        step: 0,
+        subcommands: {
+          channels: {
+            arity: -2,
+            flags: [
+              "pubsub",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          help: {
+            arity: 2,
+            flags: [
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          numpat: {
+            arity: 2,
+            flags: [
+              "pubsub",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          numsub: {
+            arity: -2,
+            flags: [
+              "pubsub",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          shardchannels: {
+            arity: -2,
+            flags: [
+              "pubsub",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          shardnumsub: {
+            arity: -2,
+            flags: [
+              "pubsub",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          }
+        }
       },
       punsubscribe: {
         arity: -1,
@@ -20378,6 +21827,8 @@ var require_commands = __commonJS({
         ],
         keyStart: 0,
         keyStop: 0,
+        requestPolicy: "all_shards",
+        responsePolicy: "special",
         step: 0
       },
       readonly: {
@@ -20546,6 +21997,17 @@ var require_commands = __commonJS({
         keyStop: 1,
         step: 1
       },
+      saddex: {
+        arity: -5,
+        flags: [
+          "write",
+          "denyoom",
+          "fast"
+        ],
+        keyStart: 1,
+        keyStop: 1,
+        step: 1
+      },
       save: {
         arity: 1,
         flags: [
@@ -20565,6 +22027,8 @@ var require_commands = __commonJS({
         ],
         keyStart: 0,
         keyStop: 0,
+        requestPolicy: "special",
+        responsePolicy: "special",
         step: 0
       },
       scard: {
@@ -20582,7 +22046,74 @@ var require_commands = __commonJS({
         flags: [],
         keyStart: 0,
         keyStop: 0,
-        step: 0
+        step: 0,
+        subcommands: {
+          debug: {
+            arity: 3,
+            flags: [
+              "noscript"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          exists: {
+            arity: -3,
+            flags: [
+              "noscript"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            requestPolicy: "all_shards",
+            responsePolicy: "agg_logical_and",
+            step: 0
+          },
+          flush: {
+            arity: -2,
+            flags: [
+              "noscript"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            requestPolicy: "all_nodes",
+            responsePolicy: "all_succeeded",
+            step: 0
+          },
+          help: {
+            arity: 2,
+            flags: [
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          kill: {
+            arity: 2,
+            flags: [
+              "noscript",
+              "allow_busy"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            requestPolicy: "all_shards",
+            responsePolicy: "one_succeeded",
+            step: 0
+          },
+          load: {
+            arity: 3,
+            flags: [
+              "noscript",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            requestPolicy: "all_nodes",
+            responsePolicy: "all_succeeded",
+            step: 0
+          }
+        }
       },
       sdiff: {
         arity: -2,
@@ -20592,6 +22123,16 @@ var require_commands = __commonJS({
         keyStart: 1,
         keyStop: -1,
         step: 1
+      },
+      sdiffcard: {
+        arity: -3,
+        flags: [
+          "readonly",
+          "movablekeys"
+        ],
+        keyStart: 0,
+        keyStop: 0,
+        step: 0
       },
       sdiffstore: {
         arity: -3,
@@ -20660,6 +22201,36 @@ var require_commands = __commonJS({
         flags: [
           "write",
           "denyoom"
+        ],
+        keyStart: 1,
+        keyStop: 1,
+        step: 1
+      },
+      sexpire: {
+        arity: -6,
+        flags: [
+          "write",
+          "fast"
+        ],
+        keyStart: 1,
+        keyStop: 1,
+        step: 1
+      },
+      sexpireat: {
+        arity: -6,
+        flags: [
+          "write",
+          "fast"
+        ],
+        keyStart: 1,
+        keyStop: 1,
+        step: 1
+      },
+      sexpiretime: {
+        arity: -5,
+        flags: [
+          "readonly",
+          "fast"
         ],
         keyStart: 1,
         keyStop: 1,
@@ -20735,7 +22306,57 @@ var require_commands = __commonJS({
         flags: [],
         keyStart: 0,
         keyStop: 0,
-        step: 0
+        step: 0,
+        subcommands: {
+          get: {
+            arity: -2,
+            flags: [
+              "admin",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            requestPolicy: "all_nodes",
+            step: 0
+          },
+          help: {
+            arity: 2,
+            flags: [
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          len: {
+            arity: 2,
+            flags: [
+              "admin",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            requestPolicy: "all_nodes",
+            responsePolicy: "agg_sum",
+            step: 0
+          },
+          reset: {
+            arity: 2,
+            flags: [
+              "admin",
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            requestPolicy: "all_nodes",
+            responsePolicy: "all_succeeded",
+            step: 0
+          }
+        }
       },
       smembers: {
         arity: 2,
@@ -20787,10 +22408,60 @@ var require_commands = __commonJS({
         keyStop: 1,
         step: 1
       },
+      spersist: {
+        arity: -5,
+        flags: [
+          "write",
+          "fast"
+        ],
+        keyStart: 1,
+        keyStop: 1,
+        step: 1
+      },
+      spexpire: {
+        arity: -6,
+        flags: [
+          "write",
+          "fast"
+        ],
+        keyStart: 1,
+        keyStop: 1,
+        step: 1
+      },
+      spexpireat: {
+        arity: -6,
+        flags: [
+          "write",
+          "fast"
+        ],
+        keyStart: 1,
+        keyStop: 1,
+        step: 1
+      },
+      spexpiretime: {
+        arity: -5,
+        flags: [
+          "readonly",
+          "fast"
+        ],
+        keyStart: 1,
+        keyStop: 1,
+        step: 1
+      },
       spop: {
         arity: -2,
         flags: [
           "write",
+          "fast"
+        ],
+        keyStart: 1,
+        keyStop: 1,
+        step: 1
+      },
+      spttl: {
+        arity: -5,
+        flags: [
+          "readonly",
           "fast"
         ],
         keyStart: 1,
@@ -20840,6 +22511,7 @@ var require_commands = __commonJS({
       ssubscribe: {
         arity: -2,
         flags: [
+          "denyoom",
           "pubsub",
           "noscript",
           "loading",
@@ -20859,9 +22531,20 @@ var require_commands = __commonJS({
         keyStop: 1,
         step: 1
       },
+      sttl: {
+        arity: -5,
+        flags: [
+          "readonly",
+          "fast"
+        ],
+        keyStart: 1,
+        keyStop: 1,
+        step: 1
+      },
       subscribe: {
         arity: -2,
         flags: [
+          "denyoom",
           "pubsub",
           "noscript",
           "loading",
@@ -20888,6 +22571,16 @@ var require_commands = __commonJS({
         keyStart: 1,
         keyStop: -1,
         step: 1
+      },
+      sunioncard: {
+        arity: -3,
+        flags: [
+          "readonly",
+          "movablekeys"
+        ],
+        keyStart: 0,
+        keyStop: 0,
+        step: 0
       },
       sunionstore: {
         arity: -3,
@@ -20952,7 +22645,18 @@ var require_commands = __commonJS({
         ],
         keyStart: 1,
         keyStop: -1,
+        requestPolicy: "multi_shard",
+        responsePolicy: "agg_sum",
         step: 1
+      },
+      trimslots: {
+        arity: -5,
+        flags: [
+          "write"
+        ],
+        keyStart: 0,
+        keyStop: 0,
+        step: 0
       },
       ttl: {
         arity: 2,
@@ -20982,6 +22686,8 @@ var require_commands = __commonJS({
         ],
         keyStart: 1,
         keyStop: -1,
+        requestPolicy: "multi_shard",
+        responsePolicy: "agg_sum",
         step: 1
       },
       unsubscribe: {
@@ -21009,13 +22715,164 @@ var require_commands = __commonJS({
         keyStop: 0,
         step: 0
       },
+      vadd: {
+        arity: -5,
+        flags: [
+          "write",
+          "denyoom",
+          "module"
+        ],
+        keyStart: 1,
+        keyStop: 1,
+        step: 1
+      },
+      vcard: {
+        arity: 2,
+        flags: [
+          "readonly",
+          "module",
+          "fast"
+        ],
+        keyStart: 1,
+        keyStop: 1,
+        step: 1
+      },
+      vdim: {
+        arity: 2,
+        flags: [
+          "readonly",
+          "module",
+          "fast"
+        ],
+        keyStart: 1,
+        keyStop: 1,
+        step: 1
+      },
+      vemb: {
+        arity: -3,
+        flags: [
+          "readonly",
+          "module",
+          "fast"
+        ],
+        keyStart: 1,
+        keyStop: 1,
+        step: 1
+      },
+      vgetattr: {
+        arity: 3,
+        flags: [
+          "readonly",
+          "module",
+          "fast"
+        ],
+        keyStart: 1,
+        keyStop: 1,
+        step: 1
+      },
+      vinfo: {
+        arity: 2,
+        flags: [
+          "readonly",
+          "module",
+          "fast"
+        ],
+        keyStart: 1,
+        keyStop: 1,
+        step: 1
+      },
+      vismember: {
+        arity: 3,
+        flags: [
+          "readonly",
+          "module"
+        ],
+        keyStart: 1,
+        keyStop: 1,
+        step: 1
+      },
+      vlinks: {
+        arity: -3,
+        flags: [
+          "readonly",
+          "module",
+          "fast"
+        ],
+        keyStart: 1,
+        keyStop: 1,
+        step: 1
+      },
+      vrandmember: {
+        arity: -2,
+        flags: [
+          "readonly",
+          "module"
+        ],
+        keyStart: 1,
+        keyStop: 1,
+        step: 1
+      },
+      vrange: {
+        arity: -4,
+        flags: [
+          "readonly",
+          "module"
+        ],
+        keyStart: 1,
+        keyStop: 1,
+        step: 1
+      },
+      vrem: {
+        arity: 3,
+        flags: [
+          "write",
+          "module"
+        ],
+        keyStart: 1,
+        keyStop: 1,
+        step: 1
+      },
+      vsetattr: {
+        arity: 4,
+        flags: [
+          "write",
+          "module",
+          "fast"
+        ],
+        keyStart: 1,
+        keyStop: 1,
+        step: 1
+      },
+      vsim: {
+        arity: -4,
+        flags: [
+          "readonly",
+          "module"
+        ],
+        keyStart: 1,
+        keyStop: 1,
+        step: 1
+      },
       wait: {
         arity: 3,
         flags: [
-          "noscript"
+          "blocking"
         ],
         keyStart: 0,
         keyStop: 0,
+        requestPolicy: "all_shards",
+        responsePolicy: "agg_min",
+        step: 0
+      },
+      waitaof: {
+        arity: 4,
+        flags: [
+          "blocking"
+        ],
+        keyStart: 0,
+        keyStop: 0,
+        requestPolicy: "all_shards",
+        responsePolicy: "agg_min",
         step: 0
       },
       watch: {
@@ -21041,6 +22898,16 @@ var require_commands = __commonJS({
         keyStop: 1,
         step: 1
       },
+      xackdel: {
+        arity: -6,
+        flags: [
+          "write",
+          "fast"
+        ],
+        keyStart: 1,
+        keyStop: 1,
+        step: 1
+      },
       xadd: {
         arity: -5,
         flags: [
@@ -21054,6 +22921,16 @@ var require_commands = __commonJS({
       },
       xautoclaim: {
         arity: -6,
+        flags: [
+          "write",
+          "fast"
+        ],
+        keyStart: 1,
+        keyStop: 1,
+        step: 1
+      },
+      xcfgset: {
+        arity: -2,
         flags: [
           "write",
           "fast"
@@ -21097,14 +22974,123 @@ var require_commands = __commonJS({
         flags: [],
         keyStart: 0,
         keyStop: 0,
-        step: 0
+        step: 0,
+        subcommands: {
+          create: {
+            arity: -5,
+            flags: [
+              "write",
+              "denyoom"
+            ],
+            keyStart: 2,
+            keyStop: 2,
+            step: 1
+          },
+          createconsumer: {
+            arity: 5,
+            flags: [
+              "write",
+              "denyoom"
+            ],
+            keyStart: 2,
+            keyStop: 2,
+            step: 1
+          },
+          delconsumer: {
+            arity: 5,
+            flags: [
+              "write"
+            ],
+            keyStart: 2,
+            keyStop: 2,
+            step: 1
+          },
+          destroy: {
+            arity: 4,
+            flags: [
+              "write"
+            ],
+            keyStart: 2,
+            keyStop: 2,
+            step: 1
+          },
+          help: {
+            arity: 2,
+            flags: [
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          setid: {
+            arity: -5,
+            flags: [
+              "write"
+            ],
+            keyStart: 2,
+            keyStop: 2,
+            step: 1
+          }
+        }
+      },
+      xidmprecord: {
+        arity: 5,
+        flags: [
+          "write",
+          "denyoom",
+          "fast"
+        ],
+        keyStart: 1,
+        keyStop: 1,
+        step: 1
       },
       xinfo: {
         arity: -2,
         flags: [],
         keyStart: 0,
         keyStop: 0,
-        step: 0
+        step: 0,
+        subcommands: {
+          consumers: {
+            arity: 4,
+            flags: [
+              "readonly"
+            ],
+            keyStart: 2,
+            keyStop: 2,
+            step: 1
+          },
+          groups: {
+            arity: 3,
+            flags: [
+              "readonly"
+            ],
+            keyStart: 2,
+            keyStop: 2,
+            step: 1
+          },
+          help: {
+            arity: 2,
+            flags: [
+              "loading",
+              "stale"
+            ],
+            keyStart: 0,
+            keyStop: 0,
+            step: 0
+          },
+          stream: {
+            arity: -3,
+            flags: [
+              "readonly"
+            ],
+            keyStart: 2,
+            keyStop: 2,
+            step: 1
+          }
+        }
       },
       xlen: {
         arity: 2,
@@ -21299,6 +23285,26 @@ var require_commands = __commonJS({
         keyStop: 1,
         step: 1
       },
+      zmove: {
+        arity: -4,
+        flags: [
+          "write",
+          "denyoom"
+        ],
+        keyStart: 1,
+        keyStop: 2,
+        step: 1
+      },
+      zmovemember: {
+        arity: -6,
+        flags: [
+          "write",
+          "denyoom"
+        ],
+        keyStart: 1,
+        keyStop: 2,
+        step: 1
+      },
       zmpop: {
         arity: -4,
         flags: [
@@ -21386,7 +23392,7 @@ var require_commands = __commonJS({
         step: 1
       },
       zrank: {
-        arity: 3,
+        arity: -3,
         flags: [
           "readonly",
           "fast"
@@ -21460,7 +23466,7 @@ var require_commands = __commonJS({
         step: 1
       },
       zrevrank: {
-        arity: 3,
+        arity: -3,
         flags: [
           "readonly",
           "fast"
@@ -21521,21 +23527,24 @@ var require_built = __commonJS({
       return mod && mod.__esModule ? mod : { "default": mod };
     };
     Object.defineProperty(exports2, "__esModule", { value: true });
-    exports2.getKeyIndexes = exports2.hasFlag = exports2.exists = exports2.list = void 0;
+    exports2.list = void 0;
+    exports2.exists = exists2;
+    exports2.hasFlag = hasFlag;
+    exports2.getKeyIndexes = getKeyIndexes;
     var commands_json_1 = __importDefault(require_commands());
-    exports2.list = Object.keys(commands_json_1.default);
+    var commandMetadata = commands_json_1.default;
+    exports2.list = Object.keys(commandMetadata);
     var flags = {};
     exports2.list.forEach((commandName) => {
-      flags[commandName] = commands_json_1.default[commandName].flags.reduce(function(flags2, flag) {
+      flags[commandName] = commandMetadata[commandName].flags.reduce(function(flags2, flag) {
         flags2[flag] = true;
         return flags2;
       }, {});
     });
     function exists2(commandName, options) {
       commandName = (options === null || options === void 0 ? void 0 : options.caseInsensitive) ? String(commandName).toLowerCase() : commandName;
-      return Boolean(commands_json_1.default[commandName]);
+      return Boolean(commandMetadata[commandName]);
     }
-    exports2.exists = exists2;
     function hasFlag(commandName, flag, options) {
       commandName = (options === null || options === void 0 ? void 0 : options.nameCaseInsensitive) ? String(commandName).toLowerCase() : commandName;
       if (!flags[commandName]) {
@@ -21543,15 +23552,22 @@ var require_built = __commonJS({
       }
       return Boolean(flags[commandName][flag]);
     }
-    exports2.hasFlag = hasFlag;
     function getKeyIndexes(commandName, args, options) {
       commandName = (options === null || options === void 0 ? void 0 : options.nameCaseInsensitive) ? String(commandName).toLowerCase() : commandName;
-      const command = commands_json_1.default[commandName];
+      const command = commandMetadata[commandName];
       if (!command) {
         throw new Error("Unknown command " + commandName);
       }
       if (!Array.isArray(args)) {
         throw new Error("Expect args to be an array");
+      }
+      let resolvedCommand = command;
+      for (let i = 0; i < args.length && resolvedCommand.subcommands; i++) {
+        const subcommand = resolvedCommand.subcommands[String(args[i]).toLowerCase()];
+        if (!subcommand) {
+          break;
+        }
+        resolvedCommand = subcommand;
       }
       const keys = [];
       const parseExternalKey = Boolean(options && options.parseExternalKey);
@@ -21587,7 +23603,9 @@ var require_built = __commonJS({
         case "bzmpop":
           keys.push(...takeDynamicKeys(args, 1));
           break;
+        case "sdiffcard":
         case "sintercard":
+        case "sunioncard":
         case "lmpop":
         case "zunion":
         case "zinter":
@@ -21683,10 +23701,10 @@ var require_built = __commonJS({
           }
           break;
         default:
-          if (command.step > 0) {
-            const keyStart = command.keyStart - 1;
-            const keyStop = command.keyStop > 0 ? command.keyStop : args.length + command.keyStop + 1;
-            for (let i = keyStart; i < keyStop; i += command.step) {
+          if (resolvedCommand.step > 0) {
+            const keyStart = resolvedCommand.keyStart - 1;
+            const keyStop = resolvedCommand.keyStop > 0 ? resolvedCommand.keyStop : args.length + resolvedCommand.keyStop + 1;
+            for (let i = keyStart; i < keyStop; i += resolvedCommand.step) {
               keys.push(i);
             }
           }
@@ -21694,7 +23712,6 @@ var require_built = __commonJS({
       }
       return keys;
     }
-    exports2.getKeyIndexes = getKeyIndexes;
     function getExternalKeyNameLength(key) {
       if (typeof key !== "string") {
         key = String(key);
@@ -21702,73 +23719,6 @@ var require_built = __commonJS({
       const hashPos = key.indexOf("->");
       return hashPos === -1 ? key.length : hashPos;
     }
-  }
-});
-
-// node_modules/standard-as-callback/built/utils.js
-var require_utils2 = __commonJS({
-  "node_modules/standard-as-callback/built/utils.js"(exports2) {
-    "use strict";
-    Object.defineProperty(exports2, "__esModule", { value: true });
-    exports2.tryCatch = exports2.errorObj = void 0;
-    exports2.errorObj = { e: {} };
-    var tryCatchTarget;
-    function tryCatcher(err, val) {
-      try {
-        const target = tryCatchTarget;
-        tryCatchTarget = null;
-        return target.apply(this, arguments);
-      } catch (e) {
-        exports2.errorObj.e = e;
-        return exports2.errorObj;
-      }
-    }
-    function tryCatch(fn) {
-      tryCatchTarget = fn;
-      return tryCatcher;
-    }
-    exports2.tryCatch = tryCatch;
-  }
-});
-
-// node_modules/standard-as-callback/built/index.js
-var require_built2 = __commonJS({
-  "node_modules/standard-as-callback/built/index.js"(exports2) {
-    "use strict";
-    Object.defineProperty(exports2, "__esModule", { value: true });
-    var utils_1 = require_utils2();
-    function throwLater(e) {
-      setTimeout(function() {
-        throw e;
-      }, 0);
-    }
-    function asCallback(promise, nodeback, options) {
-      if (typeof nodeback === "function") {
-        promise.then((val) => {
-          let ret;
-          if (options !== void 0 && Object(options).spread && Array.isArray(val)) {
-            ret = utils_1.tryCatch(nodeback).apply(void 0, [null].concat(val));
-          } else {
-            ret = val === void 0 ? utils_1.tryCatch(nodeback)(null) : utils_1.tryCatch(nodeback)(null, val);
-          }
-          if (ret === utils_1.errorObj) {
-            throwLater(ret.e);
-          }
-        }, (cause) => {
-          if (!cause) {
-            const newReason = new Error(cause + "");
-            Object.assign(newReason, { cause });
-            cause = newReason;
-          }
-          const ret = utils_1.tryCatch(nodeback)(cause);
-          if (ret === utils_1.errorObj) {
-            throwLater(ret.e);
-          }
-        });
-      }
-      return promise;
-    }
-    exports2.default = asCallback;
   }
 });
 
@@ -21933,9 +23883,77 @@ var require_redis_errors = __commonJS({
   }
 });
 
-// node_modules/cluster-key-slot/lib/index.js
-var require_lib = __commonJS({
-  "node_modules/cluster-key-slot/lib/index.js"(exports2, module2) {
+// node_modules/standard-as-callback/built/utils.js
+var require_utils2 = __commonJS({
+  "node_modules/standard-as-callback/built/utils.js"(exports2) {
+    "use strict";
+    Object.defineProperty(exports2, "__esModule", { value: true });
+    exports2.tryCatch = exports2.errorObj = void 0;
+    exports2.errorObj = { e: {} };
+    var tryCatchTarget;
+    function tryCatcher(err, val) {
+      try {
+        const target = tryCatchTarget;
+        tryCatchTarget = null;
+        return target.apply(this, arguments);
+      } catch (e) {
+        exports2.errorObj.e = e;
+        return exports2.errorObj;
+      }
+    }
+    function tryCatch(fn) {
+      tryCatchTarget = fn;
+      return tryCatcher;
+    }
+    exports2.tryCatch = tryCatch;
+  }
+});
+
+// node_modules/standard-as-callback/built/index.js
+var require_built2 = __commonJS({
+  "node_modules/standard-as-callback/built/index.js"(exports2) {
+    "use strict";
+    Object.defineProperty(exports2, "__esModule", { value: true });
+    var utils_1 = require_utils2();
+    function throwLater(e) {
+      setTimeout(function() {
+        throw e;
+      }, 0);
+    }
+    function asCallback(promise, nodeback, options) {
+      if (typeof nodeback === "function") {
+        promise.then((val) => {
+          let ret;
+          if (options !== void 0 && Object(options).spread && Array.isArray(val)) {
+            ret = utils_1.tryCatch(nodeback).apply(void 0, [null].concat(val));
+          } else {
+            ret = val === void 0 ? utils_1.tryCatch(nodeback)(null) : utils_1.tryCatch(nodeback)(null, val);
+          }
+          if (ret === utils_1.errorObj) {
+            throwLater(ret.e);
+          }
+        }, (cause) => {
+          if (!cause) {
+            const newReason = new Error(cause + "");
+            Object.assign(newReason, { cause });
+            cause = newReason;
+          }
+          const ret = utils_1.tryCatch(nodeback)(cause);
+          if (ret === utils_1.errorObj) {
+            throwLater(ret.e);
+          }
+        });
+      }
+      return promise;
+    }
+    exports2.default = asCallback;
+  }
+});
+
+// node_modules/ioredis/built/utils/calculateSlot.js
+var require_calculateSlot = __commonJS({
+  "node_modules/ioredis/built/utils/calculateSlot.js"(exports2, module2) {
+    "use strict";
     var lookup = [
       0,
       4129,
@@ -22194,12 +24212,12 @@ var require_lib = __commonJS({
       3793,
       7920
     ];
-    var toUTF8Array = function toUTF8Array2(str) {
-      var char;
-      var i = 0;
-      var p = 0;
-      var utf8 = [];
-      var len = str.length;
+    function toUTF8Array(str) {
+      let char;
+      let i = 0;
+      let p = 0;
+      const utf8 = [];
+      const len = str.length;
       for (; i < len; i++) {
         char = str.charCodeAt(i);
         if (char < 128) {
@@ -22214,45 +24232,54 @@ var require_lib = __commonJS({
           utf8[p++] = char >> 6 & 63 | 128;
           utf8[p++] = char & 63 | 128;
         } else {
+          if ((char & 63488) === 55296) {
+            char = 65533;
+          }
           utf8[p++] = char >> 12 | 224;
           utf8[p++] = char >> 6 & 63 | 128;
           utf8[p++] = char & 63 | 128;
         }
       }
       return utf8;
-    };
-    var generate = module2.exports = function generate2(str) {
-      var char;
-      var i = 0;
-      var start = -1;
-      var result = 0;
-      var resultHash = 0;
-      var utf8 = typeof str === "string" ? toUTF8Array(str) : str;
-      var len = utf8.length;
+    }
+    function generate(str) {
+      let char;
+      let i = 0;
+      let start = -1;
+      let done = false;
+      let result = 0;
+      let resultHash = 0;
+      const utf8 = typeof str === "string" ? toUTF8Array(str) : str;
+      const len = utf8.length;
       while (i < len) {
         char = utf8[i++];
-        if (start === -1) {
-          if (char === 123) {
+        if (done || start === -1) {
+          if (!done && char === 123) {
             start = i;
           }
         } else if (char !== 125) {
           resultHash = lookup[(char ^ resultHash >> 8) & 255] ^ resultHash << 8;
         } else if (i - 1 !== start) {
           return resultHash & 16383;
+        } else {
+          done = true;
         }
         result = lookup[(char ^ result >> 8) & 255] ^ result << 8;
       }
       return result & 16383;
-    };
-    module2.exports.generateMulti = function generateMulti(keys) {
-      var i = 1;
-      var len = keys.length;
-      var base = generate(keys[0]);
+    }
+    var calculateSlot = generate;
+    calculateSlot.generateMulti = function generateMulti(keys) {
+      let i = 1;
+      const len = keys.length;
+      const base = generate(keys[0]);
       while (i < len) {
-        if (generate(keys[i++]) !== base) return -1;
+        if (generate(keys[i++]) !== base)
+          return -1;
       }
       return base;
     };
+    module2.exports = calculateSlot;
   }
 });
 
@@ -22348,9 +24375,13 @@ var require_lodash = __commonJS({
     "use strict";
     var __createBinding = exports2 && exports2.__createBinding || (Object.create ? (function(o, m, k, k2) {
       if (k2 === void 0) k2 = k;
-      Object.defineProperty(o, k2, { enumerable: true, get: function() {
-        return m[k];
-      } });
+      var desc = Object.getOwnPropertyDescriptor(m, k);
+      if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+        desc = { enumerable: true, get: function() {
+          return m[k];
+        } };
+      }
+      Object.defineProperty(o, k2, desc);
     }) : (function(o, m, k, k2) {
       if (k2 === void 0) k2 = k;
       o[k2] = m[k];
@@ -23259,9 +25290,7 @@ var require_utils3 = __commonJS({
   "node_modules/ioredis/built/utils/index.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
-    exports2.noop = exports2.isArguments = exports2.defaults = exports2.Debug = exports2.getPackageMeta = exports2.zipMap = exports2.CONNECTION_CLOSED_ERROR_MSG = exports2.shuffle = exports2.sample = exports2.resolveTLSProfile = exports2.parseURL = exports2.optimizeErrorStack = exports2.toArg = exports2.convertMapToArray = exports2.convertObjectToArray = exports2.timeout = exports2.packObject = exports2.isInt = exports2.wrapMultiResult = exports2.convertBufferToString = void 0;
-    var fs_1 = require("fs");
-    var path_1 = require("path");
+    exports2.noop = exports2.isArguments = exports2.defaults = exports2.Debug = exports2.zipMap = exports2.isResp2SubscriberMode = exports2.CONNECTION_CLOSED_ERROR_MSG = exports2.shuffle = exports2.sample = exports2.resolveTLSProfile = exports2.parseURL = exports2.optimizeErrorStack = exports2.toError = exports2.toArg = exports2.convertMapToArray = exports2.convertObjectToArray = exports2.timeout = exports2.packObject = exports2.isInt = exports2.wrapMultiResult = exports2.convertBufferToString = void 0;
     var lodash_1 = require_lodash();
     Object.defineProperty(exports2, "defaults", { enumerable: true, get: function() {
       return lodash_1.defaults;
@@ -23287,9 +25316,35 @@ var require_utils3 = __commonJS({
         }
         return res;
       }
+      if (isPlainObject(value)) {
+        const keys = Object.keys(value);
+        const res = {};
+        for (const element of keys) {
+          const item = value[element];
+          const converted = item instanceof Buffer && encoding === "utf8" ? item.toString() : convertBufferToString(item, encoding);
+          if (element === "__proto__" || element === "constructor") {
+            Object.defineProperty(res, element, {
+              value: converted,
+              configurable: true,
+              enumerable: true,
+              writable: true
+            });
+          } else {
+            res[element] = converted;
+          }
+        }
+        return res;
+      }
       return value;
     }
     exports2.convertBufferToString = convertBufferToString;
+    function isPlainObject(value) {
+      if (value === null || typeof value !== "object") {
+        return false;
+      }
+      const proto = Object.getPrototypeOf(value);
+      return proto === Object.prototype || proto === null;
+    }
     function wrapMultiResult(arr) {
       if (!arr) {
         return null;
@@ -23358,9 +25413,16 @@ var require_utils3 = __commonJS({
       if (arg === null || typeof arg === "undefined") {
         return "";
       }
+      if (typeof arg === "number" && Number.isInteger(arg) && !Number.isSafeInteger(arg)) {
+        return BigInt(arg).toString();
+      }
       return String(arg);
     }
     exports2.toArg = toArg;
+    function toError(value) {
+      return value instanceof Error ? value : new Error(String(value));
+    }
+    exports2.toError = toError;
     function optimizeErrorStack(error2, friendlyStack, filterPath) {
       const stacks = friendlyStack.split("\n");
       let lines = "";
@@ -23448,10 +25510,10 @@ var require_utils3 = __commonJS({
       return value;
     }
     function resolveTLSProfile(options) {
-      let tls = options === null || options === void 0 ? void 0 : options.tls;
+      let tls = options?.tls;
       if (typeof tls === "string")
         tls = { profile: tls };
-      const profile = TLSProfiles_1.default[tls === null || tls === void 0 ? void 0 : tls.profile];
+      const profile = TLSProfiles_1.default[tls?.profile];
       if (profile) {
         tls = Object.assign({}, profile, tls);
         delete tls.profile;
@@ -23479,6 +25541,10 @@ var require_utils3 = __commonJS({
     }
     exports2.shuffle = shuffle;
     exports2.CONNECTION_CLOSED_ERROR_MSG = "Connection is closed.";
+    function isResp2SubscriberMode(condition) {
+      return Boolean(condition?.subscriber) && condition?.protocol !== 3;
+    }
+    exports2.isResp2SubscriberMode = isResp2SubscriberMode;
     function zipMap(keys, values) {
       const map = /* @__PURE__ */ new Map();
       keys.forEach((key, index) => {
@@ -23487,27 +25553,6 @@ var require_utils3 = __commonJS({
       return map;
     }
     exports2.zipMap = zipMap;
-    var cachedPackageMeta = null;
-    async function getPackageMeta() {
-      if (cachedPackageMeta) {
-        return cachedPackageMeta;
-      }
-      try {
-        const filePath = (0, path_1.resolve)(__dirname, "..", "..", "package.json");
-        const data = await fs_1.promises.readFile(filePath, "utf8");
-        const parsed = JSON.parse(data);
-        cachedPackageMeta = {
-          version: parsed.version
-        };
-        return cachedPackageMeta;
-      } catch (err) {
-        cachedPackageMeta = {
-          version: "error-fetching-version"
-        };
-        return cachedPackageMeta;
-      }
-    }
-    exports2.getPackageMeta = getPackageMeta;
   }
 });
 
@@ -23570,17 +25615,236 @@ var require_argumentParsers = __commonJS({
   }
 });
 
+// node_modules/ioredis/built/replyTransformers.js
+var require_replyTransformers = __commonJS({
+  "node_modules/ioredis/built/replyTransformers.js"(exports2) {
+    "use strict";
+    Object.defineProperty(exports2, "__esModule", { value: true });
+    exports2.sortedSetWithScorePairCommands = exports2.transformStreamReadReply = exports2.transformPairReply = exports2.transformVsimReply = exports2.wrapStreamMapPairs = exports2.flattenNestedArrayItems = exports2.passthroughReplyTransformer = void 0;
+    var passthroughReplyTransformer = function(result) {
+      return result;
+    };
+    exports2.passthroughReplyTransformer = passthroughReplyTransformer;
+    var flattenNestedArrayItems = function(result) {
+      if (!Array.isArray(result)) {
+        return result;
+      }
+      let flat = null;
+      for (let i = 0; i < result.length; i++) {
+        const item = result[i];
+        if (Array.isArray(item)) {
+          if (!flat) {
+            flat = result.slice(0, i);
+          }
+          flat.push(...item);
+        } else if (flat) {
+          flat.push(item);
+        }
+      }
+      return flat ?? result;
+    };
+    exports2.flattenNestedArrayItems = flattenNestedArrayItems;
+    var flattenPairTransformers = {
+      2: {
+        legacy: exports2.passthroughReplyTransformer,
+        resp3: exports2.passthroughReplyTransformer
+      },
+      3: {
+        legacy: exports2.flattenNestedArrayItems,
+        resp3: exports2.passthroughReplyTransformer
+      }
+    };
+    var vsimTransformers = {
+      2: {
+        legacy: exports2.flattenNestedArrayItems,
+        resp3: exports2.passthroughReplyTransformer
+      },
+      3: {
+        legacy: exports2.flattenNestedArrayItems,
+        resp3: exports2.passthroughReplyTransformer
+      }
+    };
+    var wrapStreamMapPairs = function(result) {
+      if (!Array.isArray(result)) {
+        return result;
+      }
+      const wrapped = [];
+      for (let i = 0; i < result.length; i += 2) {
+        wrapped.push([result[i], result[i + 1]]);
+      }
+      return wrapped;
+    };
+    exports2.wrapStreamMapPairs = wrapStreamMapPairs;
+    var streamReadTransformers = {
+      2: {
+        legacy: exports2.passthroughReplyTransformer,
+        resp3: exports2.passthroughReplyTransformer
+      },
+      3: {
+        legacy: exports2.wrapStreamMapPairs,
+        resp3: exports2.passthroughReplyTransformer
+      }
+    };
+    var transformVsimReply = function(result, context) {
+      return vsimTransformers[context.protocol][context.replyMapping](result, context);
+    };
+    exports2.transformVsimReply = transformVsimReply;
+    var transformPairReply = function(result, context) {
+      return flattenPairTransformers[context.protocol][context.replyMapping](result, context);
+    };
+    exports2.transformPairReply = transformPairReply;
+    var transformStreamReadReply = function(result, context) {
+      return streamReadTransformers[context.protocol][context.replyMapping](result, context);
+    };
+    exports2.transformStreamReadReply = transformStreamReadReply;
+    exports2.sortedSetWithScorePairCommands = [
+      "zdiff",
+      "zinter",
+      "zpopmax",
+      "zpopmin",
+      "zunion",
+      "zrandmember",
+      "zrange",
+      "zrangebyscore",
+      "zrevrange",
+      "zrevrangebyscore"
+    ];
+  }
+});
+
 // node_modules/ioredis/built/Command.js
 var require_Command = __commonJS({
   "node_modules/ioredis/built/Command.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     var commands_1 = require_built();
-    var calculateSlot = require_lib();
+    var calculateSlot = require_calculateSlot();
     var standard_as_callback_1 = require_built2();
     var utils_1 = require_utils3();
     var argumentParsers_1 = require_argumentParsers();
+    var replyTransformers_1 = require_replyTransformers();
+    var caseInsensitiveReplyTransformers = /* @__PURE__ */ new Set([
+      replyTransformers_1.transformPairReply,
+      replyTransformers_1.transformStreamReadReply,
+      replyTransformers_1.transformVsimReply
+    ]);
     var Command2 = class _Command {
+      /**
+       * Check whether the command has the flag
+       */
+      static checkFlag(flagName, commandName) {
+        commandName = commandName.toLowerCase();
+        return !!this.getFlagMap()[flagName][commandName];
+      }
+      /**
+       * Returns the arguments of a command with credentials replaced by `"[REDACTED]"`,
+       * so that the command can be attached to errors and logged safely:
+       *
+       * - `AUTH`: all arguments
+       * - `HELLO ... AUTH username password`: the username and the password
+       * - `MIGRATE ... AUTH password` / `AUTH2 username password`: the credentials
+       * - `ACL SETUSER username ...rules`: the password rules (`>`, `<`, `#` and `!`)
+       * - `CONFIG SET parameter value ...`: the values
+       * - `SENTINEL SET master option value ...`: the values of `auth-pass` and `auth-user`
+       * - `SENTINEL CONFIG SET parameter value ...`: the values
+       *
+       * Other commands get their arguments back unchanged.
+       */
+      static redactSensitiveArgs(commandName, args) {
+        if (!_Command.checkFlag("SENSITIVE_ARGS_COMMANDS", commandName)) {
+          return args;
+        }
+        const token = (index) => index < args.length ? String(args[index]).toLowerCase() : void 0;
+        const redacted = args.slice();
+        const redact = (index) => {
+          if (index < redacted.length) {
+            redacted[index] = "[REDACTED]";
+          }
+        };
+        const redactParameterValues = (start) => {
+          const malformed = (args.length - start) % 2 !== 0;
+          for (let i = start; i < args.length; i++) {
+            if (malformed || (i - start) % 2 === 1) {
+              redact(i);
+            }
+          }
+        };
+        switch (commandName.toLowerCase()) {
+          case "auth":
+            return args.map(() => "[REDACTED]");
+          case "hello":
+            for (let i = 0; i < args.length; i++) {
+              if (token(i) === "auth") {
+                redact(i + 1);
+                redact(i + 2);
+                i += 2;
+              } else if (token(i) === "setname") {
+                i += 1;
+              }
+            }
+            return redacted;
+          case "migrate":
+            for (let i = 3; i < args.length; i++) {
+              if (token(i) === "auth") {
+                redact(i + 1);
+                i += 1;
+              } else if (token(i) === "auth2") {
+                redact(i + 1);
+                redact(i + 2);
+                i += 2;
+              } else if (token(i) === "keys") {
+                break;
+              }
+            }
+            return redacted;
+          case "acl":
+            if (token(0) === "setuser") {
+              for (let i = 2; i < args.length; i++) {
+                if (/^[><#!]/.test(String(args[i]))) {
+                  redact(i);
+                }
+              }
+            }
+            return redacted;
+          case "config":
+            if (token(0) === "set") {
+              redactParameterValues(1);
+            }
+            return redacted;
+          case "sentinel":
+            if (token(0) === "set") {
+              for (let i = 2; i < args.length; i++) {
+                if (token(i) === "auth-pass" || token(i) === "auth-user") {
+                  redact(i + 1);
+                  i += 1;
+                }
+              }
+            } else if (token(0) === "config" && token(1) === "set") {
+              redactParameterValues(2);
+            }
+            return redacted;
+          default:
+            return args;
+        }
+      }
+      static setArgumentTransformer(name, func) {
+        this._transformer.argument[name] = func;
+      }
+      static setReplyTransformer(name, func) {
+        this._transformer.reply[name] = func;
+      }
+      static getFlagMap() {
+        if (!this.flagMap) {
+          this.flagMap = Object.keys(_Command.FLAGS).reduce((map, flagName) => {
+            map[flagName] = {};
+            _Command.FLAGS[flagName].forEach((commandName) => {
+              map[flagName][commandName] = true;
+            });
+            return map;
+          }, {});
+        }
+        return this.flagMap;
+      }
       /**
        * Creates an instance of Command.
        * @param name Command name
@@ -23594,8 +25858,11 @@ var require_Command = __commonJS({
         this.inTransaction = false;
         this.isTraced = false;
         this.isResolved = false;
+        this.isSettled = false;
         this.transformed = false;
         this.replyEncoding = options.replyEncoding;
+        this.protocol = 2;
+        this.replyMapping = "legacy";
         this.errorStack = options.errorStack;
         this.args = args.flat();
         this.callback = callback;
@@ -23619,31 +25886,6 @@ var require_Command = __commonJS({
           this.isReadOnly = true;
         }
       }
-      /**
-       * Check whether the command has the flag
-       */
-      static checkFlag(flagName, commandName) {
-        commandName = commandName.toLowerCase();
-        return !!this.getFlagMap()[flagName][commandName];
-      }
-      static setArgumentTransformer(name, func) {
-        this._transformer.argument[name] = func;
-      }
-      static setReplyTransformer(name, func) {
-        this._transformer.reply[name] = func;
-      }
-      static getFlagMap() {
-        if (!this.flagMap) {
-          this.flagMap = Object.keys(_Command.FLAGS).reduce((map, flagName) => {
-            map[flagName] = {};
-            _Command.FLAGS[flagName].forEach((commandName) => {
-              map[flagName][commandName] = true;
-            });
-            return map;
-          }, {});
-        }
-        return this.flagMap;
-      }
       getSlot() {
         if (typeof this.slot === "undefined") {
           const key = this.getKeys()[0];
@@ -23653,6 +25895,10 @@ var require_Command = __commonJS({
       }
       getKeys() {
         return this._iterateKeys();
+      }
+      setReplyContext(context) {
+        this.protocol = context?.protocol ?? 2;
+        this.replyMapping = context?.replyMapping ?? "legacy";
       }
       /**
        * Convert command to writable buffer or string
@@ -23706,9 +25952,19 @@ var require_Command = __commonJS({
         if (this.replyEncoding) {
           result = (0, utils_1.convertBufferToString)(result, this.replyEncoding);
         }
-        const transformer = _Command._transformer.reply[this.name];
+        let transformer = _Command._transformer.reply[this.name];
+        if (!transformer) {
+          const lowercaseTransformer = _Command._transformer.reply[this.name.toLowerCase()];
+          if (caseInsensitiveReplyTransformers.has(lowercaseTransformer)) {
+            transformer = lowercaseTransformer;
+          }
+        }
         if (transformer) {
-          result = transformer(result);
+          result = transformer(result, {
+            commandName: this.name,
+            protocol: this.protocol,
+            replyMapping: this.replyMapping
+          });
         }
         return result;
       }
@@ -23716,14 +25972,35 @@ var require_Command = __commonJS({
        * Set the wait time before terminating the attempt to execute a command
        * and generating an error.
        */
-      setTimeout(ms) {
+      setTimeout(ms, createTimeoutError) {
         if (!this._commandTimeoutTimer) {
+          this._commandDeadline = Date.now() + ms;
           this._commandTimeoutTimer = setTimeout(() => {
-            if (!this.isResolved) {
-              this.reject(new Error("Command timed out"));
+            if (!this.isSettled) {
+              this.reject(createTimeoutError ? createTimeoutError() : new Error("Command timed out"));
             }
           }, ms);
         }
+      }
+      /**
+       * Extend a running command timeout so that it expires no earlier than
+       * `ms` from now. The deadline is only ever extended, never shortened, and
+       * a command without a running timeout is left untouched. The timeout error
+       * is always replaced, even when the deadline stays unchanged.
+       */
+      extendTimeout(ms, createTimeoutError) {
+        if (!this._commandTimeoutTimer || this.isSettled) {
+          return;
+        }
+        const proposed = Date.now() + ms;
+        const deadline = this._commandDeadline === void 0 ? proposed : Math.max(this._commandDeadline, proposed);
+        clearTimeout(this._commandTimeoutTimer);
+        this._commandDeadline = deadline;
+        this._commandTimeoutTimer = setTimeout(() => {
+          if (!this.isSettled) {
+            this.reject(createTimeoutError ? createTimeoutError() : new Error("Command timed out"));
+          }
+        }, deadline - Date.now());
       }
       /**
        * Set a timeout for blocking commands.
@@ -23749,7 +26026,7 @@ var require_Command = __commonJS({
           return;
         }
         this._blockingTimeoutTimer = setTimeout(() => {
-          if (this.isResolved) {
+          if (this.isSettled) {
             this._blockingTimeoutTimer = void 0;
             return;
           }
@@ -23769,6 +26046,12 @@ var require_Command = __commonJS({
           return void 0;
         }
         const name = this.name.toLowerCase();
+        if (name === "blmovem") {
+          return (0, argumentParsers_1.parseSecondsArgument)(args[4]);
+        }
+        if (name === "bzmove") {
+          return (0, argumentParsers_1.parseSecondsArgument)(args[3]);
+        }
         if (_Command.checkFlag("LAST_ARG_TIMEOUT_COMMANDS", name)) {
           return (0, argumentParsers_1.parseSecondsArgument)(args[args.length - 1]);
         }
@@ -23780,9 +26063,6 @@ var require_Command = __commonJS({
         }
         return void 0;
       }
-      /**
-       * Clear the command and blocking timers
-       */
       _clearTimers() {
         const existingTimer = this._commandTimeoutTimer;
         if (existingTimer) {
@@ -23796,6 +26076,8 @@ var require_Command = __commonJS({
         }
       }
       initPromise() {
+        this.isResolved = false;
+        this.isSettled = false;
         const promise = new Promise((resolve, reject) => {
           if (!this.transformed) {
             this.transformed = true;
@@ -23808,6 +26090,7 @@ var require_Command = __commonJS({
           this.resolve = this._convertValue(resolve);
           this.reject = (err) => {
             this._clearTimers();
+            this.isSettled = true;
             if (this.errorStack) {
               reject((0, utils_1.optimizeErrorStack)(err, this.errorStack.stack, __dirname));
             } else {
@@ -23844,6 +26127,7 @@ var require_Command = __commonJS({
             this._clearTimers();
             resolve(this.transformReply(value));
             this.isResolved = true;
+            this.isSettled = true;
           } catch (err) {
             this.reject(err);
           }
@@ -23851,7 +26135,6 @@ var require_Command = __commonJS({
         };
       }
     };
-    exports2.default = Command2;
     Command2.FLAGS = {
       VALID_IN_SUBSCRIBER_MODE: [
         "subscribe",
@@ -23867,13 +26150,22 @@ var require_Command = __commonJS({
       ENTER_SUBSCRIBER_MODE: ["subscribe", "psubscribe", "ssubscribe"],
       EXIT_SUBSCRIBER_MODE: ["unsubscribe", "punsubscribe", "sunsubscribe"],
       WILL_DISCONNECT: ["quit"],
-      HANDSHAKE_COMMANDS: ["auth", "select", "client", "readonly", "info"],
+      HANDSHAKE_COMMANDS: [
+        "auth",
+        "hello",
+        "select",
+        "client",
+        "readonly",
+        "info"
+      ],
       IGNORE_RECONNECT_ON_ERROR: ["client"],
       BLOCKING_COMMANDS: [
         "blpop",
         "brpop",
         "brpoplpush",
         "blmove",
+        "blmovem",
+        "bzmove",
         "bzpopmin",
         "bzpopmax",
         "bzmpop",
@@ -23890,12 +26182,21 @@ var require_Command = __commonJS({
         "bzpopmax"
       ],
       FIRST_ARG_TIMEOUT_COMMANDS: ["bzmpop", "blmpop"],
-      BLOCK_OPTION_COMMANDS: ["xread", "xreadgroup"]
+      BLOCK_OPTION_COMMANDS: ["xread", "xreadgroup"],
+      SENSITIVE_ARGS_COMMANDS: [
+        "auth",
+        "hello",
+        "migrate",
+        "acl",
+        "config",
+        "sentinel"
+      ]
     };
     Command2._transformer = {
       argument: {},
       reply: {}
     };
+    exports2.default = Command2;
     var msetArgumentTransformer = function(args) {
       if (args.length === 1) {
         if (args[0] instanceof Map) {
@@ -23943,6 +26244,13 @@ var require_Command = __commonJS({
       }
       return result;
     });
+    Command2.setReplyTransformer("vsim", replyTransformers_1.transformVsimReply);
+    Command2.setReplyTransformer("hrandfield", replyTransformers_1.transformPairReply);
+    Command2.setReplyTransformer("xread", replyTransformers_1.transformStreamReadReply);
+    Command2.setReplyTransformer("xreadgroup", replyTransformers_1.transformStreamReadReply);
+    for (const command of replyTransformers_1.sortedSetWithScorePairCommands) {
+      Command2.setReplyTransformer(command, replyTransformers_1.transformPairReply);
+    }
     var MixedBuffers = class {
       constructor() {
         this.length = 0;
@@ -23982,8 +26290,8 @@ var require_ClusterAllFailedError = __commonJS({
         return this.constructor.name;
       }
     };
-    exports2.default = ClusterAllFailedError;
     ClusterAllFailedError.defaultMessage = "Failed to refresh slots cache.";
+    exports2.default = ClusterAllFailedError;
   }
 });
 
@@ -24006,10 +26314,10 @@ var require_ScanStream = __commonJS({
           return;
         }
         const args = [this._redisCursor];
-        if (this.opt.key) {
+        if (this.opt.key !== void 0) {
           args.unshift(this.opt.key);
         }
-        if (this.opt.match) {
+        if (this.opt.match !== void 0) {
           args.push("MATCH", this.opt.match);
         }
         if (this.opt.type) {
@@ -24048,11 +26356,11 @@ var require_autoPipelining = __commonJS({
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.executeWithAutoPipelining = exports2.getFirstValueInFlattenedArray = exports2.shouldUseAutoPipelining = exports2.notAllowedAutoPipelineCommands = exports2.kCallbacks = exports2.kExec = void 0;
     var lodash_1 = require_lodash();
-    var calculateSlot = require_lib();
+    var calculateSlot = require_calculateSlot();
     var standard_as_callback_1 = require_built2();
     var commands_1 = require_built();
-    exports2.kExec = Symbol("exec");
-    exports2.kCallbacks = Symbol("callbacks");
+    exports2.kExec = /* @__PURE__ */ Symbol("exec");
+    exports2.kCallbacks = /* @__PURE__ */ Symbol("callbacks");
     exports2.notAllowedAutoPipelineCommands = [
       "auth",
       "info",
@@ -24064,9 +26372,14 @@ var require_autoPipelining = __commonJS({
       "subscribe",
       "psubscribe",
       "unsubscribe",
-      "unpsubscribe",
+      "punsubscribe",
+      "ssubscribe",
+      "sunsubscribe",
       "select",
-      "client"
+      "client",
+      "hello",
+      "readonly",
+      "himport"
     ];
     function executeAutoPipeline(client, slotKey) {
       if (client._runningAutoPipelines.has(slotKey)) {
@@ -24126,7 +26439,14 @@ var require_autoPipelining = __commonJS({
           nameCaseInsensitive: true
         });
         if (keyIndexes.length) {
-          return flattenedArgs[keyIndexes[0]];
+          const key = flattenedArgs[keyIndexes[0]];
+          if (key instanceof Map) {
+            return key.keys().next().value;
+          }
+          if (typeof key === "object" && key !== null && !Buffer.isBuffer(key)) {
+            return Object.keys(key)[0];
+          }
+          return key;
         }
       }
       return getFirstValueInFlattenedArray(args);
@@ -24145,8 +26465,14 @@ var require_autoPipelining = __commonJS({
           });
         }), callback);
       }
-      const prefix = client.options.keyPrefix || "";
-      let slotKey = client.isCluster ? client.slots[calculateSlot(`${prefix}${getFirstKeyForCommand(commandName, args)}`)].join(",") : "main";
+      let slotKey = "main";
+      if (client.isCluster) {
+        const prefix = client.options.keyPrefix || "";
+        const key = getFirstKeyForCommand(commandName, args);
+        const slot = Buffer.isBuffer(key) ? calculateSlot(Buffer.concat([Buffer.from(prefix), key])) : calculateSlot(`${prefix}${key}`);
+        const nodeKeys = client.slots[slot];
+        slotKey = nodeKeys ? nodeKeys.join(",") : `#slot:${slot}`;
+      }
       if (client.isCluster && client.options.scaleReads !== "master") {
         const isReadOnly = (0, commands_1.exists)(commandName) && (0, commands_1.hasFlag)(commandName, "readonly");
         slotKey += isReadOnly ? ":read" : ":write";
@@ -24163,6 +26489,12 @@ var require_autoPipelining = __commonJS({
         setImmediate(executeAutoPipeline, client, slotKey);
       }
       const autoPipelinePromise = new Promise(function(resolve, reject) {
+        if (functionName === "call") {
+          args.unshift(commandName);
+        }
+        const isDynamicCommand = Object.prototype.hasOwnProperty.call(client.scriptsSet, commandName) || client.addedBuiltinSet.has(commandName);
+        const command = isDynamicCommand ? client[functionName] : pipeline[functionName];
+        command.call(pipeline, ...args);
         pipeline[exports2.kCallbacks].push(function(err, value) {
           if (err) {
             reject(err);
@@ -24170,10 +26502,6 @@ var require_autoPipelining = __commonJS({
           }
           resolve(value);
         });
-        if (functionName === "call") {
-          args.unshift(commandName);
-        }
-        pipeline[functionName](...args);
       });
       return (0, standard_as_callback_1.default)(autoPipelinePromise, callback);
     }
@@ -24362,12 +26690,420 @@ var require_Commander = __commonJS({
   }
 });
 
+// node_modules/ioredis/built/himport/HimportCoordinator.js
+var require_HimportCoordinator = __commonJS({
+  "node_modules/ioredis/built/himport/HimportCoordinator.js"(exports2) {
+    "use strict";
+    Object.defineProperty(exports2, "__esModule", { value: true });
+    exports2.interceptHimportControlCommand = exports2.isHimportControlCommand = exports2.isInternalHimportCommand = exports2.unbindHimportCoordinator = exports2.setHimportRole = exports2.interceptHimportPipeline = exports2.interceptHimportCommand = exports2.getHimportBinding = exports2.bindHimportCoordinator = exports2.cloneHimportFieldsets = exports2.hasHimportCoordinator = void 0;
+    var Command_1 = require_Command();
+    var utils_1 = require_utils3();
+    exports2.hasHimportCoordinator = /* @__PURE__ */ Symbol("hasHimportCoordinator");
+    var bindings = /* @__PURE__ */ new WeakMap();
+    var internalCommands = /* @__PURE__ */ new WeakSet();
+    var debug2 = (0, utils_1.Debug)("himport");
+    function copyValue(value) {
+      return value instanceof Buffer ? Buffer.from(value) : value;
+    }
+    function canonicalize(value) {
+      return Buffer.from(value).toString("base64");
+    }
+    function commandToken(value) {
+      if (value === void 0) {
+        return "";
+      }
+      return Buffer.isBuffer(value) ? value.toString("utf8").toUpperCase() : String(value).toUpperCase();
+    }
+    function cloneHimportFieldsets(fieldsets) {
+      if (fieldsets === void 0) {
+        return void 0;
+      }
+      if (!Array.isArray(fieldsets)) {
+        throw new TypeError("himportFieldsets must be an array");
+      }
+      const names = /* @__PURE__ */ new Set();
+      const copied = fieldsets.map((fieldset) => {
+        if (!fieldset || typeof fieldset !== "object") {
+          throw new TypeError("Each HIMPORT fieldset must be an object");
+        }
+        if (typeof fieldset.name !== "string" && !Buffer.isBuffer(fieldset.name)) {
+          throw new TypeError("Each HIMPORT fieldset name must be a string or Buffer");
+        }
+        if (!Array.isArray(fieldset.fields)) {
+          throw new TypeError("Each HIMPORT fieldset fields value must be an array");
+        }
+        const name = copyValue(fieldset.name);
+        const canonicalName = canonicalize(name);
+        if (names.has(canonicalName)) {
+          throw new TypeError("Duplicate HIMPORT fieldset name");
+        }
+        names.add(canonicalName);
+        const fields = fieldset.fields.map((field) => {
+          if (typeof field !== "string" && !Buffer.isBuffer(field)) {
+            throw new TypeError("Each HIMPORT field must be a string or Buffer");
+          }
+          return copyValue(field);
+        });
+        return Object.freeze({
+          name,
+          fields: Object.freeze(fields)
+        });
+      });
+      return Object.freeze(copied);
+    }
+    exports2.cloneHimportFieldsets = cloneHimportFieldsets;
+    var HimportCoordinator = class {
+      constructor(fieldsets) {
+        this.definitionsByName = /* @__PURE__ */ new Map();
+        this.sessions = /* @__PURE__ */ new WeakMap();
+        this.managedSets = /* @__PURE__ */ new WeakMap();
+        this.definitions = fieldsets.map((fieldset) => {
+          const definition = {
+            canonicalName: canonicalize(fieldset.name),
+            name: fieldset.name,
+            fields: fieldset.fields
+          };
+          this.definitionsByName.set(definition.canonicalName, definition);
+          return definition;
+        });
+      }
+      get size() {
+        return this.definitions.length;
+      }
+      beginSession(connection) {
+        this.sessions.set(connection, {
+          fieldsets: /* @__PURE__ */ new Map()
+        });
+      }
+      detach(connection) {
+        this.sessions.delete(connection);
+      }
+      invalidate(connection) {
+        const session = this.sessions.get(connection);
+        if (session) {
+          session.fieldsets.clear();
+        }
+      }
+      getDefinitions() {
+        return this.definitions;
+      }
+      classify(command) {
+        const existing = this.managedSets.get(command);
+        if (existing) {
+          return existing;
+        }
+        if (command.name.toLowerCase() !== "himport" || commandToken(command.args[0]) !== "SET") {
+          return void 0;
+        }
+        const fieldsetName = command.args[2];
+        if (typeof fieldsetName !== "string" && !Buffer.isBuffer(fieldsetName)) {
+          return void 0;
+        }
+        const definition = this.definitionsByName.get(canonicalize(fieldsetName));
+        if (!definition) {
+          return void 0;
+        }
+        const context = {
+          definition,
+          recoveryAttempts: 0,
+          recoveryInstalled: false
+        };
+        this.managedSets.set(command, context);
+        return context;
+      }
+      prepareCommand(connection, command) {
+        const context = this.classify(command);
+        if (!context) {
+          return void 0;
+        }
+        return this.ensurePrepared(connection, context.definition);
+      }
+      hasManagedSet(commands) {
+        return commands.some((command) => this.classify(command) !== void 0);
+      }
+      prepareCommands(connection, commands) {
+        const preparations = /* @__PURE__ */ new Set();
+        for (const command of commands) {
+          const preparation = this.prepareCommand(connection, command);
+          if (preparation) {
+            preparations.add(preparation);
+          }
+        }
+        if (preparations.size === 0) {
+          return void 0;
+        }
+        return Promise.all(preparations).then(() => void 0);
+      }
+      interceptCommand(connection, command, ready, resumeSend) {
+        if (command.isSettled) {
+          return true;
+        }
+        if (command.name.toLowerCase() === "reset") {
+          this.invalidate(connection);
+        }
+        const managedSet = this.classify(command);
+        if (!managedSet) {
+          return false;
+        }
+        this.installRecovery(connection, command, resumeSend);
+        const maySend = this.consumeAllowedSend(connection, command);
+        if (!ready || maySend) {
+          return false;
+        }
+        const preparation = this.prepareCommand(connection, command);
+        if (!preparation) {
+          return false;
+        }
+        preparation.then(() => {
+          if (command.isSettled) {
+            return;
+          }
+          try {
+            this.allowNextSend(connection, command);
+            resumeSend();
+          } catch (error2) {
+            command.reject(error2);
+          }
+        }, (error2) => {
+          if (!command.isSettled) {
+            command.reject(error2);
+          }
+        });
+        return true;
+      }
+      allowNextSend(connection, command) {
+        const context = this.classify(command);
+        if (context) {
+          context.sendWithoutPreparationOn = connection;
+        }
+      }
+      consumeAllowedSend(connection, command) {
+        const context = this.managedSets.get(command);
+        if (context?.sendWithoutPreparationOn !== connection) {
+          return false;
+        }
+        context.sendWithoutPreparationOn = void 0;
+        return true;
+      }
+      installRecovery(connection, command, resumeSend) {
+        const context = this.classify(command);
+        if (!context) {
+          return;
+        }
+        context.lastConnection = connection;
+        context.resumeSend = resumeSend;
+        if (context.recoveryInstalled) {
+          return;
+        }
+        context.recoveryInstalled = true;
+        const reject = command.reject;
+        command.reject = (error2) => {
+          if (command.isSettled) {
+            return;
+          }
+          const recoveryConnection = context.lastConnection;
+          const recoverySend = context.resumeSend;
+          if (context.recoveryAttempts > 0 || !recoveryConnection || !recoverySend || !isMissingFieldsetError(error2)) {
+            reject.call(command, error2);
+            return;
+          }
+          context.recoveryAttempts += 1;
+          this.markUnprepared(recoveryConnection, context.definition);
+          const preparation = this.ensurePrepared(recoveryConnection, context.definition);
+          Promise.resolve(preparation).then(() => {
+            if (command.isSettled) {
+              return;
+            }
+            try {
+              this.allowNextSend(recoveryConnection, command);
+              recoverySend();
+            } catch (sendError) {
+              reject.call(command, sendError);
+            }
+          }, (preparationError) => {
+            if (!command.isSettled) {
+              reject.call(command, preparationError);
+            }
+          });
+        };
+      }
+      ensurePrepared(connection, definition) {
+        const session = this.getSession(connection);
+        const current = session.fieldsets.get(definition.canonicalName);
+        if (current?.status === "prepared") {
+          return void 0;
+        }
+        if (current?.status === "preparing") {
+          return current.promise;
+        }
+        const command = new Command_1.default("himport", [
+          "PREPARE",
+          definition.name,
+          ...definition.fields
+        ]);
+        internalCommands.add(command);
+        const promise = Promise.resolve(connection.sendCommand(command)).then(() => {
+          if (this.sessions.get(connection) !== session) {
+            return this.ensurePrepared(connection, definition) ?? Promise.resolve();
+          }
+          const latest = session.fieldsets.get(definition.canonicalName);
+          if (latest?.status === "preparing" && latest.promise === promise) {
+            session.fieldsets.set(definition.canonicalName, {
+              status: "prepared"
+            });
+          }
+        }, (error2) => {
+          if (this.sessions.get(connection) !== session) {
+            return this.ensurePrepared(connection, definition) ?? Promise.resolve();
+          }
+          const latest = session.fieldsets.get(definition.canonicalName);
+          if (latest?.status === "preparing" && latest.promise === promise) {
+            session.fieldsets.delete(definition.canonicalName);
+          }
+          throw error2;
+        });
+        session.fieldsets.set(definition.canonicalName, {
+          status: "preparing",
+          promise
+        });
+        return promise;
+      }
+      getSession(connection) {
+        let session = this.sessions.get(connection);
+        if (!session) {
+          session = {
+            fieldsets: /* @__PURE__ */ new Map()
+          };
+          this.sessions.set(connection, session);
+        }
+        return session;
+      }
+      markUnprepared(connection, definition) {
+        const fieldsets = this.getSession(connection).fieldsets;
+        if (fieldsets.get(definition.canonicalName)?.status === "prepared") {
+          fieldsets.delete(definition.canonicalName);
+        }
+      }
+    };
+    exports2.default = HimportCoordinator;
+    function bindHimportCoordinator(owner, coordinator, role) {
+      bindings.set(owner, { coordinator, role });
+      owner[exports2.hasHimportCoordinator] = true;
+    }
+    exports2.bindHimportCoordinator = bindHimportCoordinator;
+    function getHimportBinding(owner) {
+      return bindings.get(owner);
+    }
+    exports2.getHimportBinding = getHimportBinding;
+    function interceptHimportCommand(connection, command, ready, resumeSend) {
+      const binding = bindings.get(connection);
+      if (!binding || binding.role === "replica" || isInternalHimportCommand(command)) {
+        return false;
+      }
+      return binding.coordinator.interceptCommand(connection, command, ready, resumeSend);
+    }
+    exports2.interceptHimportCommand = interceptHimportCommand;
+    function interceptHimportPipeline({ owner, commands, slot, preferredNodeKey, setDestination, resume, reject }) {
+      const binding = bindings.get(owner);
+      if (!binding || !binding.coordinator.hasManagedSet(commands)) {
+        return false;
+      }
+      let connection = owner;
+      if (binding.role === "cluster") {
+        const nodeKey = preferredNodeKey ?? owner.slots?.[slot]?.[0];
+        const connectionPool = owner.connectionPool;
+        const clusterConnection = nodeKey && connectionPool?.getInstanceByKey(nodeKey) || connectionPool?.getSampleInstance("master");
+        if (!clusterConnection) {
+          reject(new Error("No master node is available for the pipeline"));
+          return true;
+        }
+        connection = clusterConnection;
+        setDestination(connection);
+      }
+      const preparation = binding.coordinator.prepareCommands(connection, commands);
+      if (!preparation) {
+        return false;
+      }
+      preparation.then(() => {
+        try {
+          resume();
+        } catch (error2) {
+          reject(error2);
+        }
+      }, (error2) => {
+        reject(error2);
+      });
+      return true;
+    }
+    exports2.interceptHimportPipeline = interceptHimportPipeline;
+    function setHimportRole(owner, role) {
+      const binding = bindings.get(owner);
+      if (binding) {
+        binding.role = role;
+      }
+    }
+    exports2.setHimportRole = setHimportRole;
+    function unbindHimportCoordinator(owner) {
+      const binding = bindings.get(owner);
+      if (binding) {
+        binding.coordinator.detach(owner);
+        bindings.delete(owner);
+      }
+      owner[exports2.hasHimportCoordinator] = false;
+    }
+    exports2.unbindHimportCoordinator = unbindHimportCoordinator;
+    function isInternalHimportCommand(command) {
+      return internalCommands.has(command);
+    }
+    exports2.isInternalHimportCommand = isInternalHimportCommand;
+    function isHimportControlCommand(command) {
+      if (command.name.toLowerCase() !== "himport") {
+        return false;
+      }
+      return ["PREPARE", "DISCARD", "DISCARDALL"].includes(commandToken(command.args[0]));
+    }
+    exports2.isHimportControlCommand = isHimportControlCommand;
+    function interceptHimportControlCommand(connections, command) {
+      if (!isHimportControlCommand(command) || connections.length === 0) {
+        return false;
+      }
+      const replies = connections.map((connection) => {
+        const clone = new Command_1.default(command.name, command.args);
+        connection.sendCommand(clone);
+        return clone.promise;
+      });
+      Promise.allSettled(replies).then((results) => {
+        let firstReply;
+        let hasFirstReply = false;
+        for (const result of results) {
+          if (result.status === "rejected") {
+            command.reject(result.reason);
+            return;
+          }
+          if (!hasFirstReply) {
+            firstReply = result.value;
+            hasFirstReply = true;
+          } else if (String(result.value) !== String(firstReply)) {
+            debug2("divergent HIMPORT reply across masters (%s != %s)", result.value, firstReply);
+          }
+        }
+        command.resolve(firstReply);
+      });
+      return true;
+    }
+    exports2.interceptHimportControlCommand = interceptHimportControlCommand;
+    function isMissingFieldsetError(error2) {
+      return error2.message.toLowerCase().includes("no such fieldset");
+    }
+  }
+});
+
 // node_modules/ioredis/built/Pipeline.js
 var require_Pipeline = __commonJS({
   "node_modules/ioredis/built/Pipeline.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
-    var calculateSlot = require_lib();
+    var calculateSlot = require_calculateSlot();
     var commands_1 = require_built();
     var standard_as_callback_1 = require_built2();
     var util_1 = require("util");
@@ -24375,6 +27111,7 @@ var require_Pipeline = __commonJS({
     var buffer_1 = require("buffer");
     var utils_1 = require_utils3();
     var Commander_1 = require_Commander();
+    var HimportCoordinator_1 = require_HimportCoordinator();
     function generateMultiWithNodes(redis, keys) {
       const slot = calculateSlot(keys[0]);
       const target = redis._groupsBySlot[slot];
@@ -24384,6 +27121,26 @@ var require_Pipeline = __commonJS({
         }
       }
       return slot;
+    }
+    function isRedirectionError(err) {
+      const code = typeof err?.message === "string" && err.message.split(" ")[0];
+      return code === "MOVED" || code === "ASK" || code === "TRYAGAIN";
+    }
+    function isReadOnly(command) {
+      return (0, commands_1.exists)(command.name, { caseInsensitive: true }) && (0, commands_1.hasFlag)(command.name, "readonly", { nameCaseInsensitive: true });
+    }
+    function resendOnRedirection(cluster, command, node) {
+      const reject = command.reject;
+      command.reject = function(err) {
+        command.reject = reject;
+        if (!isRedirectionError(err)) {
+          reject.call(command, err);
+          return;
+        }
+        command.pipelineIndex = void 0;
+        command.redirection = { error: err, from: node.redis };
+        cluster.sendCommand(command);
+      };
     }
     var Pipeline = class extends Commander_1.default {
       constructor(redis) {
@@ -24456,12 +27213,9 @@ var require_Pipeline = __commonJS({
                 retriable = false;
                 break;
               }
-            } else if (!command.inTransaction) {
-              const isReadOnly = (0, commands_1.exists)(command.name, { caseInsensitive: true }) && (0, commands_1.hasFlag)(command.name, "readonly", { nameCaseInsensitive: true });
-              if (!isReadOnly) {
-                retriable = false;
-                break;
-              }
+            } else if (!command.inTransaction && !isReadOnly(command)) {
+              retriable = false;
+              break;
             }
           }
           if (commonError && retriable) {
@@ -24489,16 +27243,16 @@ var require_Pipeline = __commonJS({
             };
             const cluster = this.redis;
             cluster.handleError(commonError, this.leftRedirections, {
-              moved: function(_slot, key) {
+              moved: function(slot, key) {
                 _this.preferKey = key;
-                if (cluster.slots[errv[1]]) {
-                  if (cluster.slots[errv[1]][0] !== key) {
-                    cluster.slots[errv[1]] = [key];
+                if (cluster.slots[slot]) {
+                  if (cluster.slots[slot][0] !== key) {
+                    cluster.slots[slot] = [key];
                   }
                 } else {
-                  cluster.slots[errv[1]] = [key];
+                  cluster.slots[slot] = [key];
                 }
-                cluster._groupsBySlot[errv[1]] = cluster._groupsIds[cluster.slots[errv[1]].join(";")];
+                cluster._groupsBySlot[slot] = cluster._groupsIds[cluster.slots[slot].join(";")];
                 cluster.refreshSlotsCache();
                 _this.exec();
               },
@@ -24620,12 +27374,30 @@ var require_Pipeline = __commonJS({
         }
       }
       const _this = this;
-      execPipeline();
+      let node;
+      const himportIntercepted = (0, HimportCoordinator_1.interceptHimportPipeline)({
+        owner: _this.redis,
+        commands: _this._queue,
+        slot: pipelineSlot,
+        preferredNodeKey: _this.preferKey,
+        setDestination(connection) {
+          node = {
+            slot: pipelineSlot,
+            redis: connection
+          };
+        },
+        resume: execPipeline,
+        reject(error2) {
+          _this.reject(error2);
+        }
+      });
+      if (!himportIntercepted) {
+        execPipeline();
+      }
       return this.promise;
       function execPipeline() {
         let writePending = _this.replyPending = _this._queue.length;
-        let node;
-        if (_this.isCluster) {
+        if (_this.isCluster && !node) {
           node = {
             slot: pipelineSlot,
             redis: _this.redis.connectionPool.nodes.all[_this.preferKey]
@@ -24635,6 +27407,7 @@ var require_Pipeline = __commonJS({
         let buffers;
         const stream = {
           isPipeline: true,
+          containsMulti: _this._queue.some((command) => command.name === "multi"),
           destination: _this.isCluster ? node : { redis: _this.redis },
           write(writable) {
             if (typeof writable !== "string") {
@@ -24673,8 +27446,13 @@ var require_Pipeline = __commonJS({
             }
           }
         };
+        const resendRedirected = _this.isCluster && _this.redis.options.maxRedirections > 0;
         for (let i = 0; i < _this._queue.length; ++i) {
-          _this.redis.sendCommand(_this._queue[i], stream, node);
+          const command = _this._queue[i];
+          if (resendRedirected && !command.ignore && !command.inTransaction && command.name !== "exec" && (!stream.containsMulti || isReadOnly(command))) {
+            resendOnRedirection(_this.redis, command, node);
+          }
+          _this.redis.sendCommand(command, stream, node);
         }
         return _this.promise;
       }
@@ -24691,7 +27469,7 @@ var require_tracing = __commonJS({
     var SERIALIZATION_SUBSETS = [
       { regex: /^ECHO/i, args: 0 },
       {
-        regex: /^(LPUSH|MSET|PFA|PUBLISH|RPUSH|SADD|SET|SPUBLISH|XADD|ZADD)/i,
+        regex: /^(GETSET|LPUSH|MSET|PFA|PSETEX|PUBLISH|RPUSH|SADD|SET|SPUBLISH|XADD|ZADD)/i,
         args: 1
       },
       { regex: /^(HSET|HMSET|LSET|LINSERT)/i, args: 2 },
@@ -24825,7 +27603,7 @@ var require_transaction = __commonJS({
             if (execResult[0]) {
               execResult[0].previousErrors = [];
               for (let i = 0; i < result.length - 1; ++i) {
-                if (result[i][0]) {
+                if (result[i][0] && result[i][0] !== execResult[0]) {
                   execResult[0].previousErrors.push(result[i][0]);
                 }
               }
@@ -24886,6 +27664,7 @@ var require_ClusterOptions = __commonJS({
       enableOfflineQueue: true,
       enableReadyCheck: true,
       scaleReads: "master",
+      subscriberNodeRole: "all",
       maxRedirections: 16,
       retryDelayOnMoved: 0,
       retryDelayOnFailover: 100,
@@ -24897,7 +27676,8 @@ var require_ClusterOptions = __commonJS({
       dnsLookup: dns_1.lookup,
       enableAutoPipelining: false,
       autoPipeliningIgnoredCommands: [],
-      shardedSubscribers: false
+      shardedSubscribers: false,
+      shardedSubscriberHealthCheckInterval: 1e4
     };
   }
 });
@@ -24907,9 +27687,33 @@ var require_util9 = __commonJS({
   "node_modules/ioredis/built/cluster/util.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
-    exports2.getConnectionName = exports2.weightSrvRecords = exports2.groupSrvRecords = exports2.getUniqueHostnamesFromOptions = exports2.normalizeNodeOptions = exports2.nodeKeyToRedisOptions = exports2.getNodeKey = void 0;
+    exports2.getConnectionName = exports2.weightSrvRecords = exports2.groupSrvRecords = exports2.getUniqueHostnamesFromOptions = exports2.normalizeNodeOptions = exports2.nodeKeyToRedisOptions = exports2.getNodeKey = exports2.waitForRedisReady = void 0;
     var utils_1 = require_utils3();
     var net_1 = require("net");
+    function waitForRedisReady(redis) {
+      if (redis.status === "ready") {
+        return Promise.resolve();
+      }
+      if (redis.status === "wait") {
+        return redis.connect();
+      }
+      if (redis.status === "end") {
+        return Promise.reject(new Error(utils_1.CONNECTION_CLOSED_ERROR_MSG));
+      }
+      return new Promise((resolve, reject) => {
+        const onReady = () => {
+          redis.removeListener("end", onEnd);
+          resolve();
+        };
+        const onEnd = () => {
+          redis.removeListener("ready", onReady);
+          reject(new Error(utils_1.CONNECTION_CLOSED_ERROR_MSG));
+        };
+        redis.once("ready", onReady);
+        redis.once("end", onEnd);
+      });
+    }
+    exports2.waitForRedisReady = waitForRedisReady;
     function getNodeKey(node) {
       node.port = node.port || 6379;
       node.host = node.host || "127.0.0.1";
@@ -25012,9 +27816,10 @@ var require_ClusterSubscriber = __commonJS({
     var Redis_1 = require_Redis();
     var debug2 = (0, utils_1.Debug)("cluster:subscriber");
     var ClusterSubscriber = class {
-      constructor(connectionPool, emitter, isSharded = false) {
+      constructor(connectionPool, emitter, subscriberNodeRole = "all", isSharded = false) {
         this.connectionPool = connectionPool;
         this.emitter = emitter;
+        this.subscriberNodeRole = subscriberNodeRole;
         this.isSharded = isSharded;
         this.started = false;
         this.subscriber = null;
@@ -25037,7 +27842,7 @@ var require_ClusterSubscriber = __commonJS({
           }
         });
         this.connectionPool.on("+node", () => {
-          if (!this.started || this.subscriber) {
+          if (!this.started || this.subscriber || this.subscriberNodeRole !== "all") {
             return;
           }
           debug2("a new node is discovered and there is no subscriber, selecting a new one...");
@@ -25077,6 +27882,12 @@ var require_ClusterSubscriber = __commonJS({
       isStarted() {
         return this.started;
       }
+      selectSubscriberIfNeeded() {
+        if (!this.started || this.subscriber) {
+          return;
+        }
+        this.selectSubscriber();
+      }
       selectSubscriber() {
         const lastActiveSubscriber = this.lastActiveSubscriber;
         if (lastActiveSubscriber) {
@@ -25087,7 +27898,7 @@ var require_ClusterSubscriber = __commonJS({
           this.subscriber.off("end", this.onSubscriberEnd);
           this.subscriber.disconnect();
         }
-        const sampleNode = (0, utils_1.sample)(this.connectionPool.getNodes());
+        const sampleNode = (0, utils_1.sample)(this.connectionPool.getNodes(this.subscriberNodeRole));
         if (!sampleNode) {
           debug2("selecting subscriber failed since there is no node discovered in the cluster yet");
           this.subscriber = null;
@@ -25103,14 +27914,20 @@ var require_ClusterSubscriber = __commonJS({
           host: options.host,
           username: options.username,
           password: options.password,
+          connectTimeout: options.connectTimeout,
           enableReadyCheck: true,
           connectionName: (0, util_1.getConnectionName)(connectionPrefix, options.connectionName),
           lazyConnect: true,
           tls: options.tls,
+          protocol: options.protocol,
+          replyMapping: options.replyMapping,
           // Don't try to reconnect the subscriber connection. If the connection fails
           // we will get an end event (handled below), at which point we'll pick a new
           // node from the pool and try to connect to that as the subscriber connection.
-          retryStrategy: null
+          retryStrategy: null,
+          // Maintenance notifications are currently only supported on standalone
+          // clients.
+          maintNotifications: "disabled"
         });
         this.subscriber.on("error", utils_1.noop);
         this.subscriber.on("moved", () => {
@@ -25199,10 +28016,11 @@ var require_ConnectionPool = __commonJS({
     var Redis_1 = require_Redis();
     var debug2 = (0, utils_1.Debug)("cluster:connectionPool");
     var ConnectionPool = class extends events_1.EventEmitter {
-      constructor(redisOptions, clusterNodeRetryStrategy = null) {
+      constructor(redisOptions, clusterNodeRetryStrategy = null, hooks = {}) {
         super();
         this.redisOptions = redisOptions;
         this.clusterNodeRetryStrategy = clusterNodeRetryStrategy;
+        this.hooks = hooks;
         this.nodes = {
           all: {},
           master: {},
@@ -25253,8 +28071,12 @@ var require_ConnectionPool = __commonJS({
           // we don't need to wait for the `ready` event
           // before sending commands to the node.
           enableOfflineQueue: true,
-          readOnly
+          readOnly,
+          // Maintenance notifications are currently only supported on
+          // standalone clients.
+          maintNotifications: "disabled"
         }, node, this.redisOptions, { lazyConnect: true }));
+        this.hooks.onCreate?.(redis, readOnly);
         return redis;
       }
       /**
@@ -25282,6 +28104,7 @@ var require_ConnectionPool = __commonJS({
               delete this.nodes.slave[key];
               this.nodes.master[key] = redis;
             }
+            this.hooks.onRoleChange?.(redis, key, readOnly);
           }
         } else {
           debug2("Connecting to %s as %s", key, readOnly ? "slave" : "master");
@@ -25289,6 +28112,9 @@ var require_ConnectionPool = __commonJS({
           this.nodes.all[key] = redis;
           this.nodes[readOnly ? "slave" : "master"][key] = redis;
           redis.once("end", () => {
+            if (this.nodes.all[key] && this.nodes.all[key] !== redis) {
+              return;
+            }
             this.removeNode(key);
             this.emit("-node", redis, key);
             if (!Object.keys(this.nodes.all).length) {
@@ -25299,6 +28125,25 @@ var require_ConnectionPool = __commonJS({
           redis.on("error", (error2) => {
             this.emit("nodeError", error2, key);
           });
+        }
+        return redis;
+      }
+      /**
+       * Replace the connection to the node with a fresh one. Used when the
+       * existing connection is known to be stale, e.g. after a MOVED redirect
+       * that points back at the node it came from.
+       */
+      recreate(node, readOnly = false) {
+        const key = (0, util_1.getNodeKey)(node);
+        const existing = this.nodes.all[key];
+        if (existing) {
+          debug2("Recreating connection to %s", key);
+          this.removeNode(key);
+          existing.disconnect();
+        }
+        const redis = this.findOrCreate(node, readOnly);
+        if (existing) {
+          this.emit("-node", existing, key);
         }
         return redis;
       }
@@ -25334,6 +28179,7 @@ var require_ConnectionPool = __commonJS({
         const { nodes } = this;
         if (nodes.all[key]) {
           debug2("Remove %s from the pool", key);
+          this.hooks.onRemove?.(nodes.all[key]);
           delete nodes.all[key];
         }
         delete nodes.master[key];
@@ -25715,6 +28561,75 @@ var require_DelayQueue = __commonJS({
   }
 });
 
+// node_modules/ioredis/built/cluster/ShardedSubscriberHealthCheck.js
+var require_ShardedSubscriberHealthCheck = __commonJS({
+  "node_modules/ioredis/built/cluster/ShardedSubscriberHealthCheck.js"(exports2) {
+    "use strict";
+    Object.defineProperty(exports2, "__esModule", { value: true });
+    var redis_errors_1 = require_redis_errors();
+    var Command_1 = require_Command();
+    var utils_1 = require_utils3();
+    var debug2 = (0, utils_1.Debug)("cluster:subscriberGroup:shardedSubscriber:healthCheck");
+    var FIRST_PING_JITTER_MIN_MS = 50;
+    var FIRST_PING_JITTER_MAX_MS = 200;
+    var ShardedSubscriberHealthCheck = class {
+      constructor(instance, intervalMs, nodeKey) {
+        this.instance = instance;
+        this.intervalMs = intervalMs;
+        this.nodeKey = nodeKey;
+        this.ready = false;
+        this.stop = () => {
+          clearTimeout(this.timer);
+          this.timer = void 0;
+          this.ready = false;
+          this.pendingPing = void 0;
+        };
+        this.arm = () => {
+          this.stop();
+          this.timer = setTimeout(this.onFire, this.intervalMs);
+        };
+        this.onReady = () => {
+          this.ready = true;
+          if (!this.timer) {
+            return;
+          }
+          clearTimeout(this.timer);
+          const jitterMs = FIRST_PING_JITTER_MIN_MS + Math.floor(Math.random() * (FIRST_PING_JITTER_MAX_MS - FIRST_PING_JITTER_MIN_MS));
+          this.timer = setTimeout(this.onFire, this.intervalMs + jitterMs);
+        };
+        this.onFire = () => {
+          if (!this.ready || this.pendingPing) {
+            const what = this.ready ? "PING" : "handshake";
+            this.stop();
+            debug2("%s left %s unanswered for %dms, disconnecting", this.nodeKey, what, this.intervalMs);
+            this.instance.disconnect();
+            return;
+          }
+          const ping = new Command_1.default("PING");
+          this.pendingPing = ping;
+          const answered = () => {
+            if (this.pendingPing === ping) {
+              this.pendingPing = void 0;
+            }
+          };
+          ping.promise.then(answered, (err) => {
+            if (err instanceof redis_errors_1.ReplyError) {
+              answered();
+            }
+          });
+          this.instance.sendCommand(ping);
+          ping.extendTimeout(this.intervalMs);
+          this.timer = setTimeout(this.onFire, this.intervalMs);
+        };
+        instance.on("connect", this.arm);
+        instance.on("ready", this.onReady);
+        instance.on("close", this.stop);
+      }
+    };
+    exports2.default = ShardedSubscriberHealthCheck;
+  }
+});
+
 // node_modules/ioredis/built/cluster/ShardedSubscriber.js
 var require_ShardedSubscriber = __commonJS({
   "node_modules/ioredis/built/cluster/ShardedSubscriber.js"(exports2) {
@@ -25723,6 +28638,7 @@ var require_ShardedSubscriber = __commonJS({
     var util_1 = require_util9();
     var utils_1 = require_utils3();
     var Redis_1 = require_Redis();
+    var ShardedSubscriberHealthCheck_1 = require_ShardedSubscriberHealthCheck();
     var debug2 = (0, utils_1.Debug)("cluster:subscriberGroup:shardedSubscriber");
     var SubscriberStatus = {
       IDLE: "idle",
@@ -25750,16 +28666,20 @@ var require_ShardedSubscriber = __commonJS({
       [SubscriberStatus.ENDED]: []
     };
     var ShardedSubscriber = class {
-      constructor(emitter, options, redisOptions) {
-        var _a;
+      constructor(emitter, options, redisOptions, healthCheckInterval) {
         this.emitter = emitter;
         this.status = SubscriberStatus.IDLE;
         this.instance = null;
         this.connectPromise = null;
+        this.finishStart = null;
         this.messageListeners = /* @__PURE__ */ new Map();
         this.onEnd = () => {
+          const wasConnected = this.status === SubscriberStatus.CONNECTED;
           this.updateStatus(SubscriberStatus.ENDED);
           this.emitter.emit("-node", this.instance, this.nodeKey);
+          if (wasConnected) {
+            this.emitter.emit("subscriberLost", this.nodeKey);
+          }
         };
         this.onError = (error2) => {
           this.emitter.emit("nodeError", error2, this.nodeKey);
@@ -25776,9 +28696,12 @@ var require_ShardedSubscriber = __commonJS({
            * The ClusterSubscriberGroup will handle the reconnection.
            */
           retryStrategy: null,
-          lazyConnect: true
+          lazyConnect: true,
+          // Maintenance notifications are currently only supported on
+          // standalone clients.
+          maintNotifications: "disabled"
         }, options, redisOptions));
-        this.lazyConnect = (_a = redisOptions === null || redisOptions === void 0 ? void 0 : redisOptions.lazyConnect) !== null && _a !== void 0 ? _a : true;
+        this.lazyConnect = redisOptions?.lazyConnect ?? true;
         this.nodeKey = (0, util_1.getNodeKey)(options);
         this.instance.on("end", this.onEnd);
         this.instance.on("error", this.onError);
@@ -25790,6 +28713,7 @@ var require_ShardedSubscriber = __commonJS({
           this.messageListeners.set(event, listener);
           this.instance.on(event, listener);
         }
+        this.healthCheck = healthCheckInterval ? new ShardedSubscriberHealthCheck_1.default(this.instance, healthCheckInterval, this.nodeKey) : null;
       }
       async start() {
         if (this.connectPromise) {
@@ -25802,7 +28726,10 @@ var require_ShardedSubscriber = __commonJS({
           throw new Error(`Sharded subscriber ${this.nodeKey} cannot be restarted once ended.`);
         }
         this.updateStatus(SubscriberStatus.STARTING);
-        this.connectPromise = this.instance.connect();
+        const stopped = new Promise((resolve) => {
+          this.finishStart = resolve;
+        });
+        this.connectPromise = Promise.race([this.instance.connect(), stopped]);
         try {
           await this.connectPromise;
           this.updateStatus(SubscriberStatus.CONNECTED);
@@ -25810,11 +28737,16 @@ var require_ShardedSubscriber = __commonJS({
           this.updateStatus(SubscriberStatus.ENDED);
           throw err;
         } finally {
+          this.finishStart = null;
           this.connectPromise = null;
         }
       }
       stop() {
+        this.healthCheck?.stop();
         this.updateStatus(SubscriberStatus.STOPPING);
+        if (this.finishStart) {
+          this.finishStart();
+        }
         if (this.instance) {
           this.instance.disconnect();
           this.instance.removeAllListeners();
@@ -25865,11 +28797,13 @@ var require_ClusterSubscriberGroup = __commonJS({
   "node_modules/ioredis/built/cluster/ClusterSubscriberGroup.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
+    var redis_errors_1 = require_redis_errors();
     var utils_1 = require_utils3();
     var util_1 = require_util9();
-    var calculateSlot = require_lib();
+    var calculateSlot = require_calculateSlot();
     var ShardedSubscriber_1 = require_ShardedSubscriber();
     var debug2 = (0, utils_1.Debug)("cluster:subscriberGroup");
+    var TRANSIENT_REPLY_ERROR = /^(MOVED|ASK|TRYAGAIN|CLUSTERDOWN|LOADING) /;
     var ClusterSubscriberGroup = class _ClusterSubscriberGroup {
       /**
        * Register callbacks
@@ -25884,24 +28818,28 @@ var require_ClusterSubscriberGroup = __commonJS({
         this.subscriberToSlotsIndex = /* @__PURE__ */ new Map();
         this.channels = /* @__PURE__ */ new Map();
         this.failedAttemptsByNode = /* @__PURE__ */ new Map();
+        this.unsubscribedSlots = /* @__PURE__ */ new Set();
+        this.resubscribeAttempts = 0;
+        this.resubscribeRetryTimer = null;
+        this.isResubscribeRetryDue = false;
+        this.subscribersAwaitingReady = /* @__PURE__ */ new WeakSet();
         this.isResetting = false;
         this.pendingReset = null;
         this.handleSubscriberConnectFailed = (error2, nodeKey) => {
           const currentAttempts = this.failedAttemptsByNode.get(nodeKey) || 0;
           const failedAttempts = currentAttempts + 1;
           this.failedAttemptsByNode.set(nodeKey, failedAttempts);
-          const attempts = Math.min(failedAttempts, _ClusterSubscriberGroup.MAX_RETRY_ATTEMPTS);
-          const backoff = Math.min(_ClusterSubscriberGroup.BASE_BACKOFF_MS * 2 ** attempts, _ClusterSubscriberGroup.MAX_BACKOFF_MS);
-          const jitter = Math.floor((Math.random() - 0.5) * (backoff * 0.5));
-          const delay = Math.max(0, backoff + jitter);
+          const delay = this.backoffDelay(failedAttempts);
           debug2("Failed to connect subscriber for %s. Refreshing slots in %dms", nodeKey, delay);
           this.subscriberGroupEmitter.emit("subscriberConnectFailed", {
             delay,
             error: error2
           });
         };
-        this.handleSubscriberConnectSucceeded = (nodeKey) => {
-          this.failedAttemptsByNode.delete(nodeKey);
+        this.handleSubscriberConnectSucceeded = (sub) => {
+          if (sub.subscriberStatus === "connected") {
+            this.failedAttemptsByNode.delete(sub.getNodeKey());
+          }
         };
       }
       /**
@@ -25914,7 +28852,7 @@ var require_ClusterSubscriberGroup = __commonJS({
         const sub = this.shardedSubscribers.get(nodeKey);
         if (sub && sub.subscriberStatus === "idle") {
           sub.start().then(() => {
-            this.handleSubscriberConnectSucceeded(sub.getNodeKey());
+            this.handleSubscriberConnectSucceeded(sub);
           }).catch((err) => {
             this.handleSubscriberConnectFailed(err, sub.getNodeKey());
           });
@@ -25954,10 +28892,50 @@ var require_ClusterSubscriberGroup = __commonJS({
         }
         const slotChannels = this.channels.get(slot);
         if (slotChannels) {
-          const updatedChannels = slotChannels.filter((c) => !channels.includes(c));
+          const updatedChannels = slotChannels.filter((c) => !channels.some((channel) => typeof c === "string" && typeof channel === "string" ? c === channel : Buffer.from(c).equals(Buffer.from(channel))));
           this.channels.set(slot, updatedChannels);
+          if (updatedChannels.length === 0) {
+            this.markSlotResubscribed(slot);
+          }
         }
         return Array.from(this.channels.values()).reduce((sum, array) => sum + array.length, 0);
+      }
+      /**
+       * Unsubscribe every sharded subscriber from all of its shard channels.
+       *
+       * A zero-argument `SUNSUBSCRIBE` carries no channel to compute a target slot
+       * from, so it can't be routed to a single subscriber. Redis unsubscribes the
+       * connection from all of its shard channels in that case; we mirror that by
+       * fanning the command out to every subscriber that currently holds channels.
+       *
+       * @returns the number of remaining shard subscriptions (always 0)
+       */
+      async sunsubscribeAll() {
+        const pending = [];
+        for (const [nodeKey, subscriber] of this.shardedSubscribers) {
+          if (!this.hasSubscribedChannels(nodeKey)) {
+            continue;
+          }
+          const redis = subscriber.getInstance();
+          if (!redis) {
+            continue;
+          }
+          const result = redis.sunsubscribe();
+          if (redis.status === "ready") {
+            pending.push({ nodeKey, result });
+          } else {
+            result.catch(() => {
+            });
+          }
+        }
+        const settled = await Promise.allSettled(pending.map((p) => p.result));
+        const failed = pending.filter((_, i) => settled[i].status === "rejected");
+        if (failed.length > 0) {
+          throw new Error(`SUNSUBSCRIBE failed on ${failed.map((p) => p.nodeKey).join(", ")}`);
+        }
+        this.channels.clear();
+        this.clearResubscribeRetry();
+        return 0;
       }
       /**
        * Disconnect all subscribers and clear some of the internal state.
@@ -25967,6 +28945,7 @@ var require_ClusterSubscriberGroup = __commonJS({
           s.stop();
         }
         this.pendingReset = null;
+        this.clearResubscribeRetry();
         this.shardedSubscribers.clear();
         this.subscriberToSlotsIndex.clear();
       }
@@ -25978,7 +28957,7 @@ var require_ClusterSubscriberGroup = __commonJS({
         for (const s of this.shardedSubscribers.values()) {
           if (this.shouldStartSubscriber(s)) {
             startPromises.push(s.start().then(() => {
-              this.handleSubscriberConnectSucceeded(s.getNodeKey());
+              this.handleSubscriberConnectSucceeded(s);
             }).catch((err) => {
               this.handleSubscriberConnectFailed(err, s.getNodeKey());
             }));
@@ -25999,7 +28978,9 @@ var require_ClusterSubscriberGroup = __commonJS({
         try {
           const hasTopologyChanged = this._refreshSlots(clusterSlots);
           const hasFailedSubscribers = this.hasUnhealthySubscribers();
-          if (!hasTopologyChanged && !hasFailedSubscribers) {
+          const isResubscribeRetryDue = this.isResubscribeRetryDue;
+          this.isResubscribeRetryDue = false;
+          if (!hasTopologyChanged && !hasFailedSubscribers && !isResubscribeRetryDue) {
             debug2("No topology change detected or failed subscribers. Skipping reset.");
             return;
           }
@@ -26023,7 +29004,7 @@ var require_ClusterSubscriberGroup = __commonJS({
               debug2("Skipping creating new subscriber for %s", nodeKey);
               if (!existingSubscriber.isStarted() && this.shouldStartSubscriber(existingSubscriber)) {
                 startPromises.push(existingSubscriber.start().then(() => {
-                  this.handleSubscriberConnectSucceeded(nodeKey);
+                  this.handleSubscriberConnectSucceeded(existingSubscriber);
                 }).catch((error2) => {
                   this.handleSubscriberConnectFailed(error2, nodeKey);
                 }));
@@ -26044,11 +29025,11 @@ var require_ClusterSubscriberGroup = __commonJS({
               debug2("Failed to find node for key %s", nodeKey);
               continue;
             }
-            const sub = new ShardedSubscriber_1.default(this.subscriberGroupEmitter, redis.options, this.options.redisOptions);
+            const sub = new ShardedSubscriber_1.default(this.subscriberGroupEmitter, redis.options, this.options.redisOptions, this.options.shardedSubscriberHealthCheckInterval);
             this.shardedSubscribers.set(nodeKey, sub);
             if (this.shouldStartSubscriber(sub)) {
               startPromises.push(sub.start().then(() => {
-                this.handleSubscriberConnectSucceeded(nodeKey);
+                this.handleSubscriberConnectSucceeded(sub);
               }).catch((error2) => {
                 this.handleSubscriberConnectFailed(error2, nodeKey);
               }));
@@ -26094,33 +29075,50 @@ var require_ClusterSubscriberGroup = __commonJS({
       /**
        * Resubscribes to the previous channels
        *
+       * A subscriber that is still connecting gets a single "ready" listener, no
+       * matter how many resets run before it is ready. Its slots and channels are
+       * read when it becomes ready, so they reflect the latest state.
+       *
        * @private
        */
       _resubscribe() {
-        if (this.shardedSubscribers) {
-          this.shardedSubscribers.forEach((s, nodeKey) => {
-            const subscriberSlots = this.subscriberToSlotsIndex.get(nodeKey);
-            if (subscriberSlots) {
-              subscriberSlots.forEach((ss) => {
-                const redis = s.getInstance();
-                const channels = this.channels.get(ss);
-                if (channels && channels.length > 0) {
-                  if (!redis || redis.status === "end") {
-                    return;
-                  }
-                  if (redis.status === "ready") {
-                    redis.ssubscribe(...channels).catch((err) => {
-                      debug2("Failed to ssubscribe on node %s: %s", nodeKey, err);
-                    });
-                  } else {
-                    redis.once("ready", () => {
-                      redis.ssubscribe(...channels).catch((err) => {
-                        debug2("Failed to ssubscribe on node %s: %s", nodeKey, err);
-                      });
-                    });
-                  }
-                }
-              });
+        for (const [nodeKey, s] of this.shardedSubscribers) {
+          const redis = s.getInstance();
+          if (!redis || redis.status === "end" || !this.hasSubscribedChannels(nodeKey)) {
+            continue;
+          }
+          if (redis.status === "ready") {
+            this.resubscribeSubscriber(s, nodeKey);
+          } else if (!this.subscribersAwaitingReady.has(s)) {
+            this.subscribersAwaitingReady.add(s);
+            redis.once("ready", () => {
+              this.subscribersAwaitingReady.delete(s);
+              this.resubscribeSubscriber(s, nodeKey);
+            });
+          }
+        }
+      }
+      /**
+       * Sends SSUBSCRIBE for every slot of the subscriber that has channels.
+       */
+      resubscribeSubscriber(s, nodeKey) {
+        const redis = s.getInstance();
+        if (!redis) {
+          return;
+        }
+        for (const ss of this.subscriberToSlotsIndex.get(nodeKey) ?? []) {
+          const channels = this.channels.get(ss);
+          if (!channels?.length) {
+            continue;
+          }
+          const isCurrent = () => this.shardedSubscribers.get(nodeKey) === s && this.clusterSlots[ss]?.[0] === nodeKey;
+          redis.ssubscribe(...channels).then(() => {
+            if (isCurrent()) {
+              this.markSlotResubscribed(ss);
+            }
+          }, (err) => {
+            if (isCurrent()) {
+              this.handleResubscribeFailed(err, ss, nodeKey);
             }
           });
         }
@@ -26152,6 +29150,68 @@ var require_ClusterSubscriberGroup = __commonJS({
         const hasMissingSubscribers = Array.from(this.subscriberToSlotsIndex.keys()).some((nodeKey) => !this.shardedSubscribers.has(nodeKey));
         return hasFailedSubscribers || hasMissingSubscribers;
       }
+      backoffDelay(failedAttempts) {
+        const attempts = Math.min(failedAttempts, _ClusterSubscriberGroup.MAX_RETRY_ATTEMPTS);
+        const backoff = Math.min(_ClusterSubscriberGroup.BASE_BACKOFF_MS * 2 ** attempts, _ClusterSubscriberGroup.MAX_BACKOFF_MS);
+        const jitter = Math.floor((Math.random() - 0.5) * (backoff * 0.5));
+        return Math.max(0, backoff + jitter);
+      }
+      markSlotResubscribed(slot) {
+        this.unsubscribedSlots.delete(slot);
+        if (this.unsubscribedSlots.size === 0) {
+          this.clearResubscribeRetry();
+        }
+      }
+      clearResubscribeRetry() {
+        this.unsubscribedSlots.clear();
+        this.resubscribeAttempts = 0;
+        this.isResubscribeRetryDue = false;
+        if (this.resubscribeRetryTimer) {
+          clearTimeout(this.resubscribeRetryTimer);
+          this.resubscribeRetryTimer = null;
+        }
+      }
+      /**
+       * Handles a failed resubscribe. The slot stays marked until a later
+       * resubscribe succeeds, and a slots refresh is requested after a backoff so
+       * that reset() runs again. A node can answer MOVED while still listing
+       * itself as the slot owner, so the refresh may need several attempts.
+       *
+       * An error reply that a retry cannot fix (for example NOPERM) means the
+       * slot's channels stay unsubscribed, so it is reported to the application
+       * instead of being retried.
+       *
+       * A local error is not retried. A closed connection ends the subscriber,
+       * and the reset that follows replaces it and resubscribes its slots. A
+       * timed-out SSUBSCRIBE still runs if the node is alive, and if the node is
+       * stuck, a resend would only queue behind it. Finding a stuck connection is
+       * the job of the health check.
+       */
+      handleResubscribeFailed(error2, slot, nodeKey) {
+        debug2("Failed to ssubscribe on node %s: %s", nodeKey, error2);
+        if (!this.channels.get(slot)?.length) {
+          return;
+        }
+        if (!(error2 instanceof redis_errors_1.ReplyError)) {
+          return;
+        }
+        if (!TRANSIENT_REPLY_ERROR.test(error2.message)) {
+          this.subscriberGroupEmitter.emit("resubscribeError", error2);
+          return;
+        }
+        this.unsubscribedSlots.add(slot);
+        if (this.resubscribeRetryTimer) {
+          return;
+        }
+        this.resubscribeAttempts += 1;
+        const delay = this.backoffDelay(this.resubscribeAttempts);
+        debug2("Retrying resubscribe by refreshing slots in %dms", delay);
+        this.resubscribeRetryTimer = setTimeout(() => {
+          this.resubscribeRetryTimer = null;
+          this.isResubscribeRetryDue = true;
+          this.subscriberGroupEmitter.emit("resubscribeRetry");
+        }, delay);
+      }
       shouldStartSubscriber(sub) {
         if (sub.isStarted()) {
           return false;
@@ -26159,7 +29219,13 @@ var require_ClusterSubscriberGroup = __commonJS({
         if (!sub.isLazyConnect()) {
           return true;
         }
-        const subscriberSlots = this.subscriberToSlotsIndex.get(sub.getNodeKey());
+        return this.hasSubscribedChannels(sub.getNodeKey());
+      }
+      /**
+       * Whether the subscriber owning `nodeKey` currently holds any active channels.
+       */
+      hasSubscribedChannels(nodeKey) {
+        const subscriberSlots = this.subscriberToSlotsIndex.get(nodeKey);
         if (!subscriberSlots) {
           return false;
         }
@@ -26169,10 +29235,10 @@ var require_ClusterSubscriberGroup = __commonJS({
         });
       }
     };
-    exports2.default = ClusterSubscriberGroup;
     ClusterSubscriberGroup.MAX_RETRY_ATTEMPTS = 10;
     ClusterSubscriberGroup.MAX_BACKOFF_MS = 2e3;
     ClusterSubscriberGroup.BASE_BACKOFF_MS = 100;
+    exports2.default = ClusterSubscriberGroup;
   }
 });
 
@@ -26200,15 +29266,18 @@ var require_cluster = __commonJS({
     var util_1 = require_util9();
     var Deque = require_denque();
     var ClusterSubscriberGroup_1 = require_ClusterSubscriberGroup();
+    var HimportCoordinator_1 = require_HimportCoordinator();
     var debug2 = (0, utils_1.Debug)("cluster");
-    var REJECT_OVERWRITTEN_COMMANDS = /* @__PURE__ */ new WeakSet();
+    var REJECT_OVERWRITTEN_PROMISES = /* @__PURE__ */ new WeakSet();
     var Cluster = class _Cluster extends Commander_1.default {
       /**
        * Creates an instance of Cluster.
        */
       //TODO: Add an option that enables or disables sharded PubSub
+      // `redisOptions.replyMapping` carries the `ReplyMapping` class type parameter
+      // so RESP3 return shapes are inferred from the options literal at construction,
+      // mirroring the single-node `Redis` constructor.
       constructor(startupNodes, options = {}) {
-        var _a;
         super();
         this.slots = [];
         this._groupsIds = {};
@@ -26226,6 +29295,11 @@ var require_cluster = __commonJS({
         events_1.EventEmitter.call(this);
         this.startupNodes = startupNodes;
         this.options = (0, utils_1.defaults)({}, options, ClusterOptions_1.DEFAULT_CLUSTER_OPTIONS, this.options);
+        this.options.himportFieldsets = (0, HimportCoordinator_1.cloneHimportFieldsets)(this.options.himportFieldsets);
+        const himportCoordinator = this.options.himportFieldsets?.length ? new HimportCoordinator_1.default(this.options.himportFieldsets) : void 0;
+        if (himportCoordinator) {
+          (0, HimportCoordinator_1.bindHimportCoordinator)(this, himportCoordinator, "cluster");
+        }
         if (this.options.shardedSubscribers) {
           this.createShardedSubscriberGroup();
         }
@@ -26235,7 +29309,40 @@ var require_cluster = __commonJS({
         if (typeof this.options.scaleReads !== "function" && ["all", "master", "slave"].indexOf(this.options.scaleReads) === -1) {
           throw new Error('Invalid option scaleReads "' + this.options.scaleReads + '". Expected "all", "master", "slave" or a custom function');
         }
-        this.connectionPool = new ConnectionPool_1.default((_a = this.options.redisOptions) !== null && _a !== void 0 ? _a : {}, this.options.clusterNodeRetryStrategy);
+        if (["all", "master", "slave"].indexOf(this.options.subscriberNodeRole) === -1) {
+          throw new Error('Invalid option subscriberNodeRole "' + this.options.subscriberNodeRole + '". Expected "all", "master" or "slave"');
+        }
+        const MIN_HEALTH_CHECK_INTERVAL_MS = 1e3;
+        const healthCheckInterval = this.options.shardedSubscriberHealthCheckInterval;
+        if (healthCheckInterval !== null && !(typeof healthCheckInterval === "number" && Number.isFinite(healthCheckInterval) && healthCheckInterval >= MIN_HEALTH_CHECK_INTERVAL_MS)) {
+          throw new Error('Invalid option shardedSubscriberHealthCheckInterval "' + healthCheckInterval + `". Expected null or a number of at least ${MIN_HEALTH_CHECK_INTERVAL_MS}`);
+        }
+        const redisOptions = { ...this.options.redisOptions ?? {} };
+        delete redisOptions.himportFieldsets;
+        this.connectionPool = new ConnectionPool_1.default(redisOptions, this.options.clusterNodeRetryStrategy, himportCoordinator ? {
+          onCreate: (redis, readOnly) => {
+            (0, HimportCoordinator_1.bindHimportCoordinator)(redis, himportCoordinator, readOnly ? "replica" : "master");
+          },
+          onRoleChange: (redis, key, readOnly) => {
+            (0, HimportCoordinator_1.setHimportRole)(redis, readOnly ? "replica" : "master");
+            himportCoordinator.invalidate(redis);
+            if (!readOnly) {
+              (0, util_1.waitForRedisReady)(redis).then(() => {
+                for (const definition of himportCoordinator.getDefinitions()) {
+                  const preparation = himportCoordinator.ensurePrepared(redis, definition);
+                  preparation?.catch((error2) => {
+                    this.emit("node error", error2, key);
+                  });
+                }
+              }, (error2) => {
+                this.emit("node error", error2, key);
+              });
+            }
+          },
+          onRemove: (redis) => {
+            (0, HimportCoordinator_1.unbindHimportCoordinator)(redis);
+          }
+        } : void 0);
         this.connectionPool.on("-node", (redis, key) => {
           this.emit("-node", redis);
         });
@@ -26243,12 +29350,15 @@ var require_cluster = __commonJS({
           this.emit("+node", redis);
         });
         this.connectionPool.on("drain", () => {
+          if (this.status === "end") {
+            return;
+          }
           this.setStatus("close");
         });
         this.connectionPool.on("nodeError", (error2, key) => {
           this.emit("node error", error2, key);
         });
-        this.subscriber = new ClusterSubscriber_1.default(this.connectionPool, this);
+        this.subscriber = new ClusterSubscriber_1.default(this.connectionPool, this, this.options.subscriberNodeRole);
         if (this.options.scripts) {
           Object.entries(this.options.scripts).forEach(([name, definition]) => {
             this.defineCommand(name, definition);
@@ -26271,6 +29381,13 @@ var require_cluster = __commonJS({
             reject(new Error("Redis is already connecting/connected"));
             return;
           }
+          if (this.status === "end") {
+            this.retryAttempts = 0;
+            if (this.options.shardedSubscribers) {
+              this.subscriberGroupEmitter.removeAllListeners();
+              this.addSubscriberGroupListeners();
+            }
+          }
           const epoch = ++this.connectionEpoch;
           this.setStatus("connecting");
           this.resolveStartupNodeHostnames().then((nodes) => {
@@ -26282,6 +29399,7 @@ var require_cluster = __commonJS({
             if (this.status !== "connecting") {
               debug2("discard connecting after resolving startup nodes because the status changed to %s", this.status);
               reject(new redis_errors_1.RedisError("Connection is aborted"));
+              this.handleAbortedConnect();
               return;
             }
             this.connectionPool.reset(nodes);
@@ -26303,6 +29421,9 @@ var require_cluster = __commonJS({
               this.removeListener("close", closeListener);
               this.manuallyClosing = false;
               this.setStatus("connect");
+              if (this.options.subscriberNodeRole !== "all" && !this.subscriber.isStarted()) {
+                this.subscriber.start();
+              }
               if (this.options.enableReadyCheck) {
                 this.readyCheck((err, fail) => {
                   if (err || fail) {
@@ -26333,7 +29454,9 @@ var require_cluster = __commonJS({
                 this.connectionPool.reset([]);
               }
             });
-            this.subscriber.start();
+            if (this.options.subscriberNodeRole === "all") {
+              this.subscriber.start();
+            }
             if (this.options.shardedSubscribers) {
               this.shardedSubscribers.start().catch((err) => {
                 debug2("Error while starting subscribers: %s", err);
@@ -26366,7 +29489,7 @@ var require_cluster = __commonJS({
         if (this.options.shardedSubscribers) {
           this.shardedSubscribers.stop();
         }
-        if (status === "wait") {
+        if (status === "wait" || status === "reconnecting" && !reconnect) {
           this.setStatus("close");
           this.handleCloseEvent();
         } else {
@@ -26389,7 +29512,7 @@ var require_cluster = __commonJS({
         if (this.options.shardedSubscribers) {
           this.shardedSubscribers.stop();
         }
-        if (status === "wait") {
+        if (status === "wait" || status === "reconnecting") {
           const ret = (0, standard_as_callback_1.default)(Promise.resolve("OK"), callback);
           setImmediate(function() {
             this.setStatus("close");
@@ -26413,9 +29536,12 @@ var require_cluster = __commonJS({
        * var anotherCluster = cluster.duplicate();
        * ```
        */
-      duplicate(overrideStartupNodes = [], overrideOptions = {}) {
+      duplicate(overrideStartupNodes = [], overrideOptions) {
         const startupNodes = overrideStartupNodes.length > 0 ? overrideStartupNodes : this.startupNodes.slice(0);
         const options = Object.assign({}, this.options, overrideOptions);
+        if (this.options.redisOptions && overrideOptions?.redisOptions) {
+          options.redisOptions = Object.assign({}, this.options.redisOptions, overrideOptions.redisOptions);
+        }
         return new _Cluster(startupNodes, options);
       }
       /**
@@ -26509,6 +29635,9 @@ var require_cluster = __commonJS({
           command.reject(new Error(utils_1.CONNECTION_CLOSED_ERROR_MSG));
           return command.promise;
         }
+        if (!stream && !node && this.status === "ready" && (0, HimportCoordinator_1.isHimportControlCommand)(command) && (0, HimportCoordinator_1.interceptHimportControlCommand)(this.connectionPool.getNodes("master"), command)) {
+          return command.promise;
+        }
         let to = this.options.scaleReads;
         if (to !== "master") {
           const isCommandReadOnly = command.isReadOnly || (0, commands_1.exists)(command.name) && (0, commands_1.hasFlag)(command.name, "readonly");
@@ -26516,11 +29645,16 @@ var require_cluster = __commonJS({
             to = "master";
           }
         }
+        if (node) {
+          node.to = node.to || to;
+          to = node.to;
+        }
         let targetSlot = node ? node.slot : command.getSlot();
         const ttl = {};
         const _this = this;
-        if (!node && !REJECT_OVERWRITTEN_COMMANDS.has(command)) {
-          REJECT_OVERWRITTEN_COMMANDS.add(command);
+        let lastRedis = null;
+        if (!node && !REJECT_OVERWRITTEN_PROMISES.has(command.promise)) {
+          REJECT_OVERWRITTEN_PROMISES.add(command.promise);
           const reject = command.reject;
           command.reject = function(err) {
             const partialTry = tryConnection.bind(null, true);
@@ -26534,7 +29668,14 @@ var require_cluster = __commonJS({
                   _this.slots[slot] = [key];
                 }
                 _this._groupsBySlot[slot] = _this._groupsIds[_this.slots[slot].join(";")];
-                _this.connectionPool.findOrCreate(_this.natMapper(key));
+                const mapped = _this.natMapper(key);
+                const mappedKey = (0, util_1.getNodeKey)(mapped);
+                if (lastRedis && (0, util_1.getNodeKey)(lastRedis.options) === mappedKey && _this.connectionPool.getInstanceByKey(mappedKey) === lastRedis) {
+                  debug2("MOVED redirect points back at %s; recreating its connection", mappedKey);
+                  _this.connectionPool.recreate(mapped);
+                } else {
+                  _this.connectionPool.findOrCreate(mapped);
+                }
                 tryConnection();
                 debug2("refreshing slot caches... (triggered by MOVED error)");
                 _this.refreshSlotsCache();
@@ -26556,6 +29697,13 @@ var require_cluster = __commonJS({
               }
             });
           };
+          const redirection = command.redirection;
+          if (redirection) {
+            command.redirection = void 0;
+            lastRedis = redirection.from;
+            command.reject(redirection.error);
+            return command.promise;
+          }
         }
         tryConnection();
         function tryConnection(random, asking) {
@@ -26569,6 +29717,10 @@ var require_cluster = __commonJS({
               redis = node.redis;
             } else if (Command_1.default.checkFlag("ENTER_SUBSCRIBER_MODE", command.name) || Command_1.default.checkFlag("EXIT_SUBSCRIBER_MODE", command.name)) {
               if (_this.options.shardedSubscribers && (command.name == "ssubscribe" || command.name == "sunsubscribe")) {
+                if (command.name == "sunsubscribe" && command.getKeys().length === 0) {
+                  _this.shardedSubscribers.sunsubscribeAll().then((count) => command.resolve(count)).catch((err) => command.reject(err));
+                  return;
+                }
                 const sub = _this.shardedSubscribers.getResponsibleSubscriber(targetSlot);
                 if (!sub) {
                   command.reject(new redis_errors_1.AbortError(`No sharded subscriber for slot: ${targetSlot}`));
@@ -26588,6 +29740,10 @@ var require_cluster = __commonJS({
                 }
               } else {
                 redis = _this.subscriber.getInstance();
+                if (!redis && _this.options.subscriberNodeRole !== "all") {
+                  command.reject(new redis_errors_1.AbortError(`No node matching subscriberNodeRole "${_this.options.subscriberNodeRole}" is available for the cluster subscriber`));
+                  return;
+                }
               }
               if (!redis) {
                 command.reject(new redis_errors_1.AbortError("No subscriber for the cluster"));
@@ -26622,13 +29778,22 @@ var require_cluster = __commonJS({
                 }
                 if (asking) {
                   redis = _this.connectionPool.getInstanceByKey(asking);
-                  redis.asking();
                 }
               }
-              if (!redis) {
-                redis = (typeof to === "function" ? null : _this.connectionPool.getSampleInstance(to)) || _this.connectionPool.getSampleInstance("all");
+              if (!redis && typeof to !== "function") {
+                redis = _this.connectionPool.getSampleInstance(to);
               }
-              if (redis && !_this.options.enableOfflineQueue && redis.status !== "ready" && redis.status !== "wait") {
+              if (!redis && to === "master" && _this.status === "ready") {
+                if (!(_this.options.retryDelayOnFailover > 0) || !(_this.options.maxRedirections > 0)) {
+                  _this.refreshSlotsCache();
+                }
+                command.reject(new Error(utils_1.CONNECTION_CLOSED_ERROR_MSG));
+                return;
+              }
+              if (!redis) {
+                redis = _this.connectionPool.getSampleInstance("all");
+              }
+              if (redis && !stream && !_this.options.enableOfflineQueue && redis.status !== "ready" && redis.status !== "wait") {
                 command.reject(new Error(utils_1.CONNECTION_CLOSED_ERROR_MSG));
                 return;
               }
@@ -26648,6 +29813,33 @@ var require_cluster = __commonJS({
           if (!redis) {
             command.reject(new Error("Cluster isn't ready and enableOfflineQueue options is false"));
             return;
+          }
+          lastRedis = redis;
+          if (asking) {
+            const himportBinding = (0, HimportCoordinator_1.getHimportBinding)(redis);
+            const managedSet = !stream && himportBinding?.role === "master" ? himportBinding.coordinator.classify(command) : void 0;
+            if (managedSet) {
+              (0, util_1.waitForRedisReady)(redis).then(() => {
+                if (command.isSettled) {
+                  return;
+                }
+                const preparation = himportBinding.coordinator.prepareCommand(redis, command);
+                return preparation ?? Promise.resolve();
+              }).then(() => {
+                if (command.isSettled) {
+                  return;
+                }
+                himportBinding.coordinator.allowNextSend(redis, command);
+                redis.asking();
+                redis.sendCommand(command, stream);
+              }, (error2) => {
+                if (!command.isSettled) {
+                  command.reject(error2);
+                }
+              });
+              return;
+            }
+            redis.asking();
           }
           redis.sendCommand(command, stream);
         }
@@ -26686,11 +29878,16 @@ var require_cluster = __commonJS({
         }
         const errv = error2.message.split(" ");
         if (errv[0] === "MOVED") {
+          const slot = Number(errv[1]);
+          if (!Number.isInteger(slot) || slot < 0 || slot >= 16384) {
+            handlers.defaults();
+            return;
+          }
           const timeout = this.options.retryDelayOnMoved;
           if (timeout && typeof timeout === "number") {
-            this.delayQueue.push("moved", handlers.moved.bind(null, errv[1], errv[2]), { timeout });
+            this.delayQueue.push("moved", handlers.moved.bind(null, slot, errv[2]), { timeout });
           } else {
-            handlers.moved(errv[1], errv[2]);
+            handlers.moved(slot, errv[2]);
           }
         } else if (errv[0] === "ASK") {
           handlers.ask(errv[1], errv[2]);
@@ -26726,30 +29923,51 @@ var require_cluster = __commonJS({
           return;
         }
         const nextRound = () => {
-          this.slotsTimer = setTimeout(() => {
+          const timer = setTimeout(() => {
             debug2('refreshing slot caches... (triggered by "slotsRefreshInterval" option)');
             this.refreshSlotsCache(() => {
-              nextRound();
+              if (this.slotsTimer === timer) {
+                nextRound();
+              }
             });
           }, this.options.slotsRefreshInterval);
+          this.slotsTimer = timer;
         };
         nextRound();
       }
       /**
        * Change cluster instance's status
        */
-      setStatus(status) {
+      setStatus(status, arg) {
         debug2("status: %s -> %s", this.status || "[empty]", status);
         this.status = status;
         process.nextTick(() => {
-          this.emit(status);
+          this.emit(status, arg);
         });
+      }
+      /**
+       * Called when connect() gives up because the status changed while it was
+       * resolving the startup nodes. connect() has not registered its "close"
+       * listeners yet, so in two cases nothing else would move the cluster out of
+       * its current status:
+       * - "close": the late "end" of a node removed by a previous disconnection
+       *   made the pool emit "drain";
+       * - "disconnecting" with an empty pool: disconnect() or quit() was called,
+       *   and no node is left to emit "drain".
+       */
+      handleAbortedConnect() {
+        if (this.status === "disconnecting" && !this.connectionPool.getNodes().length) {
+          this.setStatus("close");
+        }
+        if (this.status === "close") {
+          this.invokeReadyDelayedCallbacks(new Error("None of startup nodes is available"));
+          this.handleCloseEvent();
+        }
       }
       /**
        * Called when closed to check whether a reconnection should be made
        */
       handleCloseEvent(reason) {
-        var _a;
         if (reason) {
           debug2("closed because %s", reason);
         }
@@ -26758,7 +29976,7 @@ var require_cluster = __commonJS({
           retryDelay = this.options.clusterRetryStrategy.call(this, ++this.retryAttempts, reason);
         }
         if (typeof retryDelay === "number") {
-          this.setStatus("reconnecting");
+          this.setStatus("reconnecting", retryDelay);
           this.reconnectTimeout = setTimeout(() => {
             this.reconnectTimeout = null;
             debug2("Cluster is disconnected. Retrying after %dms", retryDelay);
@@ -26768,7 +29986,7 @@ var require_cluster = __commonJS({
           }, retryDelay);
         } else {
           if (this.options.shardedSubscribers) {
-            (_a = this.subscriberGroupEmitter) === null || _a === void 0 ? void 0 : _a.removeAllListeners();
+            this.subscriberGroupEmitter?.removeAllListeners();
           }
           this.setStatus("end");
           this.flushQueue(new Error("None of startup nodes is available"));
@@ -26816,6 +30034,10 @@ var require_cluster = __commonJS({
           enableOfflineQueue: true,
           enableReadyCheck: false,
           retryStrategy: null,
+          maintNotifications: "disabled",
+          protocol: 2,
+          replyMapping: "legacy",
+          stringNumbers: false,
           connectionName: (0, util_1.getConnectionName)("refresher", this.options.redisOptions && this.options.redisOptions.connectionName)
         });
         duplicatedConnection.on("error", utils_1.noop);
@@ -26868,6 +30090,7 @@ var require_cluster = __commonJS({
             this._groupsBySlot[i] = this._groupsIds[target];
           }
           this.connectionPool.reset(nodes);
+          this.subscriber.selectSubscriberIfNeeded();
           if (this.options.shardedSubscribers) {
             this.shardedSubscribers.reset(this.slots, this.connectionPool.getNodes("all")).catch((err2) => {
               debug2("Error while starting subscribers: %s", err2);
@@ -26987,6 +30210,9 @@ var require_cluster = __commonJS({
       createShardedSubscriberGroup() {
         this.subscriberGroupEmitter = new events_1.EventEmitter();
         this.shardedSubscribers = new ClusterSubscriberGroup_1.default(this.subscriberGroupEmitter, this.options);
+        this.addSubscriberGroupListeners();
+      }
+      addSubscriberGroupListeners() {
         const refreshSlotsCacheCallback = (err) => {
           if (err instanceof ClusterAllFailedError_1.default) {
             this.disconnect(true);
@@ -26994,13 +30220,26 @@ var require_cluster = __commonJS({
         };
         this.subscriberGroupEmitter.on("-node", (redis, nodeKey) => {
           this.emit("-node", redis, nodeKey);
+        });
+        this.subscriberGroupEmitter.on("subscriberLost", () => {
           this.refreshSlotsCache(refreshSlotsCacheCallback);
         });
+        let connectFailedRetry = null;
         this.subscriberGroupEmitter.on("subscriberConnectFailed", ({ delay, error: error2 }) => {
-          this.emit("error", error2);
-          setTimeout(() => {
+          Redis_1.default.prototype.silentEmit.call(this, "error", error2);
+          if (connectFailedRetry) {
+            return;
+          }
+          connectFailedRetry = setTimeout(() => {
+            connectFailedRetry = null;
             this.refreshSlotsCache(refreshSlotsCacheCallback);
           }, delay);
+        });
+        this.subscriberGroupEmitter.on("resubscribeRetry", () => {
+          this.refreshSlotsCache(refreshSlotsCacheCallback);
+        });
+        this.subscriberGroupEmitter.on("resubscribeError", (error2) => {
+          Redis_1.default.prototype.silentEmit.call(this, "error", error2);
         });
         this.subscriberGroupEmitter.on("moved", () => {
           this.refreshSlotsCache(refreshSlotsCacheCallback);
@@ -27027,6 +30266,1446 @@ var require_cluster = __commonJS({
     (0, applyMixin_1.default)(Cluster, events_1.EventEmitter);
     (0, transaction_1.addTransactionSupport)(Cluster.prototype);
     exports2.default = Cluster;
+  }
+});
+
+// node_modules/ioredis/built/SubscriptionSet.js
+var require_SubscriptionSet = __commonJS({
+  "node_modules/ioredis/built/SubscriptionSet.js"(exports2) {
+    "use strict";
+    Object.defineProperty(exports2, "__esModule", { value: true });
+    function channelKey(channel) {
+      return (Buffer.isBuffer(channel) ? channel : Buffer.from(String(channel))).toString("latin1");
+    }
+    function channelName(channel) {
+      return Buffer.isBuffer(channel) ? channel.toString() : String(channel);
+    }
+    var SubscriptionSet = class {
+      constructor() {
+        this.set = {
+          subscribe: /* @__PURE__ */ new Map(),
+          psubscribe: /* @__PURE__ */ new Map(),
+          ssubscribe: /* @__PURE__ */ new Map()
+        };
+      }
+      add(set, channel) {
+        this.set[mapSet(set)].set(channelKey(channel), channelName(channel));
+      }
+      del(set, channel) {
+        this.set[mapSet(set)].delete(channelKey(channel));
+      }
+      channels(set) {
+        return Array.from(this.set[mapSet(set)].values());
+      }
+      size(set) {
+        return this.set[mapSet(set)].size;
+      }
+      // Called once per unsubscribe acknowledgement, and the server sends one per
+      // channel, so this stays O(1): counting the keys instead would make
+      // unsubscribing N channels Θ(N²) work and stall the event loop.
+      isEmpty() {
+        return this.set.subscribe.size === 0 && this.set.psubscribe.size === 0 && this.set.ssubscribe.size === 0;
+      }
+    };
+    exports2.default = SubscriptionSet;
+    function mapSet(set) {
+      if (set === "unsubscribe") {
+        return "subscribe";
+      }
+      if (set === "punsubscribe") {
+        return "psubscribe";
+      }
+      if (set === "sunsubscribe") {
+        return "ssubscribe";
+      }
+      return set;
+    }
+  }
+});
+
+// node_modules/ioredis/built/resp/verbatim-string.js
+var require_verbatim_string = __commonJS({
+  "node_modules/ioredis/built/resp/verbatim-string.js"(exports2) {
+    "use strict";
+    Object.defineProperty(exports2, "__esModule", { value: true });
+    exports2.VerbatimString = void 0;
+    var VerbatimString = class extends String {
+      constructor(format, value) {
+        super(value);
+        this.format = format;
+      }
+    };
+    exports2.VerbatimString = VerbatimString;
+    Object.create(String.prototype).ioredisVerbatimString = true;
+  }
+});
+
+// node_modules/ioredis/built/resp/errors.js
+var require_errors2 = __commonJS({
+  "node_modules/ioredis/built/resp/errors.js"(exports2) {
+    "use strict";
+    Object.defineProperty(exports2, "__esModule", { value: true });
+    exports2.BlobError = exports2.SimpleError = void 0;
+    var redis_errors_1 = require_redis_errors();
+    var SimpleError = class extends redis_errors_1.ReplyError {
+      get name() {
+        return "ReplyError";
+      }
+    };
+    exports2.SimpleError = SimpleError;
+    var BlobError = class extends redis_errors_1.ReplyError {
+      get name() {
+        return "ReplyError";
+      }
+    };
+    exports2.BlobError = BlobError;
+  }
+});
+
+// node_modules/ioredis/built/resp/decoder.js
+var require_decoder = __commonJS({
+  "node_modules/ioredis/built/resp/decoder.js"(exports2) {
+    "use strict";
+    var __classPrivateFieldSet = exports2 && exports2.__classPrivateFieldSet || function(receiver, state, value, kind, f) {
+      if (kind === "m") throw new TypeError("Private method is not writable");
+      if (kind === "a" && !f) throw new TypeError("Private accessor was defined without a setter");
+      if (typeof state === "function" ? receiver !== state || !f : !state.has(receiver)) throw new TypeError("Cannot write private member to an object whose class did not declare it");
+      return kind === "a" ? f.call(receiver, value) : f ? f.value = value : state.set(receiver, value), value;
+    };
+    var __classPrivateFieldGet = exports2 && exports2.__classPrivateFieldGet || function(receiver, state, kind, f) {
+      if (kind === "a" && !f) throw new TypeError("Private accessor was defined without a getter");
+      if (typeof state === "function" ? receiver !== state || !f : !state.has(receiver)) throw new TypeError("Cannot read private member from an object whose class did not declare it");
+      return kind === "m" ? f : kind === "a" ? f.call(receiver) : f ? f.value : state.get(receiver);
+    };
+    var _Decoder_instances;
+    var _a;
+    var _Decoder_cursor;
+    var _Decoder_next;
+    var _Decoder_pushTypeMapping;
+    var _Decoder_continueDecodeTypeValue;
+    var _Decoder_decodeTypeValue;
+    var _Decoder_handleDecodedValue;
+    var _Decoder_continueDecodeValue;
+    var _Decoder_decodeNull;
+    var _Decoder_decodeBoolean;
+    var _Decoder_decodeNumber;
+    var _Decoder_maybeDecodeNumberValue;
+    var _Decoder_decodeNumberValue;
+    var _Decoder_decodeUnsingedNumber;
+    var _Decoder_decodeBigNumber;
+    var _Decoder_maybeDecodeBigNumberValue;
+    var _Decoder_decodeBigNumberValue;
+    var _Decoder_decodeUnsingedBigNumber;
+    var _Decoder_decodeDouble;
+    var _Decoder_continueDecodeDouble;
+    var _Decoder_parseDouble;
+    var _Decoder_findCRLF;
+    var _Decoder_decodeSimpleString;
+    var _Decoder_continueDecodeSimpleString;
+    var _Decoder_decodeBlobString;
+    var _Decoder_continueDecodeBlobStringLength;
+    var _Decoder_decodeStringWithLength;
+    var _Decoder_continueDecodeStringWithLength;
+    var _Decoder_decodeStringEnd;
+    var _Decoder_decodeCRLF;
+    var _Decoder_decodeBlobStringWithLength;
+    var _Decoder_decodeVerbatimString;
+    var _Decoder_continueDecodeVerbatimStringLength;
+    var _Decoder_decodeVerbatimStringWithLength;
+    var _Decoder_decodeVerbatimStringFormat;
+    var _Decoder_continueDecodeVerbatimStringFormat;
+    var _Decoder_decodeVerbatimStringWithFormat;
+    var _Decoder_continueDecodeVerbatimStringWithFormat;
+    var _Decoder_decodeSimpleError;
+    var _Decoder_continueDecodeSimpleError;
+    var _Decoder_decodeBlobError;
+    var _Decoder_continueDecodeBlobError;
+    var _Decoder_decodeNestedType;
+    var _Decoder_decodeNestedTypeValue;
+    var _Decoder_decodeAttribute;
+    var _Decoder_continueDecodeAttribute;
+    var _Decoder_decodeArray;
+    var _Decoder_decodeArrayWithLength;
+    var _Decoder_continueDecodeArrayLength;
+    var _Decoder_decodeArrayItems;
+    var _Decoder_continueDecodeArrayItems;
+    var _Decoder_decodeSet;
+    var _Decoder_continueDecodeSetLength;
+    var _Decoder_decodeSetItems;
+    var _Decoder_decodeSetAsSet;
+    var _Decoder_continueDecodeSetAsSet;
+    var _Decoder_decodeMap;
+    var _Decoder_continueDecodeMapLength;
+    var _Decoder_decodeMapItems;
+    var _Decoder_decodeMapAsMap;
+    var _Decoder_decodeMapKey;
+    var _Decoder_decodeMapKeyValue;
+    var _Decoder_continueDecodeMapKey;
+    var _Decoder_continueDecodeMapValue;
+    var _Decoder_decodeMapAsObject;
+    var _Decoder_continueDecodeMapAsObjectKey;
+    var _Decoder_continueDecodeMapAsObjectValue;
+    Object.defineProperty(exports2, "__esModule", { value: true });
+    exports2.Decoder = exports2.PUSH_TYPE_MAPPING = exports2.RESP_TYPES = void 0;
+    var verbatim_string_1 = require_verbatim_string();
+    var errors_1 = require_errors2();
+    exports2.RESP_TYPES = {
+      NULL: 95,
+      // _
+      BOOLEAN: 35,
+      // #
+      NUMBER: 58,
+      // :
+      BIG_NUMBER: 40,
+      // (
+      DOUBLE: 44,
+      // ,
+      SIMPLE_STRING: 43,
+      // +
+      BLOB_STRING: 36,
+      // $
+      VERBATIM_STRING: 61,
+      // =
+      SIMPLE_ERROR: 45,
+      // -
+      BLOB_ERROR: 33,
+      // !
+      ARRAY: 42,
+      // *
+      SET: 126,
+      // ~
+      MAP: 37,
+      // %
+      ATTRIBUTE: 124,
+      // |
+      PUSH: 62
+      // >
+    };
+    var ASCII = {
+      "\r": 13,
+      "\n": 10,
+      t: 116,
+      "+": 43,
+      "-": 45,
+      "0": 48
+    };
+    exports2.PUSH_TYPE_MAPPING = {
+      [exports2.RESP_TYPES.BLOB_STRING]: Buffer
+    };
+    function discardAttribute() {
+    }
+    var Decoder = class {
+      constructor(config) {
+        _Decoder_instances.add(this);
+        _Decoder_cursor.set(this, 0);
+        _Decoder_next.set(this, void 0);
+        _Decoder_pushTypeMapping.set(this, void 0);
+        this.onReply = config.onReply;
+        this.onErrorReply = config.onErrorReply;
+        this.onPush = config.onPush;
+        this.getTypeMapping = config.getTypeMapping;
+        __classPrivateFieldSet(this, _Decoder_pushTypeMapping, {
+          ...config.getTypeMapping(),
+          ...exports2.PUSH_TYPE_MAPPING
+        }, "f");
+      }
+      reset() {
+        __classPrivateFieldSet(this, _Decoder_cursor, 0, "f");
+        __classPrivateFieldSet(this, _Decoder_next, void 0, "f");
+      }
+      write(chunk) {
+        var _b;
+        if (__classPrivateFieldGet(this, _Decoder_cursor, "f") >= chunk.length) {
+          __classPrivateFieldSet(this, _Decoder_cursor, __classPrivateFieldGet(this, _Decoder_cursor, "f") - chunk.length, "f");
+          return;
+        }
+        if (__classPrivateFieldGet(this, _Decoder_next, "f")) {
+          if (__classPrivateFieldGet(this, _Decoder_next, "f").call(this, chunk) || __classPrivateFieldGet(this, _Decoder_cursor, "f") >= chunk.length) {
+            __classPrivateFieldSet(this, _Decoder_cursor, __classPrivateFieldGet(this, _Decoder_cursor, "f") - chunk.length, "f");
+            return;
+          }
+        }
+        do {
+          const type = chunk[__classPrivateFieldGet(this, _Decoder_cursor, "f")];
+          if (__classPrivateFieldSet(this, _Decoder_cursor, (_b = __classPrivateFieldGet(this, _Decoder_cursor, "f"), ++_b), "f") === chunk.length) {
+            __classPrivateFieldSet(this, _Decoder_next, __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_continueDecodeTypeValue).bind(this, type), "f");
+            break;
+          }
+          if (__classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeTypeValue).call(this, type, chunk)) {
+            break;
+          }
+        } while (__classPrivateFieldGet(this, _Decoder_cursor, "f") < chunk.length);
+        __classPrivateFieldSet(this, _Decoder_cursor, __classPrivateFieldGet(this, _Decoder_cursor, "f") - chunk.length, "f");
+      }
+    };
+    exports2.Decoder = Decoder;
+    _a = Decoder, _Decoder_cursor = /* @__PURE__ */ new WeakMap(), _Decoder_next = /* @__PURE__ */ new WeakMap(), _Decoder_pushTypeMapping = /* @__PURE__ */ new WeakMap(), _Decoder_instances = /* @__PURE__ */ new WeakSet(), _Decoder_continueDecodeTypeValue = function _Decoder_continueDecodeTypeValue2(type, chunk) {
+      __classPrivateFieldSet(this, _Decoder_next, void 0, "f");
+      return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeTypeValue).call(this, type, chunk);
+    }, _Decoder_decodeTypeValue = function _Decoder_decodeTypeValue2(type, chunk) {
+      switch (type) {
+        case exports2.RESP_TYPES.NULL:
+          this.onReply(__classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeNull).call(this));
+          return false;
+        case exports2.RESP_TYPES.BOOLEAN:
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_handleDecodedValue).call(this, this.onReply, __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeBoolean).call(this, this.getTypeMapping()[exports2.RESP_TYPES.BOOLEAN], chunk));
+        case exports2.RESP_TYPES.NUMBER:
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_handleDecodedValue).call(this, this.onReply, __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeNumber).call(this, this.getTypeMapping()[exports2.RESP_TYPES.NUMBER], chunk));
+        case exports2.RESP_TYPES.BIG_NUMBER:
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_handleDecodedValue).call(this, this.onReply, __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeBigNumber).call(this, this.getTypeMapping()[exports2.RESP_TYPES.BIG_NUMBER], chunk));
+        case exports2.RESP_TYPES.DOUBLE:
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_handleDecodedValue).call(this, this.onReply, __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeDouble).call(this, this.getTypeMapping()[exports2.RESP_TYPES.DOUBLE], chunk));
+        case exports2.RESP_TYPES.SIMPLE_STRING:
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_handleDecodedValue).call(this, this.onReply, __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeSimpleString).call(this, this.getTypeMapping()[exports2.RESP_TYPES.SIMPLE_STRING], chunk));
+        case exports2.RESP_TYPES.BLOB_STRING:
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_handleDecodedValue).call(this, this.onReply, __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeBlobString).call(this, this.getTypeMapping()[exports2.RESP_TYPES.BLOB_STRING], chunk));
+        case exports2.RESP_TYPES.VERBATIM_STRING:
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_handleDecodedValue).call(this, this.onReply, __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeVerbatimString).call(this, this.getTypeMapping()[exports2.RESP_TYPES.VERBATIM_STRING], chunk));
+        case exports2.RESP_TYPES.SIMPLE_ERROR:
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_handleDecodedValue).call(this, this.onErrorReply, __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeSimpleError).call(this, chunk));
+        case exports2.RESP_TYPES.BLOB_ERROR:
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_handleDecodedValue).call(this, this.onErrorReply, __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeBlobError).call(this, chunk));
+        case exports2.RESP_TYPES.ARRAY:
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_handleDecodedValue).call(this, this.onReply, __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeArray).call(this, this.getTypeMapping(), chunk));
+        case exports2.RESP_TYPES.SET:
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_handleDecodedValue).call(this, this.onReply, __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeSet).call(this, this.getTypeMapping(), chunk));
+        case exports2.RESP_TYPES.MAP:
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_handleDecodedValue).call(this, this.onReply, __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeMap).call(this, this.getTypeMapping(), chunk));
+        // RESP3 attribute: consume and discard, then decode the reply it decorates
+        case exports2.RESP_TYPES.ATTRIBUTE:
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_handleDecodedValue).call(this, discardAttribute, __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeMap).call(this, this.getTypeMapping(), chunk));
+        case exports2.RESP_TYPES.PUSH:
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_handleDecodedValue).call(this, this.onPush, __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeArray).call(this, __classPrivateFieldGet(this, _Decoder_pushTypeMapping, "f"), chunk));
+        default:
+          throw new Error(`Unknown RESP type ${type} "${String.fromCharCode(type)}"`);
+      }
+    }, _Decoder_handleDecodedValue = function _Decoder_handleDecodedValue2(cb, value) {
+      if (typeof value === "function") {
+        __classPrivateFieldSet(this, _Decoder_next, __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_continueDecodeValue).bind(this, cb, value), "f");
+        return true;
+      }
+      cb(value);
+      return false;
+    }, _Decoder_continueDecodeValue = function _Decoder_continueDecodeValue2(cb, next, chunk) {
+      __classPrivateFieldSet(this, _Decoder_next, void 0, "f");
+      return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_handleDecodedValue).call(this, cb, next(chunk));
+    }, _Decoder_decodeNull = function _Decoder_decodeNull2() {
+      __classPrivateFieldSet(this, _Decoder_cursor, __classPrivateFieldGet(this, _Decoder_cursor, "f") + 2, "f");
+      return null;
+    }, _Decoder_decodeBoolean = function _Decoder_decodeBoolean2(type, chunk) {
+      const boolean = chunk[__classPrivateFieldGet(this, _Decoder_cursor, "f")] === ASCII.t;
+      __classPrivateFieldSet(this, _Decoder_cursor, __classPrivateFieldGet(this, _Decoder_cursor, "f") + 3, "f");
+      return type === Number ? boolean ? 1 : 0 : boolean;
+    }, _Decoder_decodeNumber = function _Decoder_decodeNumber2(type, chunk) {
+      if (type === String) {
+        return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeSimpleString).call(this, String, chunk);
+      }
+      switch (chunk[__classPrivateFieldGet(this, _Decoder_cursor, "f")]) {
+        case ASCII["+"]:
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_maybeDecodeNumberValue).call(this, false, chunk);
+        case ASCII["-"]:
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_maybeDecodeNumberValue).call(this, true, chunk);
+        default:
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeNumberValue).call(this, false, __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeUnsingedNumber).bind(this, 0), chunk);
+      }
+    }, _Decoder_maybeDecodeNumberValue = function _Decoder_maybeDecodeNumberValue2(isNegative, chunk) {
+      var _b;
+      const cb = __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeUnsingedNumber).bind(this, 0);
+      return __classPrivateFieldSet(this, _Decoder_cursor, (_b = __classPrivateFieldGet(this, _Decoder_cursor, "f"), ++_b), "f") === chunk.length ? __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeNumberValue).bind(this, isNegative, cb) : __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeNumberValue).call(this, isNegative, cb, chunk);
+    }, _Decoder_decodeNumberValue = function _Decoder_decodeNumberValue2(isNegative, numberCb, chunk) {
+      const number = numberCb(chunk);
+      return typeof number === "function" ? __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeNumberValue2).bind(this, isNegative, number) : isNegative ? -number : number;
+    }, _Decoder_decodeUnsingedNumber = function _Decoder_decodeUnsingedNumber2(number, chunk) {
+      let cursor = __classPrivateFieldGet(this, _Decoder_cursor, "f");
+      do {
+        const byte = chunk[cursor];
+        if (byte === ASCII["\r"]) {
+          __classPrivateFieldSet(this, _Decoder_cursor, cursor + 2, "f");
+          return number;
+        }
+        number = number * 10 + (byte - ASCII["0"]);
+      } while (++cursor < chunk.length);
+      __classPrivateFieldSet(this, _Decoder_cursor, cursor, "f");
+      return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeUnsingedNumber2).bind(this, number);
+    }, _Decoder_decodeBigNumber = function _Decoder_decodeBigNumber2(type, chunk) {
+      if (type === String) {
+        return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeSimpleString).call(this, String, chunk);
+      }
+      switch (chunk[__classPrivateFieldGet(this, _Decoder_cursor, "f")]) {
+        case ASCII["+"]:
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_maybeDecodeBigNumberValue).call(this, false, chunk);
+        case ASCII["-"]:
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_maybeDecodeBigNumberValue).call(this, true, chunk);
+        default:
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeBigNumberValue).call(this, false, __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeUnsingedBigNumber).bind(this, 0n), chunk);
+      }
+    }, _Decoder_maybeDecodeBigNumberValue = function _Decoder_maybeDecodeBigNumberValue2(isNegative, chunk) {
+      var _b;
+      const cb = __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeUnsingedBigNumber).bind(this, 0n);
+      return __classPrivateFieldSet(this, _Decoder_cursor, (_b = __classPrivateFieldGet(this, _Decoder_cursor, "f"), ++_b), "f") === chunk.length ? __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeBigNumberValue).bind(this, isNegative, cb) : __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeBigNumberValue).call(this, isNegative, cb, chunk);
+    }, _Decoder_decodeBigNumberValue = function _Decoder_decodeBigNumberValue2(isNegative, bigNumberCb, chunk) {
+      const bigNumber = bigNumberCb(chunk);
+      return typeof bigNumber === "function" ? __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeBigNumberValue2).bind(this, isNegative, bigNumber) : isNegative ? -bigNumber : bigNumber;
+    }, _Decoder_decodeUnsingedBigNumber = function _Decoder_decodeUnsingedBigNumber2(bigNumber, chunk) {
+      let cursor = __classPrivateFieldGet(this, _Decoder_cursor, "f");
+      do {
+        const byte = chunk[cursor];
+        if (byte === ASCII["\r"]) {
+          __classPrivateFieldSet(this, _Decoder_cursor, cursor + 2, "f");
+          return bigNumber;
+        }
+        bigNumber = bigNumber * 10n + BigInt(byte - ASCII["0"]);
+      } while (++cursor < chunk.length);
+      __classPrivateFieldSet(this, _Decoder_cursor, cursor, "f");
+      return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeUnsingedBigNumber2).bind(this, bigNumber);
+    }, _Decoder_decodeDouble = function _Decoder_decodeDouble2(type, chunk) {
+      if (type === String || type === Buffer) {
+        return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeSimpleString).call(this, type, chunk);
+      }
+      const value = __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeSimpleString).call(this, String, chunk);
+      return typeof value === "function" ? __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_continueDecodeDouble).bind(this, value) : __classPrivateFieldGet(_a, _a, "m", _Decoder_parseDouble).call(_a, value);
+    }, _Decoder_continueDecodeDouble = function _Decoder_continueDecodeDouble2(cb, chunk) {
+      const value = cb(chunk);
+      return typeof value === "function" ? __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_continueDecodeDouble2).bind(this, value) : __classPrivateFieldGet(_a, _a, "m", _Decoder_parseDouble).call(_a, value);
+    }, _Decoder_parseDouble = function _Decoder_parseDouble2(value) {
+      switch (value) {
+        case "inf":
+        case "+inf":
+          return Infinity;
+        case "-inf":
+          return -Infinity;
+        case "nan":
+          return NaN;
+        default:
+          return Number(value);
+      }
+    }, _Decoder_findCRLF = function _Decoder_findCRLF2(chunk, cursor) {
+      while (chunk[cursor] !== ASCII["\r"]) {
+        if (++cursor === chunk.length) {
+          __classPrivateFieldSet(this, _Decoder_cursor, chunk.length, "f");
+          return -1;
+        }
+      }
+      __classPrivateFieldSet(this, _Decoder_cursor, cursor + 2, "f");
+      return cursor;
+    }, _Decoder_decodeSimpleString = function _Decoder_decodeSimpleString2(type, chunk) {
+      const start = __classPrivateFieldGet(this, _Decoder_cursor, "f"), crlfIndex = __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_findCRLF).call(this, chunk, start);
+      if (crlfIndex === -1) {
+        return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_continueDecodeSimpleString).bind(this, [chunk.subarray(start)], type);
+      }
+      const slice = chunk.subarray(start, crlfIndex);
+      return type === Buffer ? slice : slice.toString();
+    }, _Decoder_continueDecodeSimpleString = function _Decoder_continueDecodeSimpleString2(chunks, type, chunk) {
+      const start = __classPrivateFieldGet(this, _Decoder_cursor, "f"), crlfIndex = __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_findCRLF).call(this, chunk, start);
+      if (crlfIndex === -1) {
+        chunks.push(chunk.subarray(start));
+        return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_continueDecodeSimpleString2).bind(this, chunks, type);
+      }
+      chunks.push(chunk.subarray(start, crlfIndex));
+      const buffer = Buffer.concat(chunks);
+      return type === Buffer ? buffer : buffer.toString();
+    }, _Decoder_decodeBlobString = function _Decoder_decodeBlobString2(type, chunk) {
+      if (chunk[__classPrivateFieldGet(this, _Decoder_cursor, "f")] === ASCII["-"]) {
+        __classPrivateFieldSet(this, _Decoder_cursor, __classPrivateFieldGet(this, _Decoder_cursor, "f") + 4, "f");
+        return null;
+      }
+      const length = __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeUnsingedNumber).call(this, 0, chunk);
+      if (typeof length === "function") {
+        return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_continueDecodeBlobStringLength).bind(this, length, type);
+      } else if (__classPrivateFieldGet(this, _Decoder_cursor, "f") >= chunk.length) {
+        return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeBlobStringWithLength).bind(this, length, type);
+      }
+      return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeBlobStringWithLength).call(this, length, type, chunk);
+    }, _Decoder_continueDecodeBlobStringLength = function _Decoder_continueDecodeBlobStringLength2(lengthCb, type, chunk) {
+      const length = lengthCb(chunk);
+      if (typeof length === "function") {
+        return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_continueDecodeBlobStringLength2).bind(this, length, type);
+      } else if (__classPrivateFieldGet(this, _Decoder_cursor, "f") >= chunk.length) {
+        return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeBlobStringWithLength).bind(this, length, type);
+      }
+      return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeBlobStringWithLength).call(this, length, type, chunk);
+    }, _Decoder_decodeStringWithLength = function _Decoder_decodeStringWithLength2(length, skip, type, chunk) {
+      const end = __classPrivateFieldGet(this, _Decoder_cursor, "f") + length;
+      if (end >= chunk.length) {
+        const slice2 = chunk.subarray(__classPrivateFieldGet(this, _Decoder_cursor, "f"));
+        __classPrivateFieldSet(this, _Decoder_cursor, chunk.length, "f");
+        return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_continueDecodeStringWithLength).bind(this, length - slice2.length, [slice2], skip, type);
+      }
+      const slice = chunk.subarray(__classPrivateFieldGet(this, _Decoder_cursor, "f"), end);
+      const value = type === Buffer ? slice : slice.toString();
+      if (skip === 2 && end + 1 < chunk.length && chunk[end] === ASCII["\r"] && chunk[end + 1] === ASCII["\n"]) {
+        __classPrivateFieldSet(this, _Decoder_cursor, end + 2, "f");
+        return value;
+      }
+      return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeStringEnd).call(this, value, end, skip, chunk);
+    }, _Decoder_continueDecodeStringWithLength = function _Decoder_continueDecodeStringWithLength2(length, chunks, skip, type, chunk) {
+      const end = __classPrivateFieldGet(this, _Decoder_cursor, "f") + length;
+      if (end >= chunk.length) {
+        const slice = chunk.subarray(__classPrivateFieldGet(this, _Decoder_cursor, "f"));
+        chunks.push(slice);
+        __classPrivateFieldSet(this, _Decoder_cursor, chunk.length, "f");
+        return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_continueDecodeStringWithLength2).bind(this, length - slice.length, chunks, skip, type);
+      }
+      chunks.push(chunk.subarray(__classPrivateFieldGet(this, _Decoder_cursor, "f"), end));
+      const buffer = Buffer.concat(chunks);
+      return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeStringEnd).call(this, type === Buffer ? buffer : buffer.toString(), end, skip, chunk);
+    }, _Decoder_decodeStringEnd = function _Decoder_decodeStringEnd2(value, end, skip, chunk) {
+      if (skip !== 2) {
+        __classPrivateFieldSet(this, _Decoder_cursor, end + skip, "f");
+        return value;
+      }
+      if (end + 1 < chunk.length && chunk[end] === ASCII["\r"] && chunk[end + 1] === ASCII["\n"]) {
+        __classPrivateFieldSet(this, _Decoder_cursor, end + 2, "f");
+        return value;
+      }
+      __classPrivateFieldSet(this, _Decoder_cursor, end, "f");
+      return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeCRLF).call(this, value, 0, chunk);
+    }, _Decoder_decodeCRLF = function _Decoder_decodeCRLF2(value, matched, chunk) {
+      var _b;
+      for (; matched < 2; matched++) {
+        if (__classPrivateFieldGet(this, _Decoder_cursor, "f") >= chunk.length) {
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeCRLF2).bind(this, value, matched);
+        }
+        const byte = chunk[__classPrivateFieldGet(this, _Decoder_cursor, "f")];
+        if (byte !== (matched === 0 ? ASCII["\r"] : ASCII["\n"])) {
+          throw new Error(`Expected CRLF after length-prefixed string, got byte ${byte} "${String.fromCharCode(byte)}"`);
+        }
+        __classPrivateFieldSet(this, _Decoder_cursor, (_b = __classPrivateFieldGet(this, _Decoder_cursor, "f"), _b++, _b), "f");
+      }
+      return value;
+    }, _Decoder_decodeBlobStringWithLength = function _Decoder_decodeBlobStringWithLength2(length, type, chunk) {
+      return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeStringWithLength).call(this, length, 2, type, chunk);
+    }, _Decoder_decodeVerbatimString = function _Decoder_decodeVerbatimString2(type, chunk) {
+      return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_continueDecodeVerbatimStringLength).call(this, __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeUnsingedNumber).bind(this, 0), type, chunk);
+    }, _Decoder_continueDecodeVerbatimStringLength = function _Decoder_continueDecodeVerbatimStringLength2(lengthCb, type, chunk) {
+      const length = lengthCb(chunk);
+      return typeof length === "function" ? __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_continueDecodeVerbatimStringLength2).bind(this, length, type) : __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeVerbatimStringWithLength).call(this, length, type, chunk);
+    }, _Decoder_decodeVerbatimStringWithLength = function _Decoder_decodeVerbatimStringWithLength2(length, type, chunk) {
+      const stringLength = length - 4;
+      if (type === verbatim_string_1.VerbatimString) {
+        return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeVerbatimStringFormat).call(this, stringLength, chunk);
+      }
+      __classPrivateFieldSet(this, _Decoder_cursor, __classPrivateFieldGet(this, _Decoder_cursor, "f") + 4, "f");
+      return __classPrivateFieldGet(this, _Decoder_cursor, "f") >= chunk.length ? __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeBlobStringWithLength).bind(this, stringLength, type) : __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeBlobStringWithLength).call(this, stringLength, type, chunk);
+    }, _Decoder_decodeVerbatimStringFormat = function _Decoder_decodeVerbatimStringFormat2(stringLength, chunk) {
+      const formatCb = __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeStringWithLength).bind(this, 3, 1, String);
+      return __classPrivateFieldGet(this, _Decoder_cursor, "f") >= chunk.length ? __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_continueDecodeVerbatimStringFormat).bind(this, stringLength, formatCb) : __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_continueDecodeVerbatimStringFormat).call(this, stringLength, formatCb, chunk);
+    }, _Decoder_continueDecodeVerbatimStringFormat = function _Decoder_continueDecodeVerbatimStringFormat2(stringLength, formatCb, chunk) {
+      const format = formatCb(chunk);
+      return typeof format === "function" ? __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_continueDecodeVerbatimStringFormat2).bind(this, stringLength, format) : __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeVerbatimStringWithFormat).call(this, stringLength, format, chunk);
+    }, _Decoder_decodeVerbatimStringWithFormat = function _Decoder_decodeVerbatimStringWithFormat2(stringLength, format, chunk) {
+      return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_continueDecodeVerbatimStringWithFormat).call(this, format, __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeBlobStringWithLength).bind(this, stringLength, String), chunk);
+    }, _Decoder_continueDecodeVerbatimStringWithFormat = function _Decoder_continueDecodeVerbatimStringWithFormat2(format, stringCb, chunk) {
+      const string = stringCb(chunk);
+      return typeof string === "function" ? __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_continueDecodeVerbatimStringWithFormat2).bind(this, format, string) : new verbatim_string_1.VerbatimString(format, string);
+    }, _Decoder_decodeSimpleError = function _Decoder_decodeSimpleError2(chunk) {
+      const string = __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeSimpleString).call(this, String, chunk);
+      return typeof string === "function" ? __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_continueDecodeSimpleError).bind(this, string) : new errors_1.SimpleError(string);
+    }, _Decoder_continueDecodeSimpleError = function _Decoder_continueDecodeSimpleError2(stringCb, chunk) {
+      const string = stringCb(chunk);
+      return typeof string === "function" ? __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_continueDecodeSimpleError2).bind(this, string) : new errors_1.SimpleError(string);
+    }, _Decoder_decodeBlobError = function _Decoder_decodeBlobError2(chunk) {
+      const string = __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeBlobString).call(this, String, chunk);
+      return typeof string === "function" ? __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_continueDecodeBlobError).bind(this, string) : new errors_1.BlobError(string);
+    }, _Decoder_continueDecodeBlobError = function _Decoder_continueDecodeBlobError2(stringCb, chunk) {
+      const string = stringCb(chunk);
+      return typeof string === "function" ? __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_continueDecodeBlobError2).bind(this, string) : new errors_1.BlobError(string);
+    }, _Decoder_decodeNestedType = function _Decoder_decodeNestedType2(typeMapping, chunk) {
+      var _b;
+      const type = chunk[__classPrivateFieldGet(this, _Decoder_cursor, "f")];
+      return __classPrivateFieldSet(this, _Decoder_cursor, (_b = __classPrivateFieldGet(this, _Decoder_cursor, "f"), ++_b), "f") === chunk.length ? __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeNestedTypeValue).bind(this, type, typeMapping) : __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeNestedTypeValue).call(this, type, typeMapping, chunk);
+    }, _Decoder_decodeNestedTypeValue = function _Decoder_decodeNestedTypeValue2(type, typeMapping, chunk) {
+      switch (type) {
+        case exports2.RESP_TYPES.NULL:
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeNull).call(this);
+        case exports2.RESP_TYPES.BOOLEAN:
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeBoolean).call(this, typeMapping[exports2.RESP_TYPES.BOOLEAN], chunk);
+        case exports2.RESP_TYPES.NUMBER:
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeNumber).call(this, typeMapping[exports2.RESP_TYPES.NUMBER], chunk);
+        case exports2.RESP_TYPES.BIG_NUMBER:
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeBigNumber).call(this, typeMapping[exports2.RESP_TYPES.BIG_NUMBER], chunk);
+        case exports2.RESP_TYPES.DOUBLE:
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeDouble).call(this, typeMapping[exports2.RESP_TYPES.DOUBLE], chunk);
+        case exports2.RESP_TYPES.SIMPLE_STRING:
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeSimpleString).call(this, typeMapping[exports2.RESP_TYPES.SIMPLE_STRING], chunk);
+        case exports2.RESP_TYPES.BLOB_STRING:
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeBlobString).call(this, typeMapping[exports2.RESP_TYPES.BLOB_STRING], chunk);
+        case exports2.RESP_TYPES.VERBATIM_STRING:
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeVerbatimString).call(this, typeMapping[exports2.RESP_TYPES.VERBATIM_STRING], chunk);
+        case exports2.RESP_TYPES.SIMPLE_ERROR:
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeSimpleError).call(this, chunk);
+        case exports2.RESP_TYPES.BLOB_ERROR:
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeBlobError).call(this, chunk);
+        case exports2.RESP_TYPES.ARRAY:
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeArray).call(this, typeMapping, chunk);
+        case exports2.RESP_TYPES.SET:
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeSet).call(this, typeMapping, chunk);
+        case exports2.RESP_TYPES.MAP:
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeMap).call(this, typeMapping, chunk);
+        // RESP3 attribute: the element it decorates takes its place
+        case exports2.RESP_TYPES.ATTRIBUTE:
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeAttribute).call(this, __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeMap).call(this, typeMapping, chunk), __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeNestedType).bind(this, typeMapping), chunk);
+        default:
+          throw new Error(`Unknown RESP type ${type} "${String.fromCharCode(type)}"`);
+      }
+    }, _Decoder_decodeAttribute = function _Decoder_decodeAttribute2(attribute, decodeNext, chunk) {
+      if (typeof attribute === "function") {
+        return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_continueDecodeAttribute).bind(this, attribute, decodeNext);
+      }
+      return __classPrivateFieldGet(this, _Decoder_cursor, "f") >= chunk.length ? decodeNext : decodeNext(chunk);
+    }, _Decoder_continueDecodeAttribute = function _Decoder_continueDecodeAttribute2(attributeCb, decodeNext, chunk) {
+      return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeAttribute).call(this, attributeCb(chunk), decodeNext, chunk);
+    }, _Decoder_decodeArray = function _Decoder_decodeArray2(typeMapping, chunk) {
+      if (chunk[__classPrivateFieldGet(this, _Decoder_cursor, "f")] === ASCII["-"]) {
+        __classPrivateFieldSet(this, _Decoder_cursor, __classPrivateFieldGet(this, _Decoder_cursor, "f") + 4, "f");
+        return null;
+      }
+      return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeArrayWithLength).call(this, __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeUnsingedNumber).call(this, 0, chunk), typeMapping, chunk);
+    }, _Decoder_decodeArrayWithLength = function _Decoder_decodeArrayWithLength2(length, typeMapping, chunk) {
+      return typeof length === "function" ? __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_continueDecodeArrayLength).bind(this, length, typeMapping) : __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeArrayItems).call(this, new Array(length), 0, typeMapping, chunk);
+    }, _Decoder_continueDecodeArrayLength = function _Decoder_continueDecodeArrayLength2(lengthCb, typeMapping, chunk) {
+      return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeArrayWithLength).call(this, lengthCb(chunk), typeMapping, chunk);
+    }, _Decoder_decodeArrayItems = function _Decoder_decodeArrayItems2(array, filled, typeMapping, chunk) {
+      for (let i = filled; i < array.length; i++) {
+        if (__classPrivateFieldGet(this, _Decoder_cursor, "f") >= chunk.length) {
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeArrayItems2).bind(this, array, i, typeMapping);
+        }
+        const item = __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeNestedType).call(this, typeMapping, chunk);
+        if (typeof item === "function") {
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_continueDecodeArrayItems).bind(this, array, i, item, typeMapping);
+        }
+        array[i] = item;
+      }
+      return array;
+    }, _Decoder_continueDecodeArrayItems = function _Decoder_continueDecodeArrayItems2(array, filled, itemCb, typeMapping, chunk) {
+      const item = itemCb(chunk);
+      if (typeof item === "function") {
+        return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_continueDecodeArrayItems2).bind(this, array, filled, item, typeMapping);
+      }
+      array[filled++] = item;
+      return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeArrayItems).call(this, array, filled, typeMapping, chunk);
+    }, _Decoder_decodeSet = function _Decoder_decodeSet2(typeMapping, chunk) {
+      const length = __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeUnsingedNumber).call(this, 0, chunk);
+      if (typeof length === "function") {
+        return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_continueDecodeSetLength).bind(this, length, typeMapping);
+      }
+      return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeSetItems).call(this, length, typeMapping, chunk);
+    }, _Decoder_continueDecodeSetLength = function _Decoder_continueDecodeSetLength2(lengthCb, typeMapping, chunk) {
+      const length = lengthCb(chunk);
+      return typeof length === "function" ? __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_continueDecodeSetLength2).bind(this, length, typeMapping) : __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeSetItems).call(this, length, typeMapping, chunk);
+    }, _Decoder_decodeSetItems = function _Decoder_decodeSetItems2(length, typeMapping, chunk) {
+      return typeMapping[exports2.RESP_TYPES.SET] === Set ? __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeSetAsSet).call(this, /* @__PURE__ */ new Set(), length, typeMapping, chunk) : __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeArrayItems).call(this, new Array(length), 0, typeMapping, chunk);
+    }, _Decoder_decodeSetAsSet = function _Decoder_decodeSetAsSet2(set, remaining, typeMapping, chunk) {
+      while (remaining > 0) {
+        if (__classPrivateFieldGet(this, _Decoder_cursor, "f") >= chunk.length) {
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeSetAsSet2).bind(this, set, remaining, typeMapping);
+        }
+        const item = __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeNestedType).call(this, typeMapping, chunk);
+        if (typeof item === "function") {
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_continueDecodeSetAsSet).bind(this, set, remaining, item, typeMapping);
+        }
+        set.add(item);
+        --remaining;
+      }
+      return set;
+    }, _Decoder_continueDecodeSetAsSet = function _Decoder_continueDecodeSetAsSet2(set, remaining, itemCb, typeMapping, chunk) {
+      const item = itemCb(chunk);
+      if (typeof item === "function") {
+        return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_continueDecodeSetAsSet2).bind(this, set, remaining, item, typeMapping);
+      }
+      set.add(item);
+      return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeSetAsSet).call(this, set, remaining - 1, typeMapping, chunk);
+    }, _Decoder_decodeMap = function _Decoder_decodeMap2(typeMapping, chunk) {
+      const length = __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeUnsingedNumber).call(this, 0, chunk);
+      if (typeof length === "function") {
+        return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_continueDecodeMapLength).bind(this, length, typeMapping);
+      }
+      return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeMapItems).call(this, length, typeMapping, chunk);
+    }, _Decoder_continueDecodeMapLength = function _Decoder_continueDecodeMapLength2(lengthCb, typeMapping, chunk) {
+      const length = lengthCb(chunk);
+      return typeof length === "function" ? __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_continueDecodeMapLength2).bind(this, length, typeMapping) : __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeMapItems).call(this, length, typeMapping, chunk);
+    }, _Decoder_decodeMapItems = function _Decoder_decodeMapItems2(length, typeMapping, chunk) {
+      switch (typeMapping[exports2.RESP_TYPES.MAP]) {
+        case Map:
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeMapAsMap).call(this, /* @__PURE__ */ new Map(), length, typeMapping, chunk);
+        case Array:
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeArrayItems).call(this, new Array(length * 2), 0, typeMapping, chunk);
+        default:
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeMapAsObject).call(this, {}, length, typeMapping, chunk);
+      }
+    }, _Decoder_decodeMapAsMap = function _Decoder_decodeMapAsMap2(map, remaining, typeMapping, chunk) {
+      while (remaining > 0) {
+        if (__classPrivateFieldGet(this, _Decoder_cursor, "f") >= chunk.length) {
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeMapAsMap2).bind(this, map, remaining, typeMapping);
+        }
+        const key = __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeMapKey).call(this, typeMapping, chunk);
+        if (typeof key === "function") {
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_continueDecodeMapKey).bind(this, map, remaining, key, typeMapping);
+        }
+        if (__classPrivateFieldGet(this, _Decoder_cursor, "f") >= chunk.length) {
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_continueDecodeMapValue).bind(this, map, remaining, key, __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeNestedType).bind(this, typeMapping), typeMapping);
+        }
+        const value = __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeNestedType).call(this, typeMapping, chunk);
+        if (typeof value === "function") {
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_continueDecodeMapValue).bind(this, map, remaining, key, value, typeMapping);
+        }
+        map.set(key, value);
+        --remaining;
+      }
+      return map;
+    }, _Decoder_decodeMapKey = function _Decoder_decodeMapKey2(typeMapping, chunk) {
+      var _b;
+      const type = chunk[__classPrivateFieldGet(this, _Decoder_cursor, "f")];
+      return __classPrivateFieldSet(this, _Decoder_cursor, (_b = __classPrivateFieldGet(this, _Decoder_cursor, "f"), ++_b), "f") === chunk.length ? __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeMapKeyValue).bind(this, type, typeMapping) : __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeMapKeyValue).call(this, type, typeMapping, chunk);
+    }, _Decoder_decodeMapKeyValue = function _Decoder_decodeMapKeyValue2(type, typeMapping, chunk) {
+      switch (type) {
+        // decode simple string map key as string (and not as buffer)
+        case exports2.RESP_TYPES.SIMPLE_STRING:
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeSimpleString).call(this, String, chunk);
+        // decode blob string map key as string (and not as buffer)
+        case exports2.RESP_TYPES.BLOB_STRING:
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeBlobString).call(this, String, chunk);
+        // RESP3 attribute: resume on the key path so the key is still forced to a string
+        case exports2.RESP_TYPES.ATTRIBUTE:
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeAttribute).call(this, __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeMap).call(this, typeMapping, chunk), __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeMapKey).bind(this, typeMapping), chunk);
+        default:
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeNestedTypeValue).call(this, type, typeMapping, chunk);
+      }
+    }, _Decoder_continueDecodeMapKey = function _Decoder_continueDecodeMapKey2(map, remaining, keyCb, typeMapping, chunk) {
+      const key = keyCb(chunk);
+      if (typeof key === "function") {
+        return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_continueDecodeMapKey2).bind(this, map, remaining, key, typeMapping);
+      }
+      if (__classPrivateFieldGet(this, _Decoder_cursor, "f") >= chunk.length) {
+        return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_continueDecodeMapValue).bind(this, map, remaining, key, __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeNestedType).bind(this, typeMapping), typeMapping);
+      }
+      const value = __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeNestedType).call(this, typeMapping, chunk);
+      if (typeof value === "function") {
+        return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_continueDecodeMapValue).bind(this, map, remaining, key, value, typeMapping);
+      }
+      map.set(key, value);
+      return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeMapAsMap).call(this, map, remaining - 1, typeMapping, chunk);
+    }, _Decoder_continueDecodeMapValue = function _Decoder_continueDecodeMapValue2(map, remaining, key, valueCb, typeMapping, chunk) {
+      const value = valueCb(chunk);
+      if (typeof value === "function") {
+        return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_continueDecodeMapValue2).bind(this, map, remaining, key, value, typeMapping);
+      }
+      map.set(key, value);
+      return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeMapAsMap).call(this, map, remaining - 1, typeMapping, chunk);
+    }, _Decoder_decodeMapAsObject = function _Decoder_decodeMapAsObject2(object, remaining, typeMapping, chunk) {
+      while (remaining > 0) {
+        if (__classPrivateFieldGet(this, _Decoder_cursor, "f") >= chunk.length) {
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeMapAsObject2).bind(this, object, remaining, typeMapping);
+        }
+        const key = __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeMapKey).call(this, typeMapping, chunk);
+        if (typeof key === "function") {
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_continueDecodeMapAsObjectKey).bind(this, object, remaining, key, typeMapping);
+        }
+        if (__classPrivateFieldGet(this, _Decoder_cursor, "f") >= chunk.length) {
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_continueDecodeMapAsObjectValue).bind(this, object, remaining, key, __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeNestedType).bind(this, typeMapping), typeMapping);
+        }
+        const value = __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeNestedType).call(this, typeMapping, chunk);
+        if (typeof value === "function") {
+          return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_continueDecodeMapAsObjectValue).bind(this, object, remaining, key, value, typeMapping);
+        }
+        if (key === "__proto__" || key === "constructor") {
+          Object.defineProperty(object, key, {
+            value,
+            configurable: true,
+            enumerable: true,
+            writable: true
+          });
+        } else {
+          object[key] = value;
+        }
+        --remaining;
+      }
+      return object;
+    }, _Decoder_continueDecodeMapAsObjectKey = function _Decoder_continueDecodeMapAsObjectKey2(object, remaining, keyCb, typeMapping, chunk) {
+      const key = keyCb(chunk);
+      if (typeof key === "function") {
+        return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_continueDecodeMapAsObjectKey2).bind(this, object, remaining, key, typeMapping);
+      }
+      if (__classPrivateFieldGet(this, _Decoder_cursor, "f") >= chunk.length) {
+        return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_continueDecodeMapAsObjectValue).bind(this, object, remaining, key, __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeNestedType).bind(this, typeMapping), typeMapping);
+      }
+      const value = __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeNestedType).call(this, typeMapping, chunk);
+      if (typeof value === "function") {
+        return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_continueDecodeMapAsObjectValue).bind(this, object, remaining, key, value, typeMapping);
+      }
+      if (key === "__proto__" || key === "constructor") {
+        Object.defineProperty(object, key, {
+          value,
+          configurable: true,
+          enumerable: true,
+          writable: true
+        });
+      } else {
+        object[key] = value;
+      }
+      return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeMapAsObject).call(this, object, remaining - 1, typeMapping, chunk);
+    }, _Decoder_continueDecodeMapAsObjectValue = function _Decoder_continueDecodeMapAsObjectValue2(object, remaining, key, valueCb, typeMapping, chunk) {
+      const value = valueCb(chunk);
+      if (typeof value === "function") {
+        return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_continueDecodeMapAsObjectValue2).bind(this, object, remaining, key, value, typeMapping);
+      }
+      if (key === "__proto__" || key === "constructor") {
+        Object.defineProperty(object, key, {
+          value,
+          configurable: true,
+          enumerable: true,
+          writable: true
+        });
+      } else {
+        object[key] = value;
+      }
+      return __classPrivateFieldGet(this, _Decoder_instances, "m", _Decoder_decodeMapAsObject).call(this, object, remaining - 1, typeMapping, chunk);
+    };
+  }
+});
+
+// node_modules/ioredis/built/maintNotifications/types.js
+var require_types = __commonJS({
+  "node_modules/ioredis/built/maintNotifications/types.js"(exports2) {
+    "use strict";
+    Object.defineProperty(exports2, "__esModule", { value: true });
+    exports2.MaintenanceNotificationType = void 0;
+    exports2.MaintenanceNotificationType = {
+      MOVING: "MOVING",
+      MIGRATING: "MIGRATING",
+      MIGRATED: "MIGRATED",
+      FAILING_OVER: "FAILING_OVER",
+      FAILED_OVER: "FAILED_OVER"
+    };
+  }
+});
+
+// node_modules/ioredis/built/maintNotifications/parser.js
+var require_parser = __commonJS({
+  "node_modules/ioredis/built/maintNotifications/parser.js"(exports2) {
+    "use strict";
+    Object.defineProperty(exports2, "__esModule", { value: true });
+    exports2.parseMaintenanceNotification = void 0;
+    var net_1 = require("net");
+    var utils_1 = require_utils3();
+    var types_1 = require_types();
+    var debug2 = (0, utils_1.Debug)("maintenance");
+    var maintenanceNotificationTypes = new Set(Object.values(types_1.MaintenanceNotificationType));
+    function parseMaintenanceNotification(push, parsedType) {
+      if (!Array.isArray(push) || push.length === 0) {
+        return null;
+      }
+      const type = parsedType ?? parseString(push[0]);
+      if (!type || !isMaintenanceNotificationType(type)) {
+        return null;
+      }
+      const notification = parseKnownNotification(type, push);
+      if (!notification) {
+        debug2('ignore malformed maintenance push "%s"', type);
+      }
+      return notification;
+    }
+    exports2.parseMaintenanceNotification = parseMaintenanceNotification;
+    function parseKnownNotification(type, push) {
+      const sequenceNumber = parseInteger(push[1]);
+      if (sequenceNumber === null) {
+        return null;
+      }
+      switch (type) {
+        case types_1.MaintenanceNotificationType.MOVING: {
+          if (push.length !== 3 && push.length !== 4) {
+            return null;
+          }
+          const timeSeconds = parseInteger(push[2]);
+          const endpoint = push.length === 3 ? null : parseMaintenanceEndpoint(push[3]);
+          if (timeSeconds === null || endpoint === void 0) {
+            return null;
+          }
+          return { type, sequenceNumber, timeSeconds, endpoint };
+        }
+        case types_1.MaintenanceNotificationType.MIGRATING:
+        case types_1.MaintenanceNotificationType.FAILING_OVER: {
+          if (push.length !== 3 && push.length !== 4) {
+            return null;
+          }
+          const timeSeconds = parseInteger(push[2]);
+          if (timeSeconds === null) {
+            return null;
+          }
+          const shardIds = push.length === 4 ? parseShardIds(push[3]) : void 0;
+          return shardIds ? { type, sequenceNumber, timeSeconds, shardIds } : { type, sequenceNumber, timeSeconds };
+        }
+        case types_1.MaintenanceNotificationType.MIGRATED:
+        case types_1.MaintenanceNotificationType.FAILED_OVER: {
+          if (push.length !== 2 && push.length !== 3) {
+            return null;
+          }
+          const shardIds = push.length === 3 ? parseShardIds(push[2]) : void 0;
+          return shardIds ? { type, sequenceNumber, shardIds } : { type, sequenceNumber };
+        }
+      }
+    }
+    function parseShardIds(value) {
+      const raw = parseString(value);
+      if (!raw) {
+        return void 0;
+      }
+      try {
+        const parsed = JSON.parse(raw);
+        if (Array.isArray(parsed) && parsed.every((id) => typeof id === "string" || typeof id === "number")) {
+          return parsed.map(String);
+        }
+      } catch {
+      }
+      return void 0;
+    }
+    function isMaintenanceNotificationType(value) {
+      return maintenanceNotificationTypes.has(value);
+    }
+    function parseString(value) {
+      if (typeof value === "string") {
+        return value;
+      }
+      if (Buffer.isBuffer(value)) {
+        return value.toString();
+      }
+      return null;
+    }
+    function parseInteger(value) {
+      let parsed;
+      if (typeof value === "number") {
+        parsed = value;
+      } else {
+        const stringValue = parseString(value);
+        if (!stringValue || !/^-?\d+$/.test(stringValue)) {
+          return null;
+        }
+        parsed = Number(stringValue);
+      }
+      if (!Number.isSafeInteger(parsed) || parsed < 0) {
+        return null;
+      }
+      return parsed;
+    }
+    function parseMaintenanceEndpoint(value) {
+      if (value === null) {
+        return null;
+      }
+      const endpoint = parseString(value);
+      if (!endpoint) {
+        return void 0;
+      }
+      if (endpoint.startsWith("[")) {
+        const match = /^\[([^\]]+)\]:(\d+)$/.exec(endpoint);
+        if (!match || (0, net_1.isIP)(match[1]) !== 6) {
+          return void 0;
+        }
+        const port2 = parsePort(match[2]);
+        return port2 === null ? void 0 : { host: match[1], port: port2 };
+      }
+      const separator = endpoint.lastIndexOf(":");
+      if (separator <= 0 || separator === endpoint.length - 1) {
+        return void 0;
+      }
+      const host = endpoint.slice(0, separator);
+      const port = parsePort(endpoint.slice(separator + 1));
+      if (port === null || !isValidHost(host)) {
+        return void 0;
+      }
+      return { host, port };
+    }
+    function parsePort(value) {
+      if (!/^\d+$/.test(value)) {
+        return null;
+      }
+      const port = Number(value);
+      return Number.isInteger(port) && port >= 1 && port <= 65535 ? port : null;
+    }
+    function isValidHost(host) {
+      if ((0, net_1.isIP)(host) !== 0) {
+        return true;
+      }
+      if (/^[\d.]+$/.test(host)) {
+        return false;
+      }
+      if (host.length > 253 || host.endsWith(".")) {
+        return false;
+      }
+      return host.split(".").every((label) => label.length > 0 && label.length <= 63 && /^[a-zA-Z0-9](?:[a-zA-Z0-9-]*[a-zA-Z0-9])?$/.test(label));
+    }
+  }
+});
+
+// node_modules/ioredis/built/maintNotifications/index.js
+var require_maintNotifications = __commonJS({
+  "node_modules/ioredis/built/maintNotifications/index.js"(exports2) {
+    "use strict";
+    Object.defineProperty(exports2, "__esModule", { value: true });
+    exports2.getMaintNotificationsHandshakeCommand = exports2.resolveMaintEndpointType = exports2.isPrivateAddress = exports2.MaintenanceNotificationType = exports2.parseMaintenanceNotification = void 0;
+    var net_1 = require("net");
+    var utils_1 = require_utils3();
+    var parser_1 = require_parser();
+    Object.defineProperty(exports2, "parseMaintenanceNotification", { enumerable: true, get: function() {
+      return parser_1.parseMaintenanceNotification;
+    } });
+    var types_1 = require_types();
+    Object.defineProperty(exports2, "MaintenanceNotificationType", { enumerable: true, get: function() {
+      return types_1.MaintenanceNotificationType;
+    } });
+    function isPrivateIPv4(address) {
+      const octets = address.split(".").map(Number);
+      return octets[0] === 10 || octets[0] === 127 || octets[0] === 169 && octets[1] === 254 || octets[0] === 172 && octets[1] >= 16 && octets[1] <= 31 || octets[0] === 192 && octets[1] === 168 || octets[0] === 100 && octets[1] >= 64 && octets[1] <= 127;
+    }
+    function isPrivateAddress(address) {
+      const normalized = address.toLowerCase();
+      const mappedIPv4Prefix = "::ffff:";
+      if (normalized.startsWith(mappedIPv4Prefix)) {
+        const mappedAddress = normalized.slice(mappedIPv4Prefix.length);
+        if ((0, net_1.isIP)(mappedAddress) === 4) {
+          return isPrivateIPv4(mappedAddress);
+        }
+      }
+      const version = (0, net_1.isIP)(normalized);
+      if (version === 4) {
+        return isPrivateIPv4(normalized);
+      }
+      if (version === 6) {
+        return normalized === "::1" || normalized.startsWith("fc") || normalized.startsWith("fd") || normalized.startsWith("fe80:");
+      }
+      return false;
+    }
+    exports2.isPrivateAddress = isPrivateAddress;
+    function resolveMaintEndpointType(endpointType, address, tlsEnabled) {
+      if (endpointType !== "auto") {
+        return endpointType;
+      }
+      const internal = address ? isPrivateAddress(address) : false;
+      if (tlsEnabled) {
+        return internal ? "internal-fqdn" : "external-fqdn";
+      }
+      return internal ? "internal-ip" : "external-ip";
+    }
+    exports2.resolveMaintEndpointType = resolveMaintEndpointType;
+    function getMaintNotificationsHandshakeCommand(redis) {
+      if (redis.options.maintNotifications === "disabled") {
+        return null;
+      }
+      if (redis.condition.protocol !== 3) {
+        return null;
+      }
+      let address = redis.stream?.remoteAddress;
+      if (!address && (0, net_1.isIP)(redis.options.host)) {
+        address = redis.options.host;
+      }
+      const endpointType = resolveMaintEndpointType(redis.options.maintEndpointType, address, Boolean(redis.options.tls));
+      return {
+        kind: "maint_notifications",
+        send: () => redis.client("MAINT_NOTIFICATIONS", "ON", "moving-endpoint-type", endpointType),
+        errorHandler: redis.options.maintNotifications === "auto" ? utils_1.noop : void 0
+      };
+    }
+    exports2.getMaintNotificationsHandshakeCommand = getMaintNotificationsHandshakeCommand;
+  }
+});
+
+// node_modules/ioredis/built/utils/diagnostics.js
+var require_diagnostics2 = __commonJS({
+  "node_modules/ioredis/built/utils/diagnostics.js"(exports2) {
+    "use strict";
+    Object.defineProperty(exports2, "__esModule", { value: true });
+    exports2.createDiagnosticChannel = void 0;
+    var diagnosticsChannel = (() => {
+      try {
+        return "getBuiltinModule" in process ? process.getBuiltinModule("node:diagnostics_channel") : require("node:diagnostics_channel");
+      } catch {
+        return void 0;
+      }
+    })();
+    var noopChannel = {
+      hasSubscribers: false,
+      publish() {
+      }
+    };
+    function createDiagnosticChannel(name) {
+      return diagnosticsChannel?.channel(name) ?? noopChannel;
+    }
+    exports2.createDiagnosticChannel = createDiagnosticChannel;
+  }
+});
+
+// node_modules/ioredis/built/DataHandler.js
+var require_DataHandler = __commonJS({
+  "node_modules/ioredis/built/DataHandler.js"(exports2) {
+    "use strict";
+    Object.defineProperty(exports2, "__esModule", { value: true });
+    exports2.COMMAND_QUEUE_DRAINED = void 0;
+    var Command_1 = require_Command();
+    var utils_1 = require_utils3();
+    var SubscriptionSet_1 = require_SubscriptionSet();
+    var decoder_1 = require_decoder();
+    var maintNotifications_1 = require_maintNotifications();
+    var diagnostics_1 = require_diagnostics2();
+    var debug2 = (0, utils_1.Debug)("dataHandler");
+    exports2.COMMAND_QUEUE_DRAINED = /* @__PURE__ */ Symbol("ioredis:commandQueueDrained");
+    var maintenanceChannel = (0, diagnostics_1.createDiagnosticChannel)("ioredis:maintenance");
+    var DataHandler = class {
+      constructor(redis, parserOptions) {
+        this.redis = redis;
+        const typeMapping = getParserTypeMapping(parserOptions);
+        const decoder = new decoder_1.Decoder({
+          getTypeMapping: () => typeMapping,
+          onReply: (reply) => {
+            this.dispatch(() => this.returnReply(reply));
+          },
+          onErrorReply: (err) => {
+            this.dispatch(() => this.returnError(err));
+          },
+          onPush: (reply) => {
+            this.dispatch(() => this.returnPush(reply));
+          }
+        });
+        this.onData = (data) => {
+          try {
+            decoder.write(data);
+          } catch (err) {
+            this.returnFatalError(err);
+          }
+        };
+        this.rebind(redis, parserOptions.onMaintenanceNotification);
+      }
+      /**
+       * Attaches to a new owner after the previous stream listeners were removed.
+       * Keep the decoder and its callbacks intact: an unfinished frame may have
+       * captured a callback that must dispatch through this handler's new owner.
+       */
+      rebind(redis, onMaintenanceNotification) {
+        this.redis = redis;
+        this.onMaintenanceNotification = onMaintenanceNotification;
+        redis.stream.prependListener("data", this.onData);
+        redis.stream.resume();
+      }
+      // Rethrows user listener/transformer exceptions asynchronously so they
+      // surface as uncaught exceptions (as with redis-parser in v5) instead of
+      // unwinding the decoder mid-parse and tearing down the connection as a
+      // fatal protocol error.
+      dispatch(fn) {
+        try {
+          fn();
+        } catch (err) {
+          process.nextTick(() => {
+            throw err;
+          });
+        }
+      }
+      returnFatalError(err) {
+        err.message += ". Please report this.";
+        this.redis.recoverFromFatalError(err, err, { offlineQueue: false });
+      }
+      returnError(err) {
+        const item = this.shiftCommand(err);
+        if (!item) {
+          return;
+        }
+        err.command = {
+          name: item.command.name,
+          args: Command_1.default.redactSensitiveArgs(item.command.name, item.command.args)
+        };
+        const isMovedSsubscribe = item.command.name === "ssubscribe" && err.message.startsWith("MOVED ");
+        if (isMovedSsubscribe) {
+          this.redis.emit("moved");
+        }
+        this.redis.handleReconnection(err, item);
+      }
+      returnReply(reply) {
+        if (this.handleMonitorReply(reply)) {
+          return;
+        }
+        if (this.redis.condition.protocol !== 3 && this.handleSubscriberReply(reply)) {
+          return;
+        }
+        const item = this.shiftCommand(reply);
+        if (!item) {
+          return;
+        }
+        if (Command_1.default.checkFlag("ENTER_SUBSCRIBER_MODE", item.command.name)) {
+          this.redis.condition.subscriber = new SubscriptionSet_1.default();
+          this.redis.condition.subscriber.add(item.command.name, reply[1]);
+          if (!fillSubCommand(item.command, reply[2])) {
+            this.redis.commandQueue.unshift(item);
+          }
+        } else if (Command_1.default.checkFlag("EXIT_SUBSCRIBER_MODE", item.command.name)) {
+          if (!fillUnsubCommand(item.command, reply[2])) {
+            this.redis.commandQueue.unshift(item);
+          }
+        } else {
+          item.command.resolve(reply);
+        }
+      }
+      returnPush(reply) {
+        if (!Array.isArray(reply) || reply.length === 0) {
+          return;
+        }
+        const replyTypeValue = reply[0];
+        const replyType = typeof replyTypeValue === "string" || Buffer.isBuffer(replyTypeValue) ? replyTypeValue.toString() : null;
+        if (!replyType) {
+          return;
+        }
+        const maintenanceNotification = (0, maintNotifications_1.parseMaintenanceNotification)(reply, replyType);
+        if (maintenanceNotification) {
+          this.handleMaintenanceNotification(maintenanceNotification);
+          return;
+        }
+        debug2('receive push "%s"', replyType);
+        switch (replyType) {
+          case "message":
+          case "pmessage":
+          case "smessage":
+            this.handleSubscriberReply(reply);
+            break;
+          case "ssubscribe":
+          case "subscribe":
+          case "psubscribe": {
+            if (!this.redis.condition.subscriber) {
+              this.redis.condition.subscriber = new SubscriptionSet_1.default();
+            }
+            const channel = reply[1];
+            this.redis.condition.subscriber.add(replyType, channel);
+            const item = this.shiftCommand(reply);
+            if (!item) {
+              return;
+            }
+            if (!fillSubCommand(item.command, reply[2])) {
+              this.redis.commandQueue.unshift(item);
+            }
+            break;
+          }
+          case "sunsubscribe":
+          case "unsubscribe":
+          case "punsubscribe": {
+            const count = reply[2];
+            if (this.redis.condition.subscriber) {
+              const channel = reply[1] == null ? null : reply[1];
+              if (channel !== null) {
+                this.redis.condition.subscriber.del(replyType, channel);
+              }
+              leaveSubscriberModeIfDone(this.redis.condition, count);
+            }
+            if (this.handleUnsolicitedUnsubscribe(replyType)) {
+              return;
+            }
+            const item = this.shiftCommand(reply);
+            if (!item) {
+              return;
+            }
+            if (!fillUnsubCommand(item.command, count, this.redis.condition)) {
+              this.redis.commandQueue.unshift(item);
+            }
+            break;
+          }
+        }
+      }
+      handleMaintenanceNotification(notification) {
+        maintenanceChannel.publish(notification);
+        const handler = this.onMaintenanceNotification;
+        if (!handler) {
+          return;
+        }
+        try {
+          void Promise.resolve(handler(notification)).catch((err) => {
+            this.reportMaintenanceError(err);
+          });
+        } catch (err) {
+          this.reportMaintenanceError(err);
+        }
+      }
+      reportMaintenanceError(err) {
+        this.dispatch(() => this.redis.silentEmit("error", (0, utils_1.toError)(err)));
+      }
+      // Cluster sends unsolicited `sunsubscribe` pushes on slot migration; those
+      // answer no queued command, so shifting the queue head would resolve an
+      // unrelated in-flight command. Detected via a non-matching queue head, and
+      // `sunsubscribe` reuses the ssubscribe-MOVED recovery path.
+      handleUnsolicitedUnsubscribe(replyType) {
+        const head = this.redis.commandQueue.peekFront();
+        if (head && head.command.name.toLowerCase() === replyType) {
+          return false;
+        }
+        if (replyType === "sunsubscribe") {
+          this.redis.emit("moved");
+        }
+        return true;
+      }
+      handleSubscriberReply(reply) {
+        if (!this.redis.condition.subscriber) {
+          return false;
+        }
+        const replyType = Array.isArray(reply) ? reply[0].toString() : null;
+        debug2('receive reply "%s" in subscriber mode', replyType);
+        switch (replyType) {
+          case "message":
+            if (this.redis.listeners("message").length > 0) {
+              this.redis.emit("message", reply[1].toString(), reply[2] ? reply[2].toString() : "");
+            }
+            this.redis.emit("messageBuffer", reply[1], reply[2]);
+            break;
+          case "pmessage": {
+            const pattern = reply[1].toString();
+            if (this.redis.listeners("pmessage").length > 0) {
+              this.redis.emit("pmessage", pattern, reply[2].toString(), reply[3].toString());
+            }
+            this.redis.emit("pmessageBuffer", pattern, reply[2], reply[3]);
+            break;
+          }
+          case "smessage": {
+            if (this.redis.listeners("smessage").length > 0) {
+              this.redis.emit("smessage", reply[1].toString(), reply[2] ? reply[2].toString() : "");
+            }
+            this.redis.emit("smessageBuffer", reply[1], reply[2]);
+            break;
+          }
+          case "ssubscribe":
+          case "subscribe":
+          case "psubscribe": {
+            const channel = reply[1];
+            this.redis.condition.subscriber.add(replyType, channel);
+            const item = this.shiftCommand(reply);
+            if (!item) {
+              return;
+            }
+            if (!fillSubCommand(item.command, reply[2])) {
+              this.redis.commandQueue.unshift(item);
+            }
+            break;
+          }
+          case "sunsubscribe":
+          case "unsubscribe":
+          case "punsubscribe": {
+            const channel = reply[1] == null ? null : reply[1];
+            if (channel !== null) {
+              this.redis.condition.subscriber.del(replyType, channel);
+            }
+            const count = reply[2];
+            leaveSubscriberModeIfDone(this.redis.condition, count);
+            if (this.handleUnsolicitedUnsubscribe(replyType)) {
+              break;
+            }
+            const item = this.shiftCommand(reply);
+            if (!item) {
+              return;
+            }
+            if (!fillUnsubCommand(item.command, count, this.redis.condition)) {
+              this.redis.commandQueue.unshift(item);
+            }
+            break;
+          }
+          default: {
+            const item = this.shiftCommand(reply);
+            if (!item) {
+              return;
+            }
+            item.command.resolve(reply);
+          }
+        }
+        return true;
+      }
+      handleMonitorReply(reply) {
+        if (this.redis.status !== "monitoring") {
+          return false;
+        }
+        const replyStr = reply.toString();
+        if (replyStr === "OK") {
+          return false;
+        }
+        const len = replyStr.indexOf(" ");
+        const timestamp = replyStr.slice(0, len);
+        const argIndex = replyStr.indexOf('"');
+        const args = replyStr.slice(argIndex + 1, -1).split('" "').map((elem) => elem.replace(/\\"/g, '"'));
+        const dbAndSource = replyStr.slice(len + 2, argIndex - 2).split(" ");
+        this.redis.emit("monitor", timestamp, args, dbAndSource[1], dbAndSource[0]);
+        return true;
+      }
+      shiftCommand(reply) {
+        const item = this.redis.commandQueue.shift();
+        if (!item) {
+          const message = "Command queue state error. If you can reproduce this, please report it.";
+          const error2 = new Error(message + (reply instanceof Error ? ` Last error: ${reply.message}` : ` Last reply: ${reply.toString()}`));
+          this.redis.emit("error", error2);
+          return null;
+        }
+        if (this.redis.commandQueue.length === 0 && this.redis.listenerCount(exports2.COMMAND_QUEUE_DRAINED) > 0) {
+          process.nextTick(() => {
+            if (this.redis.commandQueue.length === 0) {
+              this.redis.emit(exports2.COMMAND_QUEUE_DRAINED);
+            }
+          });
+        }
+        return item;
+      }
+    };
+    exports2.default = DataHandler;
+    function leaveSubscriberModeIfDone(condition, count) {
+      const remaining = Number(count);
+      const subscriber = condition.subscriber;
+      if (subscriber.isEmpty() && !(remaining > 0)) {
+        condition.subscriber = false;
+      }
+    }
+    var legacyTypeMapping = {
+      [decoder_1.RESP_TYPES.SIMPLE_STRING]: Buffer,
+      [decoder_1.RESP_TYPES.BLOB_STRING]: Buffer,
+      [decoder_1.RESP_TYPES.VERBATIM_STRING]: Buffer,
+      [decoder_1.RESP_TYPES.BIG_NUMBER]: String,
+      // RESP2 represented doubles as bulk strings and booleans as `1`/`0`
+      // integers. Decode doubles to Buffer (like blob strings, so `replyEncoding`
+      // still chooses string-vs-buffer per command) and booleans to numbers, so
+      // RESP3 replies match the classic RESP2 shape.
+      [decoder_1.RESP_TYPES.DOUBLE]: Buffer,
+      [decoder_1.RESP_TYPES.BOOLEAN]: Number,
+      [decoder_1.RESP_TYPES.MAP]: Array,
+      [decoder_1.RESP_TYPES.SET]: Array
+    };
+    var resp3TypeMapping = {
+      [decoder_1.RESP_TYPES.SIMPLE_STRING]: Buffer,
+      [decoder_1.RESP_TYPES.BLOB_STRING]: Buffer,
+      [decoder_1.RESP_TYPES.VERBATIM_STRING]: Buffer,
+      [decoder_1.RESP_TYPES.BIG_NUMBER]: String,
+      [decoder_1.RESP_TYPES.SET]: Array
+    };
+    function getParserTypeMapping(parserOptions) {
+      const base = parserOptions.replyMapping === "resp3" ? resp3TypeMapping : legacyTypeMapping;
+      return parserOptions.stringNumbers ? { ...base, [decoder_1.RESP_TYPES.NUMBER]: String, [decoder_1.RESP_TYPES.DOUBLE]: String } : base;
+    }
+    var remainingRepliesMap = /* @__PURE__ */ new WeakMap();
+    function fillSubCommand(command, count) {
+      let remainingReplies = remainingRepliesMap.has(command) ? remainingRepliesMap.get(command) : command.args.length;
+      remainingReplies -= 1;
+      if (remainingReplies <= 0) {
+        command.resolve(count);
+        remainingRepliesMap.delete(command);
+        return true;
+      }
+      remainingRepliesMap.set(command, remainingReplies);
+      return false;
+    }
+    function fillUnsubCommand(command, count, condition) {
+      let remainingReplies = remainingRepliesMap.has(command) ? remainingRepliesMap.get(command) : command.args.length;
+      if (remainingReplies === 0) {
+        const subscriber = condition?.subscriber;
+        if (Number(count) === 0 || subscriber && subscriber.size(command.name.toLowerCase()) === 0) {
+          remainingRepliesMap.delete(command);
+          command.resolve(count);
+          return true;
+        }
+        return false;
+      }
+      remainingReplies -= 1;
+      if (remainingReplies <= 0) {
+        command.resolve(count);
+        return true;
+      }
+      remainingRepliesMap.set(command, remainingReplies);
+      return false;
+    }
   }
 });
 
@@ -27135,7 +31814,7 @@ var require_SentinelIterator = __commonJS({
     function isSentinelEql(a, b) {
       return (a.host || "127.0.0.1") === (b.host || "127.0.0.1") && (a.port || 26379) === (b.port || 26379);
     }
-    var SentinelIterator = class {
+    var SentinelIterator = class _SentinelIterator {
       constructor(sentinels) {
         this.cursor = 0;
         this.sentinels = sentinels.slice(0);
@@ -27143,6 +31822,17 @@ var require_SentinelIterator = __commonJS({
       next() {
         const done = this.cursor >= this.sentinels.length;
         return { done, value: done ? void 0 : this.sentinels[this.cursor++] };
+      }
+      clone() {
+        const iterator = new _SentinelIterator(this.sentinels);
+        iterator.cursor = this.cursor;
+        return iterator;
+      }
+      rotateToCursor() {
+        if (this.cursor > 0 && this.cursor < this.sentinels.length) {
+          this.sentinels.unshift(...this.sentinels.splice(this.cursor));
+        }
+        this.cursor = 0;
       }
       reset(moveCurrentEndpointToFirst) {
         if (moveCurrentEndpointToFirst && this.sentinels.length > 1 && this.cursor !== 1) {
@@ -27180,10 +31870,15 @@ var require_FailoverDetector = __commonJS({
       // sentinels can't be used for regular commands after this
       constructor(connector, sentinels) {
         this.isDisconnected = false;
+        this.isCleanedUp = false;
         this.connector = connector;
         this.sentinels = sentinels;
       }
       cleanup() {
+        if (this.isCleanedUp) {
+          return;
+        }
+        this.isCleanedUp = true;
         this.isDisconnected = true;
         for (const sentinel of this.sentinels) {
           sentinel.client.disconnect();
@@ -27248,9 +31943,6 @@ var require_SentinelConnector = __commonJS({
         const roleMatches = !info2.role || this.options.role === info2.role;
         if (!roleMatches) {
           debug2("role invalid, expected %s, but got %s", this.options.role, info2.role);
-          this.sentinelIterator.next();
-          this.sentinelIterator.next();
-          this.sentinelIterator.reset(true);
         }
         return roleMatches;
       }
@@ -27263,6 +31955,7 @@ var require_SentinelConnector = __commonJS({
       connect(eventEmitter) {
         this.connecting = true;
         this.retryAttempts = 0;
+        this.sentinelIterator.rotateToCursor();
         let lastError;
         const connectToNext = async () => {
           const endpoint = this.sentinelIterator.next();
@@ -27278,7 +31971,7 @@ var require_SentinelConnector = __commonJS({
             if (typeof retryDelay === "number") {
               eventEmitter("error", error2);
               await new Promise((resolve) => setTimeout(resolve, retryDelay));
-              return connectToNext();
+              return null;
             } else {
               throw error2;
             }
@@ -27315,10 +32008,17 @@ var require_SentinelConnector = __commonJS({
             if (err) {
               lastError = err;
             }
-            return connectToNext();
+            return null;
           }
         };
-        return connectToNext();
+        return (async () => {
+          for (; ; ) {
+            const stream = await connectToNext();
+            if (stream) {
+              return stream;
+            }
+          }
+        })();
       }
       async updateSentinels(client) {
         if (!this.options.updateSentinels) {
@@ -27370,14 +32070,12 @@ var require_SentinelConnector = __commonJS({
           host: endpoint.host,
           username: this.options.sentinelUsername || null,
           password: this.options.sentinelPassword || null,
-          family: endpoint.family || // @ts-expect-error
-          ("path" in this.options && this.options.path ? void 0 : (
-            // @ts-expect-error
-            this.options.family
-          )),
+          family: endpoint.family || ("path" in this.options && this.options.path ? void 0 : this.options.family),
           tls: this.options.sentinelTLS,
           retryStrategy: null,
           enableReadyCheck: false,
+          protocol: this.options.protocol,
+          replyMapping: "legacy",
           connectTimeout: this.options.connectTimeout,
           commandTimeout: this.options.sentinelCommandTimeout,
           ...options
@@ -27398,34 +32096,50 @@ var require_SentinelConnector = __commonJS({
         }
       }
       async initFailoverDetector() {
-        var _a;
         if (!this.options.failoverDetector) {
           return;
         }
-        this.sentinelIterator.reset(true);
+        const sentinelIterator = this.sentinelIterator.clone();
+        sentinelIterator.reset(true);
         const sentinels = [];
         while (sentinels.length < this.options.sentinelMaxConnections) {
-          const { done, value } = this.sentinelIterator.next();
+          const { done, value } = sentinelIterator.next();
           if (done) {
             break;
           }
           const client = this.connectToSentinel(value, {
             lazyConnect: true,
-            retryStrategy: this.options.sentinelReconnectStrategy
+            retryStrategy: this.options.sentinelReconnectStrategy,
+            protocol: this.options.protocol,
+            replyMapping: "legacy"
+          });
+          client.on("error", (err) => {
+            debug2("Error from failover sentinel %s:%s (%s)", value.host || "127.0.0.1", value.port || 26379, err.message);
           });
           client.on("reconnecting", () => {
-            var _a2;
-            (_a2 = this.emitter) === null || _a2 === void 0 ? void 0 : _a2.emit("sentinelReconnecting");
+            this.emitter?.emit("sentinelReconnecting");
           });
           sentinels.push({ address: value, client });
         }
-        this.sentinelIterator.reset(false);
         if (this.failoverDetector) {
           this.failoverDetector.cleanup();
         }
-        this.failoverDetector = new FailoverDetector_1.FailoverDetector(this, sentinels);
-        await this.failoverDetector.subscribe();
-        (_a = this.emitter) === null || _a === void 0 ? void 0 : _a.emit("failoverSubscribed");
+        const failoverDetector = new FailoverDetector_1.FailoverDetector(this, sentinels);
+        this.failoverDetector = failoverDetector;
+        const stream = this.stream;
+        const emitter = this.emitter;
+        const onReady = () => {
+          if (this.stream === stream) {
+            this.sentinelIterator.reset(true);
+          }
+        };
+        emitter?.once("ready", onReady);
+        stream.once("close", () => {
+          emitter?.removeListener("ready", onReady);
+          failoverDetector.cleanup();
+        });
+        await failoverDetector.subscribe();
+        this.emitter?.emit("failoverSubscribed");
       }
     };
     exports2.default = SentinelConnector;
@@ -27437,18 +32151,14 @@ var require_SentinelConnector = __commonJS({
       if (typeof preferredSlaves === "function") {
         selectedSlave = preferredSlaves(availableSlaves);
       } else if (preferredSlaves !== null && typeof preferredSlaves === "object") {
-        const preferredSlavesArray = Array.isArray(preferredSlaves) ? preferredSlaves : [preferredSlaves];
+        const preferredSlavesArray = Array.isArray(preferredSlaves) ? [...preferredSlaves] : [preferredSlaves];
         preferredSlavesArray.sort((a, b) => {
-          if (!a.prio) {
-            a.prio = 1;
-          }
-          if (!b.prio) {
-            b.prio = 1;
-          }
-          if (a.prio < b.prio) {
+          const aPrio = a.prio ?? 1;
+          const bPrio = b.prio ?? 1;
+          if (aPrio < bPrio) {
             return -1;
           }
-          if (a.prio > b.prio) {
+          if (aPrio > bPrio) {
             return 1;
           }
           return 0;
@@ -27494,13 +32204,24 @@ var require_connectors = __commonJS({
   }
 });
 
+// node_modules/ioredis/built/errors/AbortError.js
+var require_AbortError = __commonJS({
+  "node_modules/ioredis/built/errors/AbortError.js"(exports2) {
+    "use strict";
+    Object.defineProperty(exports2, "__esModule", { value: true });
+    exports2.AbortError = void 0;
+    var redis_errors_1 = require_redis_errors();
+    exports2.AbortError = redis_errors_1.AbortError;
+  }
+});
+
 // node_modules/ioredis/built/errors/MaxRetriesPerRequestError.js
 var require_MaxRetriesPerRequestError = __commonJS({
   "node_modules/ioredis/built/errors/MaxRetriesPerRequestError.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
-    var redis_errors_1 = require_redis_errors();
-    var MaxRetriesPerRequestError = class extends redis_errors_1.AbortError {
+    var AbortError_1 = require_AbortError();
+    var MaxRetriesPerRequestError = class extends AbortError_1.AbortError {
       constructor(maxRetriesPerRequest) {
         const message = `Reached the max retries per request limit (which is ${maxRetriesPerRequest}). Refer to "maxRetriesPerRequest" option for details.`;
         super(message);
@@ -27514,673 +32235,85 @@ var require_MaxRetriesPerRequestError = __commonJS({
   }
 });
 
+// node_modules/ioredis/built/errors/CommandTimeoutDuringMaintenanceError.js
+var require_CommandTimeoutDuringMaintenanceError = __commonJS({
+  "node_modules/ioredis/built/errors/CommandTimeoutDuringMaintenanceError.js"(exports2) {
+    "use strict";
+    Object.defineProperty(exports2, "__esModule", { value: true });
+    var CommandTimeoutDuringMaintenanceError = class extends Error {
+      constructor(timeoutMs) {
+        super(`Command timed out during server maintenance (relaxed timeout: ${timeoutMs}ms)`);
+        Error.captureStackTrace(this, this.constructor);
+      }
+      get name() {
+        return this.constructor.name;
+      }
+    };
+    exports2.default = CommandTimeoutDuringMaintenanceError;
+  }
+});
+
+// node_modules/ioredis/built/errors/SocketTimeoutDuringMaintenanceError.js
+var require_SocketTimeoutDuringMaintenanceError = __commonJS({
+  "node_modules/ioredis/built/errors/SocketTimeoutDuringMaintenanceError.js"(exports2) {
+    "use strict";
+    Object.defineProperty(exports2, "__esModule", { value: true });
+    var SocketTimeoutDuringMaintenanceError = class extends Error {
+      constructor(timeoutMs) {
+        super(`Socket timeout during server maintenance. Expecting data, but didn't receive any in ${timeoutMs}ms.`);
+        Error.captureStackTrace(this, this.constructor);
+      }
+      get name() {
+        return this.constructor.name;
+      }
+    };
+    exports2.default = SocketTimeoutDuringMaintenanceError;
+  }
+});
+
+// node_modules/ioredis/built/errors/WatchError.js
+var require_WatchError = __commonJS({
+  "node_modules/ioredis/built/errors/WatchError.js"(exports2) {
+    "use strict";
+    Object.defineProperty(exports2, "__esModule", { value: true });
+    var AbortError_1 = require_AbortError();
+    var WatchError = class extends AbortError_1.AbortError {
+      constructor() {
+        super("WATCH was invalidated by a connection handoff; the transaction was aborted before execution. Retry it with a fresh WATCH.");
+        Error.captureStackTrace(this, this.constructor);
+      }
+      get name() {
+        return this.constructor.name;
+      }
+    };
+    exports2.default = WatchError;
+  }
+});
+
 // node_modules/ioredis/built/errors/index.js
-var require_errors2 = __commonJS({
+var require_errors3 = __commonJS({
   "node_modules/ioredis/built/errors/index.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
-    exports2.MaxRetriesPerRequestError = void 0;
+    exports2.WatchError = exports2.SocketTimeoutDuringMaintenanceError = exports2.CommandTimeoutDuringMaintenanceError = exports2.MaxRetriesPerRequestError = void 0;
     var MaxRetriesPerRequestError_1 = require_MaxRetriesPerRequestError();
     exports2.MaxRetriesPerRequestError = MaxRetriesPerRequestError_1.default;
+    var CommandTimeoutDuringMaintenanceError_1 = require_CommandTimeoutDuringMaintenanceError();
+    exports2.CommandTimeoutDuringMaintenanceError = CommandTimeoutDuringMaintenanceError_1.default;
+    var SocketTimeoutDuringMaintenanceError_1 = require_SocketTimeoutDuringMaintenanceError();
+    exports2.SocketTimeoutDuringMaintenanceError = SocketTimeoutDuringMaintenanceError_1.default;
+    var WatchError_1 = require_WatchError();
+    exports2.WatchError = WatchError_1.default;
   }
 });
 
-// node_modules/redis-parser/lib/parser.js
-var require_parser = __commonJS({
-  "node_modules/redis-parser/lib/parser.js"(exports2, module2) {
-    "use strict";
-    var Buffer2 = require("buffer").Buffer;
-    var StringDecoder = require("string_decoder").StringDecoder;
-    var decoder = new StringDecoder();
-    var errors = require_redis_errors();
-    var ReplyError = errors.ReplyError;
-    var ParserError = errors.ParserError;
-    var bufferPool = Buffer2.allocUnsafe(32 * 1024);
-    var bufferOffset = 0;
-    var interval = null;
-    var counter = 0;
-    var notDecreased = 0;
-    function parseSimpleNumbers(parser) {
-      const length = parser.buffer.length - 1;
-      var offset = parser.offset;
-      var number = 0;
-      var sign = 1;
-      if (parser.buffer[offset] === 45) {
-        sign = -1;
-        offset++;
-      }
-      while (offset < length) {
-        const c1 = parser.buffer[offset++];
-        if (c1 === 13) {
-          parser.offset = offset + 1;
-          return sign * number;
-        }
-        number = number * 10 + (c1 - 48);
-      }
-    }
-    function parseStringNumbers(parser) {
-      const length = parser.buffer.length - 1;
-      var offset = parser.offset;
-      var number = 0;
-      var res = "";
-      if (parser.buffer[offset] === 45) {
-        res += "-";
-        offset++;
-      }
-      while (offset < length) {
-        var c1 = parser.buffer[offset++];
-        if (c1 === 13) {
-          parser.offset = offset + 1;
-          if (number !== 0) {
-            res += number;
-          }
-          return res;
-        } else if (number > 429496728) {
-          res += number * 10 + (c1 - 48);
-          number = 0;
-        } else if (c1 === 48 && number === 0) {
-          res += 0;
-        } else {
-          number = number * 10 + (c1 - 48);
-        }
-      }
-    }
-    function parseSimpleString(parser) {
-      const start = parser.offset;
-      const buffer = parser.buffer;
-      const length = buffer.length - 1;
-      var offset = start;
-      while (offset < length) {
-        if (buffer[offset++] === 13) {
-          parser.offset = offset + 1;
-          if (parser.optionReturnBuffers === true) {
-            return parser.buffer.slice(start, offset - 1);
-          }
-          return parser.buffer.toString("utf8", start, offset - 1);
-        }
-      }
-    }
-    function parseLength(parser) {
-      const length = parser.buffer.length - 1;
-      var offset = parser.offset;
-      var number = 0;
-      while (offset < length) {
-        const c1 = parser.buffer[offset++];
-        if (c1 === 13) {
-          parser.offset = offset + 1;
-          return number;
-        }
-        number = number * 10 + (c1 - 48);
-      }
-    }
-    function parseInteger(parser) {
-      if (parser.optionStringNumbers === true) {
-        return parseStringNumbers(parser);
-      }
-      return parseSimpleNumbers(parser);
-    }
-    function parseBulkString(parser) {
-      const length = parseLength(parser);
-      if (length === void 0) {
-        return;
-      }
-      if (length < 0) {
-        return null;
-      }
-      const offset = parser.offset + length;
-      if (offset + 2 > parser.buffer.length) {
-        parser.bigStrSize = offset + 2;
-        parser.totalChunkSize = parser.buffer.length;
-        parser.bufferCache.push(parser.buffer);
-        return;
-      }
-      const start = parser.offset;
-      parser.offset = offset + 2;
-      if (parser.optionReturnBuffers === true) {
-        return parser.buffer.slice(start, offset);
-      }
-      return parser.buffer.toString("utf8", start, offset);
-    }
-    function parseError(parser) {
-      var string = parseSimpleString(parser);
-      if (string !== void 0) {
-        if (parser.optionReturnBuffers === true) {
-          string = string.toString();
-        }
-        return new ReplyError(string);
-      }
-    }
-    function handleError(parser, type) {
-      const err = new ParserError(
-        "Protocol error, got " + JSON.stringify(String.fromCharCode(type)) + " as reply type byte",
-        JSON.stringify(parser.buffer),
-        parser.offset
-      );
-      parser.buffer = null;
-      parser.returnFatalError(err);
-    }
-    function parseArray(parser) {
-      const length = parseLength(parser);
-      if (length === void 0) {
-        return;
-      }
-      if (length < 0) {
-        return null;
-      }
-      const responses = new Array(length);
-      return parseArrayElements(parser, responses, 0);
-    }
-    function pushArrayCache(parser, array, pos) {
-      parser.arrayCache.push(array);
-      parser.arrayPos.push(pos);
-    }
-    function parseArrayChunks(parser) {
-      const tmp = parser.arrayCache.pop();
-      var pos = parser.arrayPos.pop();
-      if (parser.arrayCache.length) {
-        const res = parseArrayChunks(parser);
-        if (res === void 0) {
-          pushArrayCache(parser, tmp, pos);
-          return;
-        }
-        tmp[pos++] = res;
-      }
-      return parseArrayElements(parser, tmp, pos);
-    }
-    function parseArrayElements(parser, responses, i) {
-      const bufferLength = parser.buffer.length;
-      while (i < responses.length) {
-        const offset = parser.offset;
-        if (parser.offset >= bufferLength) {
-          pushArrayCache(parser, responses, i);
-          return;
-        }
-        const response = parseType(parser, parser.buffer[parser.offset++]);
-        if (response === void 0) {
-          if (!(parser.arrayCache.length || parser.bufferCache.length)) {
-            parser.offset = offset;
-          }
-          pushArrayCache(parser, responses, i);
-          return;
-        }
-        responses[i] = response;
-        i++;
-      }
-      return responses;
-    }
-    function parseType(parser, type) {
-      switch (type) {
-        case 36:
-          return parseBulkString(parser);
-        case 43:
-          return parseSimpleString(parser);
-        case 42:
-          return parseArray(parser);
-        case 58:
-          return parseInteger(parser);
-        case 45:
-          return parseError(parser);
-        default:
-          return handleError(parser, type);
-      }
-    }
-    function decreaseBufferPool() {
-      if (bufferPool.length > 50 * 1024) {
-        if (counter === 1 || notDecreased > counter * 2) {
-          const minSliceLen = Math.floor(bufferPool.length / 10);
-          const sliceLength = minSliceLen < bufferOffset ? bufferOffset : minSliceLen;
-          bufferOffset = 0;
-          bufferPool = bufferPool.slice(sliceLength, bufferPool.length);
-        } else {
-          notDecreased++;
-          counter--;
-        }
-      } else {
-        clearInterval(interval);
-        counter = 0;
-        notDecreased = 0;
-        interval = null;
-      }
-    }
-    function resizeBuffer(length) {
-      if (bufferPool.length < length + bufferOffset) {
-        const multiplier = length > 1024 * 1024 * 75 ? 2 : 3;
-        if (bufferOffset > 1024 * 1024 * 111) {
-          bufferOffset = 1024 * 1024 * 50;
-        }
-        bufferPool = Buffer2.allocUnsafe(length * multiplier + bufferOffset);
-        bufferOffset = 0;
-        counter++;
-        if (interval === null) {
-          interval = setInterval(decreaseBufferPool, 50);
-        }
-      }
-    }
-    function concatBulkString(parser) {
-      const list = parser.bufferCache;
-      const oldOffset = parser.offset;
-      var chunks = list.length;
-      var offset = parser.bigStrSize - parser.totalChunkSize;
-      parser.offset = offset;
-      if (offset <= 2) {
-        if (chunks === 2) {
-          return list[0].toString("utf8", oldOffset, list[0].length + offset - 2);
-        }
-        chunks--;
-        offset = list[list.length - 2].length + offset;
-      }
-      var res = decoder.write(list[0].slice(oldOffset));
-      for (var i = 1; i < chunks - 1; i++) {
-        res += decoder.write(list[i]);
-      }
-      res += decoder.end(list[i].slice(0, offset - 2));
-      return res;
-    }
-    function concatBulkBuffer(parser) {
-      const list = parser.bufferCache;
-      const oldOffset = parser.offset;
-      const length = parser.bigStrSize - oldOffset - 2;
-      var chunks = list.length;
-      var offset = parser.bigStrSize - parser.totalChunkSize;
-      parser.offset = offset;
-      if (offset <= 2) {
-        if (chunks === 2) {
-          return list[0].slice(oldOffset, list[0].length + offset - 2);
-        }
-        chunks--;
-        offset = list[list.length - 2].length + offset;
-      }
-      resizeBuffer(length);
-      const start = bufferOffset;
-      list[0].copy(bufferPool, start, oldOffset, list[0].length);
-      bufferOffset += list[0].length - oldOffset;
-      for (var i = 1; i < chunks - 1; i++) {
-        list[i].copy(bufferPool, bufferOffset);
-        bufferOffset += list[i].length;
-      }
-      list[i].copy(bufferPool, bufferOffset, 0, offset - 2);
-      bufferOffset += offset - 2;
-      return bufferPool.slice(start, bufferOffset);
-    }
-    var JavascriptRedisParser = class {
-      /**
-       * Javascript Redis Parser constructor
-       * @param {{returnError: Function, returnReply: Function, returnFatalError?: Function, returnBuffers: boolean, stringNumbers: boolean }} options
-       * @constructor
-       */
-      constructor(options) {
-        if (!options) {
-          throw new TypeError("Options are mandatory.");
-        }
-        if (typeof options.returnError !== "function" || typeof options.returnReply !== "function") {
-          throw new TypeError("The returnReply and returnError options have to be functions.");
-        }
-        this.setReturnBuffers(!!options.returnBuffers);
-        this.setStringNumbers(!!options.stringNumbers);
-        this.returnError = options.returnError;
-        this.returnFatalError = options.returnFatalError || options.returnError;
-        this.returnReply = options.returnReply;
-        this.reset();
-      }
-      /**
-       * Reset the parser values to the initial state
-       *
-       * @returns {undefined}
-       */
-      reset() {
-        this.offset = 0;
-        this.buffer = null;
-        this.bigStrSize = 0;
-        this.totalChunkSize = 0;
-        this.bufferCache = [];
-        this.arrayCache = [];
-        this.arrayPos = [];
-      }
-      /**
-       * Set the returnBuffers option
-       *
-       * @param {boolean} returnBuffers
-       * @returns {undefined}
-       */
-      setReturnBuffers(returnBuffers) {
-        if (typeof returnBuffers !== "boolean") {
-          throw new TypeError("The returnBuffers argument has to be a boolean");
-        }
-        this.optionReturnBuffers = returnBuffers;
-      }
-      /**
-       * Set the stringNumbers option
-       *
-       * @param {boolean} stringNumbers
-       * @returns {undefined}
-       */
-      setStringNumbers(stringNumbers) {
-        if (typeof stringNumbers !== "boolean") {
-          throw new TypeError("The stringNumbers argument has to be a boolean");
-        }
-        this.optionStringNumbers = stringNumbers;
-      }
-      /**
-       * Parse the redis buffer
-       * @param {Buffer} buffer
-       * @returns {undefined}
-       */
-      execute(buffer) {
-        if (this.buffer === null) {
-          this.buffer = buffer;
-          this.offset = 0;
-        } else if (this.bigStrSize === 0) {
-          const oldLength = this.buffer.length;
-          const remainingLength = oldLength - this.offset;
-          const newBuffer = Buffer2.allocUnsafe(remainingLength + buffer.length);
-          this.buffer.copy(newBuffer, 0, this.offset, oldLength);
-          buffer.copy(newBuffer, remainingLength, 0, buffer.length);
-          this.buffer = newBuffer;
-          this.offset = 0;
-          if (this.arrayCache.length) {
-            const arr = parseArrayChunks(this);
-            if (arr === void 0) {
-              return;
-            }
-            this.returnReply(arr);
-          }
-        } else if (this.totalChunkSize + buffer.length >= this.bigStrSize) {
-          this.bufferCache.push(buffer);
-          var tmp = this.optionReturnBuffers ? concatBulkBuffer(this) : concatBulkString(this);
-          this.bigStrSize = 0;
-          this.bufferCache = [];
-          this.buffer = buffer;
-          if (this.arrayCache.length) {
-            this.arrayCache[0][this.arrayPos[0]++] = tmp;
-            tmp = parseArrayChunks(this);
-            if (tmp === void 0) {
-              return;
-            }
-          }
-          this.returnReply(tmp);
-        } else {
-          this.bufferCache.push(buffer);
-          this.totalChunkSize += buffer.length;
-          return;
-        }
-        while (this.offset < this.buffer.length) {
-          const offset = this.offset;
-          const type = this.buffer[this.offset++];
-          const response = parseType(this, type);
-          if (response === void 0) {
-            if (!(this.arrayCache.length || this.bufferCache.length)) {
-              this.offset = offset;
-            }
-            return;
-          }
-          if (type === 45) {
-            this.returnError(response);
-          } else {
-            this.returnReply(response);
-          }
-        }
-        this.buffer = null;
-      }
-    };
-    module2.exports = JavascriptRedisParser;
-  }
-});
-
-// node_modules/redis-parser/index.js
-var require_redis_parser = __commonJS({
-  "node_modules/redis-parser/index.js"(exports2, module2) {
-    "use strict";
-    module2.exports = require_parser();
-  }
-});
-
-// node_modules/ioredis/built/SubscriptionSet.js
-var require_SubscriptionSet = __commonJS({
-  "node_modules/ioredis/built/SubscriptionSet.js"(exports2) {
+// node_modules/ioredis/built/utils/version.js
+var require_version = __commonJS({
+  "node_modules/ioredis/built/utils/version.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
-    var SubscriptionSet = class {
-      constructor() {
-        this.set = {
-          subscribe: {},
-          psubscribe: {},
-          ssubscribe: {}
-        };
-      }
-      add(set, channel) {
-        this.set[mapSet(set)][channel] = true;
-      }
-      del(set, channel) {
-        delete this.set[mapSet(set)][channel];
-      }
-      channels(set) {
-        return Object.keys(this.set[mapSet(set)]);
-      }
-      isEmpty() {
-        return this.channels("subscribe").length === 0 && this.channels("psubscribe").length === 0 && this.channels("ssubscribe").length === 0;
-      }
-    };
-    exports2.default = SubscriptionSet;
-    function mapSet(set) {
-      if (set === "unsubscribe") {
-        return "subscribe";
-      }
-      if (set === "punsubscribe") {
-        return "psubscribe";
-      }
-      if (set === "sunsubscribe") {
-        return "ssubscribe";
-      }
-      return set;
-    }
-  }
-});
-
-// node_modules/ioredis/built/DataHandler.js
-var require_DataHandler = __commonJS({
-  "node_modules/ioredis/built/DataHandler.js"(exports2) {
-    "use strict";
-    Object.defineProperty(exports2, "__esModule", { value: true });
-    var Command_1 = require_Command();
-    var utils_1 = require_utils3();
-    var RedisParser = require_redis_parser();
-    var SubscriptionSet_1 = require_SubscriptionSet();
-    var debug2 = (0, utils_1.Debug)("dataHandler");
-    var DataHandler = class {
-      constructor(redis, parserOptions) {
-        this.redis = redis;
-        const parser = new RedisParser({
-          stringNumbers: parserOptions.stringNumbers,
-          returnBuffers: true,
-          returnError: (err) => {
-            this.returnError(err);
-          },
-          returnFatalError: (err) => {
-            this.returnFatalError(err);
-          },
-          returnReply: (reply) => {
-            this.returnReply(reply);
-          }
-        });
-        redis.stream.prependListener("data", (data) => {
-          parser.execute(data);
-        });
-        redis.stream.resume();
-      }
-      returnFatalError(err) {
-        err.message += ". Please report this.";
-        this.redis.recoverFromFatalError(err, err, { offlineQueue: false });
-      }
-      returnError(err) {
-        const item = this.shiftCommand(err);
-        if (!item) {
-          return;
-        }
-        err.command = {
-          name: item.command.name,
-          args: item.command.args
-        };
-        if (item.command.name == "ssubscribe" && err.message.includes("MOVED")) {
-          this.redis.emit("moved");
-          return;
-        }
-        this.redis.handleReconnection(err, item);
-      }
-      returnReply(reply) {
-        if (this.handleMonitorReply(reply)) {
-          return;
-        }
-        if (this.handleSubscriberReply(reply)) {
-          return;
-        }
-        const item = this.shiftCommand(reply);
-        if (!item) {
-          return;
-        }
-        if (Command_1.default.checkFlag("ENTER_SUBSCRIBER_MODE", item.command.name)) {
-          this.redis.condition.subscriber = new SubscriptionSet_1.default();
-          this.redis.condition.subscriber.add(item.command.name, reply[1].toString());
-          if (!fillSubCommand(item.command, reply[2])) {
-            this.redis.commandQueue.unshift(item);
-          }
-        } else if (Command_1.default.checkFlag("EXIT_SUBSCRIBER_MODE", item.command.name)) {
-          if (!fillUnsubCommand(item.command, reply[2])) {
-            this.redis.commandQueue.unshift(item);
-          }
-        } else {
-          item.command.resolve(reply);
-        }
-      }
-      handleSubscriberReply(reply) {
-        if (!this.redis.condition.subscriber) {
-          return false;
-        }
-        const replyType = Array.isArray(reply) ? reply[0].toString() : null;
-        debug2('receive reply "%s" in subscriber mode', replyType);
-        switch (replyType) {
-          case "message":
-            if (this.redis.listeners("message").length > 0) {
-              this.redis.emit("message", reply[1].toString(), reply[2] ? reply[2].toString() : "");
-            }
-            this.redis.emit("messageBuffer", reply[1], reply[2]);
-            break;
-          case "pmessage": {
-            const pattern = reply[1].toString();
-            if (this.redis.listeners("pmessage").length > 0) {
-              this.redis.emit("pmessage", pattern, reply[2].toString(), reply[3].toString());
-            }
-            this.redis.emit("pmessageBuffer", pattern, reply[2], reply[3]);
-            break;
-          }
-          case "smessage": {
-            if (this.redis.listeners("smessage").length > 0) {
-              this.redis.emit("smessage", reply[1].toString(), reply[2] ? reply[2].toString() : "");
-            }
-            this.redis.emit("smessageBuffer", reply[1], reply[2]);
-            break;
-          }
-          case "ssubscribe":
-          case "subscribe":
-          case "psubscribe": {
-            const channel = reply[1].toString();
-            this.redis.condition.subscriber.add(replyType, channel);
-            const item = this.shiftCommand(reply);
-            if (!item) {
-              return;
-            }
-            if (!fillSubCommand(item.command, reply[2])) {
-              this.redis.commandQueue.unshift(item);
-            }
-            break;
-          }
-          case "sunsubscribe":
-          case "unsubscribe":
-          case "punsubscribe": {
-            const channel = reply[1] ? reply[1].toString() : null;
-            if (channel) {
-              this.redis.condition.subscriber.del(replyType, channel);
-            }
-            const count = reply[2];
-            if (Number(count) === 0) {
-              this.redis.condition.subscriber = false;
-            }
-            const item = this.shiftCommand(reply);
-            if (!item) {
-              return;
-            }
-            if (!fillUnsubCommand(item.command, count)) {
-              this.redis.commandQueue.unshift(item);
-            }
-            break;
-          }
-          default: {
-            const item = this.shiftCommand(reply);
-            if (!item) {
-              return;
-            }
-            item.command.resolve(reply);
-          }
-        }
-        return true;
-      }
-      handleMonitorReply(reply) {
-        if (this.redis.status !== "monitoring") {
-          return false;
-        }
-        const replyStr = reply.toString();
-        if (replyStr === "OK") {
-          return false;
-        }
-        const len = replyStr.indexOf(" ");
-        const timestamp = replyStr.slice(0, len);
-        const argIndex = replyStr.indexOf('"');
-        const args = replyStr.slice(argIndex + 1, -1).split('" "').map((elem) => elem.replace(/\\"/g, '"'));
-        const dbAndSource = replyStr.slice(len + 2, argIndex - 2).split(" ");
-        this.redis.emit("monitor", timestamp, args, dbAndSource[1], dbAndSource[0]);
-        return true;
-      }
-      shiftCommand(reply) {
-        const item = this.redis.commandQueue.shift();
-        if (!item) {
-          const message = "Command queue state error. If you can reproduce this, please report it.";
-          const error2 = new Error(message + (reply instanceof Error ? ` Last error: ${reply.message}` : ` Last reply: ${reply.toString()}`));
-          this.redis.emit("error", error2);
-          return null;
-        }
-        return item;
-      }
-    };
-    exports2.default = DataHandler;
-    var remainingRepliesMap = /* @__PURE__ */ new WeakMap();
-    function fillSubCommand(command, count) {
-      let remainingReplies = remainingRepliesMap.has(command) ? remainingRepliesMap.get(command) : command.args.length;
-      remainingReplies -= 1;
-      if (remainingReplies <= 0) {
-        command.resolve(count);
-        remainingRepliesMap.delete(command);
-        return true;
-      }
-      remainingRepliesMap.set(command, remainingReplies);
-      return false;
-    }
-    function fillUnsubCommand(command, count) {
-      let remainingReplies = remainingRepliesMap.has(command) ? remainingRepliesMap.get(command) : command.args.length;
-      if (remainingReplies === 0) {
-        if (Number(count) === 0) {
-          remainingRepliesMap.delete(command);
-          command.resolve(count);
-          return true;
-        }
-        return false;
-      }
-      remainingReplies -= 1;
-      if (remainingReplies <= 0) {
-        command.resolve(count);
-        return true;
-      }
-      remainingRepliesMap.set(command, remainingReplies);
-      return false;
-    }
+    exports2.PACKAGE_VERSION = void 0;
+    exports2.PACKAGE_VERSION = "6.1.1";
   }
 });
 
@@ -28192,95 +32325,220 @@ var require_event_handler = __commonJS({
     exports2.readyHandler = exports2.errorHandler = exports2.closeHandler = exports2.connectHandler = void 0;
     var redis_errors_1 = require_redis_errors();
     var Command_1 = require_Command();
-    var errors_1 = require_errors2();
+    var errors_1 = require_errors3();
     var utils_1 = require_utils3();
+    var version_1 = require_version();
     var DataHandler_1 = require_DataHandler();
+    var HimportCoordinator_1 = require_HimportCoordinator();
+    var maintNotifications_1 = require_maintNotifications();
     var debug2 = (0, utils_1.Debug)("connection");
-    function connectHandler(self) {
-      return function() {
-        var _a;
-        self.setStatus("connect");
-        self.resetCommandQueue();
-        let flushed = false;
-        const { connectionEpoch } = self;
+    function getHandshakeCommands(self) {
+      const commands = [];
+      if (self.condition.protocol === 3) {
+        const helloCommandArgs = [self.condition.protocol];
         if (self.condition.auth) {
-          self.auth(self.condition.auth, function(err) {
-            if (connectionEpoch !== self.connectionEpoch) {
+          helloCommandArgs.push("AUTH");
+          if (Array.isArray(self.condition.auth)) {
+            helloCommandArgs.push(self.condition.auth[0], self.condition.auth[1]);
+          } else {
+            helloCommandArgs.push("default", self.condition.auth);
+          }
+        }
+        commands.push({
+          kind: "hello",
+          send: () => self.hello(helloCommandArgs),
+          errorHandler: handleAuthError
+        });
+      } else if (self.condition.auth) {
+        commands.push({
+          kind: "auth",
+          send: () => self.auth(self.condition.auth),
+          errorHandler: handleAuthError
+        });
+      }
+      if (self.condition.select) {
+        commands.push({
+          kind: "select",
+          send: () => self.select(self.condition.select),
+          errorHandler: (err) => self.silentEmit("error", err)
+        });
+      }
+      if (self.options.connectionName) {
+        debug2("set the connection name [%s]", self.options.connectionName);
+        commands.push({
+          kind: "client",
+          send: () => self.client("setname", self.options.connectionName),
+          errorHandler: utils_1.noop
+        });
+      }
+      if (self.options.readOnly) {
+        debug2("set the connection to readonly mode");
+        commands.push({
+          kind: "readonly",
+          send: () => self.readonly(),
+          errorHandler: utils_1.noop
+        });
+      }
+      if (!self.options.disableClientInfo) {
+        debug2("set the client info");
+        commands.push({
+          kind: "client",
+          send: () => self.client("SETINFO", "LIB-VER", version_1.PACKAGE_VERSION),
+          errorHandler: utils_1.noop
+        });
+        commands.push({
+          kind: "client",
+          send: () => self.client("SETINFO", "LIB-NAME", self.options?.clientInfoTag ? `ioredis(${self.options.clientInfoTag})` : "ioredis"),
+          errorHandler: utils_1.noop
+        });
+      }
+      const himportBinding = (0, HimportCoordinator_1.getHimportBinding)(self);
+      if (himportBinding && himportBinding.role !== "replica") {
+        for (const definition of himportBinding.coordinator.getDefinitions()) {
+          commands.push({
+            kind: "himport",
+            send: () => himportBinding.coordinator.ensurePrepared(self, definition) ?? Promise.resolve(),
+            errorHandler: (err) => self.silentEmit("error", err)
+          });
+        }
+      }
+      const maintCommand = (0, maintNotifications_1.getMaintNotificationsHandshakeCommand)(self);
+      if (maintCommand) {
+        commands.push(maintCommand);
+      }
+      return commands;
+    }
+    async function sendHandshake(commands, protocol) {
+      if (protocol !== 3) {
+        await Promise.all(commands.map(({ send, errorHandler: errorHandler2 }) => errorHandler2 ? send().catch(errorHandler2) : send()));
+        return;
+      }
+      const results = await Promise.allSettled(commands.map(({ send }) => send()));
+      const helloIndex = commands.findIndex(({ kind }) => kind === "hello");
+      const helloResult = helloIndex === -1 ? void 0 : results[helloIndex];
+      if (helloResult?.status === "rejected" && isProtocolNegotiationError(helloResult.reason)) {
+        throw helloResult.reason;
+      }
+      for (let i = 0; i < results.length; i++) {
+        const result = results[i];
+        if (result.status === "rejected") {
+          const { errorHandler: errorHandler2 } = commands[i];
+          if (errorHandler2) {
+            errorHandler2(result.reason);
+            continue;
+          }
+          throw result.reason;
+        }
+      }
+    }
+    function connectHandler(self, flushOfflineQueue) {
+      return async function() {
+        try {
+          self.resetCommandQueue();
+          self.condition.handshake = true;
+          self.setStatus("connect");
+          self.dataHandler = new DataHandler_1.default(self, {
+            stringNumbers: self.options.stringNumbers,
+            replyMapping: self.condition.replyMapping,
+            onMaintenanceNotification: self.maintenanceManager?.handle
+          });
+          const { connectionEpoch } = self;
+          const himportBinding = (0, HimportCoordinator_1.getHimportBinding)(self);
+          himportBinding?.coordinator.beginSession(self);
+          const isActiveConnect = () => connectionEpoch === self.connectionEpoch && self.status === "connect";
+          const finishHandshake = () => {
+            if (!isActiveConnect()) {
+              return false;
+            }
+            self.condition.handshake = false;
+            return true;
+          };
+          try {
+            await sendHandshake(getHandshakeCommands(self), self.condition.protocol);
+          } catch (err) {
+            if (!isActiveConnect()) {
+              return;
+            }
+            if (!isProtocolNegotiationError(err)) {
+              return self.recoverFromFatalError(err, err);
+            }
+            if (self.options.replyMapping === "resp3") {
+              console.warn('[WARN] replyMapping "resp3" was requested, but the server does not support RESP3. Replies will use RESP2-compatible shapes until connected to a server that supports RESP3.');
+            }
+            debug2("server rejected RESP3, downgrading connection to RESP2");
+            self.condition.protocol = 2;
+            self.condition.replyMapping = "legacy";
+            try {
+              await sendHandshake(getHandshakeCommands(self), self.condition.protocol);
+            } catch (downgradeErr) {
+              if (!isActiveConnect()) {
+                return;
+              }
+              return self.recoverFromFatalError(downgradeErr, downgradeErr);
+            }
+          }
+          if (!isActiveConnect()) {
+            return;
+          }
+          if (!self.options.enableReadyCheck) {
+            if (!finishHandshake()) {
+              return;
+            }
+            return exports2.readyHandler(self, flushOfflineQueue)();
+          }
+          self._readyCheck(function(err, info2) {
+            if (!isActiveConnect()) {
               return;
             }
             if (err) {
-              if (err.message.indexOf("no password is set") !== -1) {
-                console.warn("[WARN] Redis server does not require a password, but a password was supplied.");
-              } else if (err.message.indexOf("without any password configured for the default user") !== -1) {
-                console.warn("[WARN] This Redis server's `default` user does not require a password, but a password was supplied");
-              } else if (err.message.indexOf("wrong number of arguments for 'auth' command") !== -1) {
-                console.warn(`[ERROR] The server returned "wrong number of arguments for 'auth' command". You are probably passing both username and password to Redis version 5 or below. You should only pass the 'password' option for Redis version 5 and under.`);
-              } else {
-                flushed = true;
-                self.recoverFromFatalError(err, err);
-              }
-            }
-          });
-        }
-        if (self.condition.select) {
-          self.select(self.condition.select).catch((err) => {
-            self.silentEmit("error", err);
-          });
-        }
-        new DataHandler_1.default(self, {
-          stringNumbers: self.options.stringNumbers
-        });
-        const clientCommandPromises = [];
-        if (self.options.connectionName) {
-          debug2("set the connection name [%s]", self.options.connectionName);
-          clientCommandPromises.push(self.client("setname", self.options.connectionName).catch(utils_1.noop));
-        }
-        if (!self.options.disableClientInfo) {
-          debug2("set the client info");
-          clientCommandPromises.push((0, utils_1.getPackageMeta)().then((packageMeta) => {
-            return self.client("SETINFO", "LIB-VER", packageMeta.version).catch(utils_1.noop);
-          }).catch(utils_1.noop));
-          clientCommandPromises.push(self.client("SETINFO", "LIB-NAME", ((_a = self.options) === null || _a === void 0 ? void 0 : _a.clientInfoTag) ? `ioredis(${self.options.clientInfoTag})` : "ioredis").catch(utils_1.noop));
-        }
-        Promise.all(clientCommandPromises).catch(utils_1.noop).finally(() => {
-          if (!self.options.enableReadyCheck) {
-            exports2.readyHandler(self)();
-          }
-          if (self.options.enableReadyCheck) {
-            self._readyCheck(function(err, info2) {
-              if (connectionEpoch !== self.connectionEpoch) {
+              self.recoverFromFatalError(err, err);
+            } else if (self.connector.check(info2)) {
+              if (!finishHandshake()) {
                 return;
               }
-              if (err) {
-                if (!flushed) {
-                  self.recoverFromFatalError(new Error("Ready check failed: " + err.message), err);
-                }
-              } else {
-                if (self.connector.check(info2)) {
-                  exports2.readyHandler(self)();
-                } else {
-                  self.disconnect(true);
-                }
-              }
-            });
-          }
-        });
+              exports2.readyHandler(self, flushOfflineQueue)();
+            } else {
+              self.disconnect(true);
+            }
+          });
+        } catch (err) {
+          self.recoverFromFatalError(err, err);
+        }
       };
     }
     exports2.connectHandler = connectHandler;
+    function handleAuthError(err) {
+      const msg = err.message || "";
+      if (msg.indexOf("no password is set") !== -1) {
+        console.warn("[WARN] Redis server does not require a password, but a password was supplied.");
+        return;
+      }
+      if (msg.indexOf("without any password configured for the default user") !== -1) {
+        console.warn("[WARN] This Redis server's `default` user does not require a password, but a password was supplied");
+        return;
+      }
+      if (msg.indexOf("wrong number of arguments for 'auth' command") !== -1) {
+        console.warn(`[ERROR] The server returned "wrong number of arguments for 'auth' command". You are probably passing both username and password to Redis version 5 or below. You should only pass the 'password' option for Redis version 5 and under.`);
+        return;
+      }
+      throw err;
+    }
+    function isProtocolNegotiationError(err) {
+      const msg = (err.message || "").toUpperCase();
+      return msg.includes("NOPROTO") || msg.includes("UNKNOWN COMMAND") && msg.includes("HELLO");
+    }
     function abortError(command) {
       const err = new redis_errors_1.AbortError("Command aborted due to connection close");
       err.command = {
         name: command.name,
-        args: command.args
+        args: Command_1.default.redactSensitiveArgs(command.name, command.args)
       };
       return err;
     }
     function abortIncompletePipelines(commandQueue) {
-      var _a;
       let expectedIndex = 0;
       for (let i = 0; i < commandQueue.length; ) {
-        const command = (_a = commandQueue.peekAt(i)) === null || _a === void 0 ? void 0 : _a.command;
+        const command = commandQueue.peekAt(i)?.command;
         const pipelineIndex = command.pipelineIndex;
         if (pipelineIndex === void 0 || pipelineIndex === 0) {
           expectedIndex = 0;
@@ -28294,9 +32552,8 @@ var require_event_handler = __commonJS({
       }
     }
     function abortTransactionFragments(commandQueue) {
-      var _a;
       for (let i = 0; i < commandQueue.length; ) {
-        const command = (_a = commandQueue.peekAt(i)) === null || _a === void 0 ? void 0 : _a.command;
+        const command = commandQueue.peekAt(i)?.command;
         if (command.name === "multi") {
           break;
         }
@@ -28317,6 +32574,10 @@ var require_event_handler = __commonJS({
       return function() {
         const prevStatus = self.status;
         self.setStatus("close");
+        if (self.socketTimeoutTimer !== void 0) {
+          clearTimeout(self.socketTimeoutTimer);
+          self.socketTimeoutTimer = void 0;
+        }
         if (self.commandQueue.length) {
           abortIncompletePipelines(self.commandQueue);
         }
@@ -28377,12 +32638,12 @@ var require_event_handler = __commonJS({
       };
     }
     exports2.errorHandler = errorHandler;
-    function readyHandler(self) {
+    function readyHandler(self, flushOfflineQueue) {
       return function() {
         self.setStatus("ready");
         self.retryAttempts = 0;
         if (self.options.monitor) {
-          self.call("monitor").then(() => self.setStatus("monitoring"), (error2) => self.emit("error", error2));
+          self.call("monitor").then(() => self.setStatus("monitoring"), (error2) => self.silentEmit("error", error2));
           const { sendCommand } = self;
           self.sendCommand = function(command) {
             if (Command_1.default.checkFlag("VALID_IN_MONITOR_MODE", command.name)) {
@@ -28396,34 +32657,30 @@ var require_event_handler = __commonJS({
           });
           return;
         }
-        const finalSelect = self.prevCondition ? self.prevCondition.select : self.condition.select;
-        if (self.options.readOnly) {
-          debug2("set the connection to readonly mode");
-          self.readonly().catch(utils_1.noop);
-        }
+        const finalSelect = self.condition.select;
         if (self.prevCondition) {
           const condition = self.prevCondition;
           self.prevCondition = null;
           if (condition.subscriber && self.options.autoResubscribe) {
             if (self.condition.select !== finalSelect) {
               debug2("connect to db [%d]", finalSelect);
-              self.select(finalSelect);
+              self.select(finalSelect).catch((err) => self.silentEmit("error", err));
             }
             const subscribeChannels = condition.subscriber.channels("subscribe");
             if (subscribeChannels.length) {
               debug2("subscribe %d channels", subscribeChannels.length);
-              self.subscribe(subscribeChannels);
+              self.subscribe(subscribeChannels).catch((err) => self.silentEmit("error", err));
             }
             const psubscribeChannels = condition.subscriber.channels("psubscribe");
             if (psubscribeChannels.length) {
               debug2("psubscribe %d channels", psubscribeChannels.length);
-              self.psubscribe(psubscribeChannels);
+              self.psubscribe(psubscribeChannels).catch((err) => self.silentEmit("error", err));
             }
             const ssubscribeChannels = condition.subscriber.channels("ssubscribe");
             if (ssubscribeChannels.length) {
               debug2("ssubscribe %s", ssubscribeChannels.length);
               for (const channel of ssubscribeChannels) {
-                self.ssubscribe(channel);
+                self.ssubscribe(channel).catch((err) => self.silentEmit("error", err));
               }
             }
           }
@@ -28434,29 +32691,23 @@ var require_event_handler = __commonJS({
             while (self.prevCommandQueue.length > 0) {
               const item = self.prevCommandQueue.shift();
               if (item.select !== self.condition.select && item.command.name !== "select") {
-                self.select(item.select);
+                self.select(item.select).catch((err) => self.silentEmit("error", err));
               }
               self.sendCommand(item.command, item.stream);
             }
           } else {
+            debug2("abort %d unfulfilled commands", self.prevCommandQueue.length);
+            while (self.prevCommandQueue.length > 0) {
+              const item = self.prevCommandQueue.shift();
+              item.command.reject(abortError(item.command));
+            }
             self.prevCommandQueue = null;
           }
         }
-        if (self.offlineQueue.length) {
-          debug2("send %d commands in offline queue", self.offlineQueue.length);
-          const offlineQueue = self.offlineQueue;
-          self.resetOfflineQueue();
-          while (offlineQueue.length > 0) {
-            const item = offlineQueue.shift();
-            if (item.select !== self.condition.select && item.command.name !== "select") {
-              self.select(item.select);
-            }
-            self.sendCommand(item.command, item.stream);
-          }
-        }
+        flushOfflineQueue();
         if (self.condition.select !== finalSelect) {
           debug2("connect to db [%d]", finalSelect);
-          self.select(finalSelect);
+          self.select(finalSelect).catch((err) => self.silentEmit("error", err));
         }
       };
     }
@@ -28478,9 +32729,11 @@ var require_RedisOptions = __commonJS({
       connectTimeout: 1e4,
       disconnectTimeout: 2e3,
       retryStrategy: function(times) {
-        return Math.min(times * 50, 2e3);
+        const jitter = Math.floor(Math.random() * 200);
+        const delay = Math.min(Math.pow(2, times - 1) * 50, 5e3);
+        return delay + jitter;
       },
-      keepAlive: 0,
+      keepAlive: 3e4,
       noDelay: true,
       connectionName: null,
       disableClientInfo: false,
@@ -28513,6 +32766,12 @@ var require_RedisOptions = __commonJS({
       reconnectOnError: null,
       readOnly: false,
       stringNumbers: false,
+      protocol: 3,
+      replyMapping: "legacy",
+      maintNotifications: "auto",
+      maintEndpointType: "auto",
+      maintRelaxedCommandTimeout: 1e4,
+      maintRelaxedSocketTimeout: 1e4,
       maxRetriesPerRequest: 20,
       maxLoadingRetryTime: 1e4,
       enableAutoPipelining: false,
@@ -28523,16 +32782,331 @@ var require_RedisOptions = __commonJS({
   }
 });
 
+// node_modules/ioredis/built/maintNotifications/MaintenanceManager.js
+var require_MaintenanceManager = __commonJS({
+  "node_modules/ioredis/built/maintNotifications/MaintenanceManager.js"(exports2) {
+    "use strict";
+    Object.defineProperty(exports2, "__esModule", { value: true });
+    exports2.MOVING_WINDOW_MARGIN_MS = exports2.FAILING_OVER_WINDOW_CAP_MS = exports2.MIGRATING_WINDOW_CAP_MS = void 0;
+    var utils_1 = require_utils3();
+    var types_1 = require_types();
+    var errors_1 = require_errors3();
+    var debug2 = (0, utils_1.Debug)("maintenance");
+    exports2.MIGRATING_WINDOW_CAP_MS = 10 * 60 * 1e3;
+    exports2.FAILING_OVER_WINDOW_CAP_MS = 60 * 1e3;
+    exports2.MOVING_WINDOW_MARGIN_MS = 2e3;
+    var MaintenanceManager = class {
+      constructor(connection) {
+        this.connection = connection;
+        this.windows = /* @__PURE__ */ new Map();
+        this.writePause = null;
+        this.movingReconnectTimer = null;
+        this.handle = (notification) => {
+          debug2("received notification %o", notification);
+          switch (notification.type) {
+            case types_1.MaintenanceNotificationType.MIGRATING:
+              this.openWindow(notification.type, exports2.MIGRATING_WINDOW_CAP_MS);
+              break;
+            case types_1.MaintenanceNotificationType.MIGRATED:
+              this.closeWindow(types_1.MaintenanceNotificationType.MIGRATING);
+              break;
+            case types_1.MaintenanceNotificationType.FAILING_OVER:
+              this.openWindow(notification.type, exports2.FAILING_OVER_WINDOW_CAP_MS);
+              break;
+            case types_1.MaintenanceNotificationType.FAILED_OVER:
+              this.closeWindow(types_1.MaintenanceNotificationType.FAILING_OVER);
+              break;
+            case types_1.MaintenanceNotificationType.MOVING:
+              this.handleMoving(notification);
+              break;
+          }
+        };
+      }
+      isMaintenanceActive() {
+        return this.windows.size > 0;
+      }
+      /**
+       * The relaxed command timeout that applies while maintenance is active, or
+       * null when the normal timeout applies.
+       */
+      commandTimeoutPolicy() {
+        if (!this.isMaintenanceActive()) {
+          return null;
+        }
+        const timeout = Math.max(this.connection.options.commandTimeout ?? 0, this.connection.options.maintRelaxedCommandTimeout ?? 0);
+        if (timeout <= 0) {
+          return null;
+        }
+        return {
+          timeout,
+          createTimeoutError: () => new errors_1.CommandTimeoutDuringMaintenanceError(timeout)
+        };
+      }
+      /**
+       * The relaxed socket timeout that applies while maintenance is active, or
+       * null when the normal timeout applies.
+       */
+      socketTimeoutPolicy() {
+        if (!this.isMaintenanceActive()) {
+          return null;
+        }
+        const timeout = Math.max(this.connection.options.socketTimeout ?? 0, this.connection.options.maintRelaxedSocketTimeout ?? 0);
+        if (timeout <= 0) {
+          return null;
+        }
+        return {
+          timeout,
+          createTimeoutError: () => new errors_1.SocketTimeoutDuringMaintenanceError(timeout)
+        };
+      }
+      /**
+       * Pauses writes for a Smart Client Handoff. While paused, submitted
+       * commands are retained in the offline queue instead of being written to
+       * the connection. Returns a token that must be presented to resume writes;
+       * only one handoff may be active at a time.
+       */
+      pauseWrites() {
+        if (this.writePause) {
+          throw new Error("A connection handoff is already in progress");
+        }
+        debug2("pause writes for connection handoff");
+        return this.writePause = /* @__PURE__ */ Symbol("sch-handoff");
+      }
+      /**
+       * Resumes writes after a handoff settles and replays the offline queue.
+       * A stale token (from a handoff that was already superseded or cleaned up
+       * by a disconnect) is ignored, so late asynchronous cleanup cannot unpause
+       * a newer handoff.
+       */
+      resumeWrites(token) {
+        if (this.writePause !== token) {
+          debug2("ignore resume with a stale handoff token");
+          return;
+        }
+        debug2("resume writes after connection handoff");
+        this.writePause = null;
+        this.connection.flushOfflineQueue();
+      }
+      isWritePaused() {
+        return this.writePause !== null;
+      }
+      /**
+       * Clears every window and any write pause. Invoked when the connection
+       * closes: if maintenance is still ongoing, the server re-sends the pending
+       * notification on the next connection, and the ordinary reconnect path
+       * replays the offline queue.
+       */
+      reset() {
+        this.windows.forEach((timer) => clearTimeout(timer));
+        this.windows.clear();
+        this.clearMovingReconnectTimer();
+        this.writePause = null;
+      }
+      /**
+       * Ends maintenance after a connection loss and reports whether its WATCH
+       * was lost during maintenance. Redis records that result on the client so
+       * a later transaction cannot silently proceed without its optimistic lock.
+       */
+      handleConnectionClose(watching) {
+        const watchInvalidated = watching && this.isMaintenanceActive();
+        this.reset();
+        return watchInvalidated;
+      }
+      /**
+       * A repeated start notification refreshes the window instead of stacking:
+       * the server replaces its pending notification, so the latest deadline wins.
+       */
+      openWindow(type, maxDurationMs) {
+        debug2("open %s window for up to %dms", type, maxDurationMs);
+        const wasActive = this.isMaintenanceActive();
+        this.clearTimer(type);
+        const timer = setTimeout(() => {
+          debug2("%s window expired", type);
+          this.windows.delete(type);
+          if (!this.isMaintenanceActive()) {
+            this.restoreSocketTimeout();
+          }
+        }, maxDurationMs);
+        timer.unref?.();
+        this.windows.set(type, timer);
+        if (!wasActive) {
+          this.relaxTimeouts();
+        }
+      }
+      closeWindow(type) {
+        if (!this.windows.has(type)) {
+          return;
+        }
+        debug2("close %s window", type);
+        this.clearTimer(type);
+        this.windows.delete(type);
+        if (!this.isMaintenanceActive()) {
+          this.restoreSocketTimeout();
+        }
+      }
+      clearTimer(type) {
+        const timer = this.windows.get(type);
+        if (timer) {
+          clearTimeout(timer);
+        }
+      }
+      /**
+       * MOVING opens a relaxation window like the other notifications and, when
+       * the connection shape allows it, starts a Smart Client Handoff to the
+       * announced endpoint.
+       */
+      handleMoving(notification) {
+        this.openWindow(types_1.MaintenanceNotificationType.MOVING, notification.timeSeconds * 1e3 + exports2.MOVING_WINDOW_MARGIN_MS);
+        this.clearMovingReconnectTimer();
+        const graceMs = notification.timeSeconds * 1e3;
+        if (!notification.endpoint) {
+          this.scheduleEndpointlessHandoff(graceMs);
+          return;
+        }
+        if (this.isWritePaused()) {
+          debug2("a handoff is already in progress; ignoring MOVING");
+          return;
+        }
+        if (!this.connection.canHandoff()) {
+          debug2("connection does not support a handoff; relying on ordinary reconnect");
+          return;
+        }
+        void this.performHandoff(notification.endpoint, graceMs);
+      }
+      /**
+       * An endpointless MOVING asks the client to move back to its configured
+       * endpoint, whose DNS record is being repointed. Wait half the grace
+       * period (giving DNS time to flip) and then hand off proactively while
+       * the old endpoint is still serving, rather than waiting for the abrupt
+       * server-side close at the deadline. If the handoff cannot run or fails,
+       * that hard-close remains the backstop through the ordinary reconnect
+       * path.
+       */
+      scheduleEndpointlessHandoff(graceMs) {
+        const delayMs = Math.floor(graceMs / 2);
+        debug2("MOVING carries no endpoint; scheduling a handoff to the configured endpoint in %dms", delayMs);
+        const timer = setTimeout(() => {
+          this.movingReconnectTimer = null;
+          if (this.isWritePaused()) {
+            debug2("a handoff is already in progress; skipping the scheduled one");
+            return;
+          }
+          if (!this.connection.canHandoff()) {
+            debug2("connection does not support a handoff; relying on the server-side disconnect");
+            return;
+          }
+          const endpoint = this.connection.getConfiguredEndpoint();
+          if (!endpoint) {
+            debug2("no configured endpoint to hand off to; relying on the server-side disconnect");
+            return;
+          }
+          void this.performHandoff(endpoint, graceMs - delayMs);
+        }, delayMs);
+        timer.unref?.();
+        this.movingReconnectTimer = timer;
+      }
+      clearMovingReconnectTimer() {
+        if (this.movingReconnectTimer) {
+          clearTimeout(this.movingReconnectTimer);
+          this.movingReconnectTimer = null;
+        }
+      }
+      /**
+       * The sequential handoff: pause writes, connect the replacement and drain
+       * the old connection in parallel, then atomically adopt the replacement
+       * and replay the paused commands. On any failure the old connection keeps
+       * (or regains) ownership: writes resume if it is still healthy, and if it
+       * is gone, the close path has already cleared the pause so the ordinary
+       * reconnect replays the offline queue.
+       */
+      async performHandoff(endpoint, graceMs) {
+        let token;
+        try {
+          token = this.pauseWrites();
+        } catch {
+          return;
+        }
+        debug2("start connection handoff to %s:%d (grace %dms)", endpoint.host, endpoint.port, graceMs);
+        const candidatePromise = this.connection.createCandidate(endpoint);
+        try {
+          const [candidate] = await this.withGraceDeadline(Promise.all([candidatePromise, this.connection.waitForDrain()]), graceMs);
+          if (this.writePause !== token) {
+            throw new Error("Connection handoff was superseded by a reconnect");
+          }
+          this.connection.commitHandoff(candidate, endpoint);
+          this.closeWindow(types_1.MaintenanceNotificationType.MOVING);
+          this.resumeWrites(token);
+          debug2("connection handoff to %s:%d complete", endpoint.host, endpoint.port);
+        } catch (err) {
+          debug2("connection handoff failed: %s", err);
+          candidatePromise.then((candidate) => candidate.dispose(), () => {
+          });
+          this.resumeWrites(token);
+        }
+      }
+      withGraceDeadline(promise, graceMs) {
+        return new Promise((resolve, reject) => {
+          const timer = setTimeout(() => {
+            reject(new Error(`Connection handoff was not completed within ${graceMs}ms`));
+          }, graceMs);
+          timer.unref?.();
+          promise.then((value) => {
+            clearTimeout(timer);
+            resolve(value);
+          }, (err) => {
+            clearTimeout(timer);
+            reject(err);
+          });
+        });
+      }
+      /**
+       * Invoked when the first window opens. In-flight commands get their
+       * deadlines extended to the relaxed timeout (never shortened) and a
+       * pending socket timeout is re-armed with the relaxed value. New commands
+       * and future socket arms consult the timeout policies themselves.
+       */
+      relaxTimeouts() {
+        try {
+          const policy = this.commandTimeoutPolicy();
+          if (policy && typeof this.connection.options.commandTimeout === "number") {
+            this.connection.extendPendingCommandTimeouts(policy);
+          }
+          this.connection.rearmSocketTimeout();
+        } catch (err) {
+          debug2("failed to relax timeouts: %s", err);
+        }
+      }
+      /**
+       * Invoked when the last window closes. Existing commands keep the timeout
+       * assigned to them during maintenance, while a pending socket timeout is
+       * re-armed with the normal value.
+       */
+      restoreSocketTimeout() {
+        debug2("all windows closed; restoring normal socket timeout");
+        try {
+          this.connection.rearmSocketTimeout();
+        } catch (err) {
+          debug2("failed to restore socket timeout: %s", err);
+        }
+      }
+    };
+    exports2.default = MaintenanceManager;
+  }
+});
+
 // node_modules/ioredis/built/Redis.js
 var require_Redis = __commonJS({
   "node_modules/ioredis/built/Redis.js"(exports2) {
     "use strict";
+    var _a;
     Object.defineProperty(exports2, "__esModule", { value: true });
     var commands_1 = require_built();
     var events_1 = require("events");
+    var redis_errors_1 = require_redis_errors();
     var standard_as_callback_1 = require_built2();
     var cluster_1 = require_cluster();
     var Command_1 = require_Command();
+    var DataHandler_1 = require_DataHandler();
     var connectors_1 = require_connectors();
     var SentinelConnector_1 = require_SentinelConnector();
     var eventHandler = require_event_handler();
@@ -28540,35 +33114,77 @@ var require_Redis = __commonJS({
     var ScanStream_1 = require_ScanStream();
     var transaction_1 = require_transaction();
     var utils_1 = require_utils3();
+    var errors_1 = require_errors3();
     var tracing_1 = require_tracing();
     var applyMixin_1 = require_applyMixin();
     var Commander_1 = require_Commander();
     var lodash_1 = require_lodash();
+    var HimportCoordinator_1 = require_HimportCoordinator();
+    var MaintenanceManager_1 = require_MaintenanceManager();
+    var HimportCoordinator_2 = require_HimportCoordinator();
     var Deque = require_denque();
     var debug2 = (0, utils_1.Debug)("redis");
     var Redis2 = class _Redis extends Commander_1.default {
+      /**
+       * Create a Redis instance.
+       * This is the same as `new Redis()` but is included for compatibility with node-redis.
+       */
+      static createClient(...args) {
+        return new _Redis(...args);
+      }
       constructor(arg1, arg2, arg3) {
         super();
         this.status = "wait";
         this.isCluster = false;
+        this.maintenanceManager = null;
+        this.isMaintHandoffCandidate = false;
+        this.staleWatch = false;
         this.reconnectTimeout = null;
         this.connectionEpoch = 0;
         this.retryAttempts = 0;
         this.manuallyClosing = false;
+        this[_a] = false;
         this._autoPipelines = /* @__PURE__ */ new Map();
         this._runningAutoPipelines = /* @__PURE__ */ new Set();
         this.parseOptions(arg1, arg2, arg3);
+        this.maintConfiguredEndpoint = this.resolveMaintConfiguredEndpoint();
         events_1.EventEmitter.call(this);
+        this.options.himportFieldsets = (0, HimportCoordinator_2.cloneHimportFieldsets)(this.options.himportFieldsets);
+        if (this.options.himportFieldsets?.length) {
+          (0, HimportCoordinator_1.bindHimportCoordinator)(this, new HimportCoordinator_1.default(this.options.himportFieldsets), "standalone");
+        }
+        if (this.options.maintNotifications !== "disabled") {
+          const redis = this;
+          this.maintenanceManager = new MaintenanceManager_1.default({
+            get options() {
+              return redis.options;
+            },
+            extendPendingCommandTimeouts: (policy) => this.extendPendingCommandTimeouts(policy),
+            rearmSocketTimeout: () => this.rearmSocketTimeout(),
+            flushOfflineQueue: () => this.flushOfflineQueue(),
+            canHandoff: () => this.canHandoffConnection(),
+            getConfiguredEndpoint: () => this.getConfiguredEndpoint(),
+            createCandidate: (endpoint) => this.createCandidateConnection(endpoint),
+            waitForDrain: () => this.waitForCommandQueueToDrain(),
+            commitHandoff: (candidate, endpoint) => this.commitHandoff(candidate, endpoint)
+          });
+          this.on("close", () => {
+            if (this.maintenanceManager.handleConnectionClose(Boolean(this.condition?.watching))) {
+              this.staleWatch = true;
+            }
+          });
+        }
         this.resetCommandQueue();
         this.resetOfflineQueue();
         if (this.options.Connector) {
           this.connector = new this.options.Connector(this.options);
         } else if (this.options.sentinels) {
-          const sentinelConnector = new SentinelConnector_1.default(this.options);
-          sentinelConnector.emitter = this;
-          this.connector = sentinelConnector;
+          this.connector = new SentinelConnector_1.default(this.options);
         } else {
           this.connector = new connectors_1.StandaloneConnector(this.options);
+        }
+        if (this.connector instanceof SentinelConnector_1.default) {
+          this.connector.emitter = this;
         }
         if (this.options.scripts) {
           Object.entries(this.options.scripts).forEach(([name, definition]) => {
@@ -28580,13 +33196,6 @@ var require_Redis = __commonJS({
         } else {
           this.connect().catch(lodash_1.noop);
         }
-      }
-      /**
-       * Create a Redis instance.
-       * This is the same as `new Redis()` but is included for compatibility with node-redis.
-       */
-      static createClient(...args) {
-        return new _Redis(...args);
       }
       get autoPipelineQueueSize() {
         let queued = 0;
@@ -28621,13 +33230,21 @@ var require_Redis = __commonJS({
             reject(new Error("Redis is already connecting/connected"));
             return;
           }
+          if (this.status === "end") {
+            this.retryAttempts = 0;
+            this.manuallyClosing = false;
+          }
           this.connectionEpoch += 1;
           this.setStatus("connecting");
           const { options } = this;
           this.condition = {
-            select: options.db,
+            select: this.condition?.select ?? options.db,
             auth: options.username ? [options.username, options.password] : options.password,
-            subscriber: false
+            subscriber: false,
+            protocol: options.protocol,
+            replyMapping: options.protocol === 3 && options.replyMapping === "resp3" ? "resp3" : "legacy",
+            handshake: false,
+            watching: false
           };
           const _this = this;
           (0, standard_as_callback_1.default)(this.connector.connect(function(type, err) {
@@ -28658,7 +33275,7 @@ var require_Redis = __commonJS({
               }
             }
             if (stream.connecting) {
-              stream.once(CONNECT_EVENT, eventHandler.connectHandler(_this));
+              stream.once(CONNECT_EVENT, eventHandler.connectHandler(_this, () => _this.flushOfflineQueue()));
               if (options.connectTimeout) {
                 let connectTimeoutCleared = false;
                 stream.setTimeout(options.connectTimeout, function() {
@@ -28687,7 +33304,7 @@ var require_Redis = __commonJS({
               }
               process.nextTick(eventHandler.closeHandler(_this));
             } else {
-              process.nextTick(eventHandler.connectHandler(_this));
+              process.nextTick(eventHandler.connectHandler(_this, () => _this.flushOfflineQueue()));
             }
             if (!stream.destroyed) {
               stream.once("error", eventHandler.errorHandler(_this));
@@ -28721,7 +33338,11 @@ var require_Redis = __commonJS({
           clearTimeout(this.reconnectTimeout);
           this.reconnectTimeout = null;
         }
-        if (this.status === "wait") {
+        if (this.status === "reconnecting" && !reconnect) {
+          this.manuallyClosing = false;
+          this.setStatus("end");
+          this.flushQueue(new Error(utils_1.CONNECTION_CLOSED_ERROR_MSG));
+        } else if (this.status === "wait") {
           eventHandler.closeHandler(this)();
         } else {
           this.connector.disconnect();
@@ -28745,7 +33366,10 @@ var require_Redis = __commonJS({
        * ```
        */
       duplicate(override) {
-        return new _Redis({ ...this.options, ...override });
+        return new _Redis({
+          ...this.options,
+          ...override ?? {}
+        });
       }
       /**
        * Mode of the connection.
@@ -28754,8 +33378,7 @@ var require_Redis = __commonJS({
        * not in `"normal"` mode, certain commands are not allowed.
        */
       get mode() {
-        var _a;
-        return this.options.monitor ? "monitor" : ((_a = this.condition) === null || _a === void 0 ? void 0 : _a.subscriber) ? "subscriber" : "normal";
+        return this.options.monitor ? "monitor" : (0, utils_1.isResp2SubscriberMode)(this.condition) ? "subscriber" : "normal";
       }
       /**
        * Listen for all requests received by the server in real time.
@@ -28786,11 +33409,19 @@ var require_Redis = __commonJS({
       monitor(callback) {
         const monitorInstance = this.duplicate({
           monitor: true,
-          lazyConnect: false
+          lazyConnect: false,
+          himportFieldsets: void 0
         });
         return (0, standard_as_callback_1.default)(new Promise(function(resolve, reject) {
-          monitorInstance.once("error", reject);
+          let monitoring = false;
+          monitorInstance.once("error", (err) => {
+            if (!monitoring) {
+              monitorInstance.disconnect();
+            }
+            reject(err);
+          });
           monitorInstance.once("monitoring", function() {
+            monitoring = true;
             resolve(monitorInstance);
           });
         }), callback);
@@ -28813,7 +33444,7 @@ var require_Redis = __commonJS({
        * @ignore
        */
       sendCommand(command, stream) {
-        var _a, _b;
+        command.setReplyContext(this.condition ?? this.options);
         if (this.status === "wait") {
           this.connect().catch(lodash_1.noop);
         }
@@ -28821,15 +33452,39 @@ var require_Redis = __commonJS({
           command.reject(new Error(utils_1.CONNECTION_CLOSED_ERROR_MSG));
           return command.promise;
         }
-        if (((_a = this.condition) === null || _a === void 0 ? void 0 : _a.subscriber) && !Command_1.default.checkFlag("VALID_IN_SUBSCRIBER_MODE", command.name)) {
+        if ((0, utils_1.isResp2SubscriberMode)(this.condition) && !Command_1.default.checkFlag("VALID_IN_SUBSCRIBER_MODE", command.name)) {
           command.reject(new Error("Connection in subscriber mode, only subscriber commands may be used"));
           return command.promise;
         }
+        if (this.staleWatch && this.isStaleWatchTransaction(command, stream)) {
+          if (!stream || command.name.toLowerCase() === "exec") {
+            this.scrubStaleWatch();
+          }
+          command.reject(new errors_1.WatchError());
+          return command.promise;
+        }
         if (typeof this.options.commandTimeout === "number") {
-          command.setTimeout(this.options.commandTimeout);
+          const policy = this.maintenanceManager?.commandTimeoutPolicy();
+          if (policy) {
+            command.setTimeout(policy.timeout, policy.createTimeoutError);
+            command.extendTimeout(policy.timeout, policy.createTimeoutError);
+          } else {
+            command.setTimeout(this.options.commandTimeout);
+          }
+        }
+        if (!stream && this[HimportCoordinator_1.hasHimportCoordinator] && (0, HimportCoordinator_1.interceptHimportCommand)(this, command, this.status === "ready", () => {
+          this.sendCommand(command);
+        })) {
+          return command.promise;
         }
         const blockingTimeout = this.getBlockingTimeoutInMs(command);
-        let writable = this.status === "ready" || !stream && this.status === "connect" && (0, commands_1.exists)(command.name, { caseInsensitive: true }) && ((0, commands_1.hasFlag)(command.name, "loading", { nameCaseInsensitive: true }) || Command_1.default.checkFlag("HANDSHAKE_COMMANDS", command.name));
+        let writable = (
+          // While writes are paused for a connection handoff, every command is
+          // retained in the offline queue and replayed after the handoff settles.
+          !this.maintenanceManager?.isWritePaused() && (this.status === "ready" || // During handshake, only internal handshake commands may bypass the queue.
+          !stream && this.status === "connect" && this.condition?.handshake && (Command_1.default.checkFlag("HANDSHAKE_COMMANDS", command.name) || (0, HimportCoordinator_1.isInternalHimportCommand)(command)) || // Before ready, loading-safe commands remain writable after handshake.
+          !stream && this.status === "connect" && !this.condition?.handshake && (0, commands_1.exists)(command.name, { caseInsensitive: true }) && (0, commands_1.hasFlag)(command.name, "loading", { nameCaseInsensitive: true }))
+        );
         if (!this.stream) {
           writable = false;
         } else if (!this.stream.writable) {
@@ -28839,7 +33494,7 @@ var require_Redis = __commonJS({
         }
         if (!writable) {
           if (!this.options.enableOfflineQueue) {
-            command.reject(new Error("Stream isn't writeable and enableOfflineQueue options is false"));
+            command.reject(new Error(this.maintenanceManager?.isWritePaused() ? "Command cannot be queued during a connection handoff because enableOfflineQueue is false" : "Stream isn't writeable and enableOfflineQueue options is false"));
             return command.promise;
           }
           if (command.name === "quit" && this.offlineQueue.length === 0) {
@@ -28863,7 +33518,7 @@ var require_Redis = __commonJS({
           }
         } else {
           if (debug2.enabled) {
-            debug2("write command[%s]: %d -> %s(%o)", this._getDescription(), (_b = this.condition) === null || _b === void 0 ? void 0 : _b.select, command.name, command.args);
+            debug2("write command[%s]: %d -> %s(%o)", this._getDescription(), this.condition?.select, command.name, command.args);
           }
           if (stream) {
             if ("isPipeline" in stream && stream.isPipeline) {
@@ -28879,6 +33534,7 @@ var require_Redis = __commonJS({
             stream,
             select: this.condition.select
           });
+          this.trackWatchState(command);
           if (blockingTimeout !== void 0) {
             command.setBlockingTimeout(blockingTimeout);
           }
@@ -28889,12 +33545,21 @@ var require_Redis = __commonJS({
             this.setSocketTimeout();
           }
         }
-        if (command.name === "select" && (0, utils_1.isInt)(command.args[0])) {
+        if (command.name.toLowerCase() === "select" && (0, utils_1.isInt)(command.args[0])) {
           const db = parseInt(command.args[0], 10);
           if (this.condition.select !== db) {
+            const previousDb = this.condition.select;
             this.condition.select = db;
             this.emit("select", db);
             debug2("switch to db [%d]", this.condition.select);
+            const reject = command.reject;
+            command.reject = (err) => {
+              if (err instanceof redis_errors_1.ReplyError && this.condition.select === db) {
+                this.condition.select = previousDb;
+                debug2("select %d rejected, back to db [%d]", db, previousDb);
+              }
+              reject(err);
+            };
           }
         }
         if (!writable || command.isTraced) {
@@ -28903,8 +33568,53 @@ var require_Redis = __commonJS({
         command.isTraced = true;
         return (0, tracing_1.traceCommand)(() => command.promise, () => this._buildCommandContext(command));
       }
+      /**
+       * Whether this command belongs to a MULTI/EXEC transaction that must abort
+       * because its WATCH was invalidated by a connection handoff. A pipelined
+       * batch that wraps MULTI is matched command-by-command so the whole batch
+       * is rejected uniformly and nothing reaches the wire; standalone MULTI and
+       * EXEC cover the `multi({ pipeline: false })` flow.
+       */
+      isStaleWatchTransaction(command, stream) {
+        if (stream) {
+          return "isPipeline" in stream && Boolean(stream.containsMulti);
+        }
+        const name = command.name.toLowerCase();
+        return name === "multi" || name === "exec";
+      }
+      /**
+       * Clears an invalidated watch and sends UNWATCH so any watches established
+       * after the handoff are dropped too — a retried transaction starts from a
+       * pristine watch state.
+       */
+      scrubStaleWatch() {
+        this.staleWatch = false;
+        this.unwatch().catch(lodash_1.noop);
+      }
+      /**
+       * Mirrors the server-side watch state of the connection a written command
+       * leaves behind, so a handoff can tell whether it invalidates a WATCH.
+       */
+      trackWatchState(command) {
+        if (!this.condition) {
+          return;
+        }
+        switch (command.name.toLowerCase()) {
+          case "watch":
+            if (!command.inTransaction) {
+              this.condition.watching = true;
+            }
+            break;
+          case "unwatch":
+          case "exec":
+          case "discard":
+          case "reset":
+            this.condition.watching = false;
+            this.staleWatch = false;
+            break;
+        }
+      }
       getBlockingTimeoutInMs(command) {
-        var _a;
         if (!Command_1.default.checkFlag("BLOCKING_COMMANDS", command.name)) {
           return void 0;
         }
@@ -28915,7 +33625,7 @@ var require_Redis = __commonJS({
         const timeout = command.extractBlockingTimeout();
         if (typeof timeout === "number") {
           if (timeout > 0) {
-            return timeout + ((_a = this.options.blockingTimeoutGrace) !== null && _a !== void 0 ? _a : RedisOptions_1.DEFAULT_REDIS_OPTIONS.blockingTimeoutGrace);
+            return timeout + (this.options.blockingTimeoutGrace ?? RedisOptions_1.DEFAULT_REDIS_OPTIONS.blockingTimeoutGrace);
           }
           return configuredTimeout;
         }
@@ -28931,16 +33641,244 @@ var require_Redis = __commonJS({
         return void 0;
       }
       setSocketTimeout() {
-        this.socketTimeoutTimer = setTimeout(() => {
-          this.stream.destroy(new Error(`Socket timeout. Expecting data, but didn't receive any in ${this.options.socketTimeout}ms.`));
-          this.socketTimeoutTimer = void 0;
-        }, this.options.socketTimeout);
-        this.stream.once("data", () => {
+        const stream = this.stream;
+        this.armSocketTimeout();
+        stream.once("data", () => {
           clearTimeout(this.socketTimeoutTimer);
           this.socketTimeoutTimer = void 0;
           if (this.commandQueue.length === 0)
             return;
           this.setSocketTimeout();
+        });
+      }
+      /**
+       * Arms only the timer, deliberately without registering another "data"
+       * listener, so a pending timeout can be rescheduled (e.g. relaxed for
+       * maintenance) without stacking listeners in setSocketTimeout().
+       */
+      armSocketTimeout() {
+        const stream = this.stream;
+        const policy = this.maintenanceManager?.socketTimeoutPolicy() ?? null;
+        const timeout = policy ? policy.timeout : this.options.socketTimeout;
+        this.socketTimeoutTimer = setTimeout(() => {
+          stream.destroy(policy ? policy.createTimeoutError() : new Error(`Socket timeout. Expecting data, but didn't receive any in ${timeout}ms.`));
+          this.socketTimeoutTimer = void 0;
+        }, timeout);
+      }
+      /**
+       * Extends the deadline of every pending command (written or still queued)
+       * so none expires earlier than `timeout` from now. Driven by the
+       * maintenance manager when a maintenance window opens.
+       */
+      extendPendingCommandTimeouts({ timeout, createTimeoutError }) {
+        for (const item of this.commandQueue.toArray()) {
+          item.command.extendTimeout?.(timeout, createTimeoutError);
+        }
+        for (const item of this.offlineQueue.toArray()) {
+          item.command.extendTimeout?.(timeout, createTimeoutError);
+        }
+      }
+      /**
+       * Reschedules a pending socket timeout so the next arm picks up the
+       * current timeout policy. Driven by the maintenance manager when a
+       * maintenance window opens or the last one closes.
+       */
+      rearmSocketTimeout() {
+        if (this.socketTimeoutTimer === void 0) {
+          return;
+        }
+        clearTimeout(this.socketTimeoutTimer);
+        this.socketTimeoutTimer = void 0;
+        this.armSocketTimeout();
+      }
+      /**
+       * Replays the offline queue through sendCommand. Shared by the ready
+       * handler after a (re)connect and by the maintenance manager after a
+       * handoff write pause is resumed.
+       */
+      flushOfflineQueue() {
+        if (this.maintenanceManager?.isWritePaused() || this.offlineQueue.length === 0) {
+          return;
+        }
+        debug2("send %d commands in offline queue", this.offlineQueue.length);
+        const offlineQueue = this.offlineQueue;
+        this.resetOfflineQueue();
+        while (offlineQueue.length > 0) {
+          const item = offlineQueue.shift();
+          if (item.select !== this.condition.select && item.command.name !== "select") {
+            this.select(item.select).catch((err) => this.silentEmit("error", err));
+          }
+          this.sendCommand(item.command, item.stream);
+        }
+      }
+      /**
+       * Whether this connection's shape supports a Smart Client Handoff.
+       * Subscriber and monitor connections carry state a fresh candidate would
+       * lose, so they fall back to the ordinary reconnect path.
+       */
+      canHandoffConnection() {
+        return !this.isMaintHandoffCandidate && this.mode === "normal" && !this.condition?.subscriber;
+      }
+      /**
+       * The endpoint this client is configured against, used as the handoff
+       * target when an endpointless MOVING asks for a reconnect against the
+       * (re-resolved) configured address. Null for connections a handoff cannot
+       * be established for: socket paths, Sentinel, and custom connectors.
+       */
+      getConfiguredEndpoint() {
+        return this.maintConfiguredEndpoint;
+      }
+      /**
+       * Captures the standalone TCP endpoint supplied at construction time before
+       * a handoff can replace options.host and options.port with its destination.
+       */
+      resolveMaintConfiguredEndpoint() {
+        if (this.options.sentinels || this.options.Connector || "path" in this.options && this.options.path) {
+          return null;
+        }
+        const { host, port } = this.options;
+        if (typeof host !== "string" || typeof port !== "number") {
+          return null;
+        }
+        return { host, port };
+      }
+      /**
+       * Establishes a fully handshaken connection to the given endpoint through
+       * a temporary duplicate client. The temporary client keeps owning (and
+       * monitoring) the socket until `detachTransport()` is called at the
+       * adoption moment, so a failing candidate can never raise an unhandled
+       * error event. The temporary client never reconnects on its own.
+       */
+      async createCandidateConnection(endpoint) {
+        if (this.options.sentinels || this.options.Connector || "path" in this.options && this.options.path) {
+          throw new Error("Connection handoff is only supported for standalone TCP connections");
+        }
+        const candidate = this.duplicate({
+          host: endpoint.host,
+          port: endpoint.port,
+          // The candidate must land on the database the connection actually
+          // uses, which a runtime SELECT may have changed from options.db.
+          db: this.condition?.select ?? this.options.db,
+          lazyConnect: true,
+          retryStrategy: null,
+          reconnectOnError: null,
+          himportFieldsets: void 0
+        });
+        candidate.isMaintHandoffCandidate = true;
+        candidate.on("error", lodash_1.noop);
+        try {
+          await candidate.connect();
+        } catch (err) {
+          candidate.disconnect();
+          throw err;
+        }
+        return {
+          detachTransport: () => candidate.detachReadyTransport(),
+          dispose: () => {
+            if (candidate.status !== "end") {
+              candidate.disconnect();
+            }
+          }
+        };
+      }
+      /**
+       * Detaches this client's transport so another client can adopt it. Only a
+       * ready, idle connection in normal mode can be detached; afterwards this
+       * client is permanently ended and every listener it registered on the
+       * stream is removed.
+       */
+      detachReadyTransport() {
+        if (this.status !== "ready" || this.mode !== "normal" || this.commandQueue.length > 0 || this.offlineQueue.length > 0 || !this.condition || !this.dataHandler) {
+          throw new Error("Only a ready and idle candidate connection can be detached");
+        }
+        const transport = {
+          stream: this.stream,
+          connector: this.connector,
+          condition: this.condition,
+          dataHandler: this.dataHandler
+        };
+        this.maintenanceManager?.reset();
+        transport.stream.removeAllListeners("data");
+        transport.stream.removeAllListeners("error");
+        transport.stream.removeAllListeners("close");
+        if (this.socketTimeoutTimer !== void 0) {
+          clearTimeout(this.socketTimeoutTimer);
+          this.socketTimeoutTimer = void 0;
+        }
+        this.stream = void 0;
+        this.connector = void 0;
+        this.dataHandler = void 0;
+        this.manuallyClosing = true;
+        this.setStatus("end");
+        return transport;
+      }
+      /**
+       * Commits a handoff after validating the owner and the ready candidate.
+       * Validation precedes detachment so a rejected handoff leaves the candidate
+       * owned and disposable. Disposal and installation are synchronous; the
+       * offline queue is retained for replay once the caller resumes writes.
+       */
+      commitHandoff(candidate, endpoint) {
+        if (this.status !== "ready") {
+          throw new Error(`Cannot adopt a transport while the connection is "${this.status}"`);
+        }
+        if (this.commandQueue.length > 0) {
+          throw new Error("Cannot adopt a transport while commands are awaiting replies");
+        }
+        if (!this.canHandoffConnection()) {
+          throw new Error("Connection no longer supports a handoff");
+        }
+        const transport = candidate.detachTransport();
+        if (this.socketTimeoutTimer !== void 0) {
+          clearTimeout(this.socketTimeoutTimer);
+          this.socketTimeoutTimer = void 0;
+        }
+        this.stream.removeAllListeners("data");
+        this.stream.removeAllListeners("error");
+        this.stream.removeAllListeners("close");
+        this.stream.destroy();
+        debug2("adopt transport %s:%s (epoch %d)", endpoint.host, endpoint.port, this.connectionEpoch + 1);
+        if (this.condition?.watching) {
+          debug2("adopting a transport invalidates an active WATCH");
+          this.staleWatch = true;
+        }
+        this.stream = transport.stream;
+        this.connector = transport.connector;
+        this.condition = transport.condition;
+        if ("host" in this.options) {
+          this.options.host = endpoint.host;
+          this.options.port = endpoint.port;
+        }
+        this.connectionEpoch += 1;
+        (0, HimportCoordinator_1.getHimportBinding)(this)?.coordinator.beginSession(this);
+        this.dataHandler = transport.dataHandler;
+        transport.stream.once("error", eventHandler.errorHandler(this));
+        transport.stream.once("close", eventHandler.closeHandler(this));
+        this.dataHandler.rebind(this, this.maintenanceManager?.handle);
+      }
+      /**
+       * Resolves when every command written to the current connection has
+       * received its reply, or rejects when the connection closes first.
+       */
+      waitForCommandQueueToDrain() {
+        if (this.commandQueue.length === 0) {
+          return Promise.resolve();
+        }
+        return new Promise((resolve, reject) => {
+          const onDrained = () => {
+            cleanup();
+            resolve();
+          };
+          const onClose = () => {
+            cleanup();
+            reject(new Error("Connection closed while waiting for the command queue"));
+          };
+          const cleanup = () => {
+            this.removeListener(DataHandler_1.COMMAND_QUEUE_DRAINED, onDrained);
+            this.removeListener("close", onClose);
+          };
+          this.once(DataHandler_1.COMMAND_QUEUE_DRAINED, onDrained);
+          this.once("close", onClose);
         });
       }
       scanStream(options) {
@@ -29007,9 +33945,9 @@ var require_Redis = __commonJS({
        * @ignore
        */
       handleReconnection(err, item) {
-        var _a;
         let needReconnect = false;
-        if (this.options.reconnectOnError && !Command_1.default.checkFlag("IGNORE_RECONNECT_ON_ERROR", item.command.name)) {
+        const ignoreReconnectOnError = Command_1.default.checkFlag("IGNORE_RECONNECT_ON_ERROR", item.command.name) || this.condition?.handshake && Command_1.default.checkFlag("HANDSHAKE_COMMANDS", item.command.name);
+        if (this.options.reconnectOnError && !ignoreReconnectOnError) {
           needReconnect = this.options.reconnectOnError(err);
         }
         switch (needReconnect) {
@@ -29024,8 +33962,8 @@ var require_Redis = __commonJS({
             if (this.status !== "reconnecting") {
               this.disconnect(true);
             }
-            if (((_a = this.condition) === null || _a === void 0 ? void 0 : _a.select) !== item.select && item.command.name !== "select") {
-              this.select(item.select);
+            if (this.condition?.select !== item.select && item.command.name !== "select") {
+              this.select(item.select).catch((err2) => this.silentEmit("error", err2));
             }
             this.sendCommand(item.command);
             break;
@@ -29046,23 +33984,21 @@ var require_Redis = __commonJS({
         };
       }
       _buildCommandContext(command) {
-        var _a, _b, _c;
         const { address, port } = this._getServerAddress();
         return {
           command: command.name,
           args: (0, tracing_1.sanitizeArgs)(command.name, command.args),
-          database: (_c = (_b = (_a = this.condition) === null || _a === void 0 ? void 0 : _a.select) !== null && _b !== void 0 ? _b : this.options.db) !== null && _c !== void 0 ? _c : 0,
+          database: this.condition?.select ?? this.options.db ?? 0,
           serverAddress: address,
           serverPort: port
         };
       }
       _buildBatchContext(batchSize) {
-        var _a, _b, _c;
         const { address, port } = this._getServerAddress();
         return {
           batchMode: "MULTI",
           batchSize,
-          database: (_c = (_b = (_a = this.condition) === null || _a === void 0 ? void 0 : _a.select) !== null && _b !== void 0 ? _b : this.options.db) !== null && _c !== void 0 ? _c : 0,
+          database: this.condition?.select ?? this.options.db ?? 0,
           serverAddress: address,
           serverPort: port
         };
@@ -29122,6 +34058,9 @@ var require_Redis = __commonJS({
         }
         if (typeof options.db === "string") {
           options.db = parseInt(options.db, 10);
+        }
+        if (options.replyMapping === "resp3" && options.protocol !== 3) {
+          throw new Error('The "resp3" replyMapping is only supported with protocol 3');
         }
         this.options = (0, utils_1.resolveTLSProfile)(options);
       }
@@ -29211,6 +34150,7 @@ var require_Redis = __commonJS({
         }).catch(lodash_1.noop);
       }
     };
+    _a = HimportCoordinator_1.hasHimportCoordinator;
     Redis2.Cluster = cluster_1.default;
     Redis2.Command = Command_1.default;
     Redis2.defaultOptions = RedisOptions_1.DEFAULT_REDIS_OPTIONS;
@@ -29225,7 +34165,7 @@ var require_built3 = __commonJS({
   "node_modules/ioredis/built/index.js"(exports2, module2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
-    exports2.print = exports2.ReplyError = exports2.SentinelIterator = exports2.SentinelConnector = exports2.AbstractConnector = exports2.Pipeline = exports2.ScanStream = exports2.Command = exports2.Cluster = exports2.Redis = exports2.default = void 0;
+    exports2.print = exports2.ReplyError = exports2.SocketTimeoutDuringMaintenanceError = exports2.MaxRetriesPerRequestError = exports2.CommandTimeoutDuringMaintenanceError = exports2.WatchError = exports2.SentinelIterator = exports2.SentinelConnector = exports2.AbstractConnector = exports2.Pipeline = exports2.ScanStream = exports2.Command = exports2.Cluster = exports2.Redis = exports2.default = void 0;
     exports2 = module2.exports = require_Redis().default;
     var Redis_1 = require_Redis();
     Object.defineProperty(exports2, "default", { enumerable: true, get: function() {
@@ -29261,6 +34201,19 @@ var require_built3 = __commonJS({
     } });
     Object.defineProperty(exports2, "SentinelIterator", { enumerable: true, get: function() {
       return SentinelConnector_1.SentinelIterator;
+    } });
+    var errors_1 = require_errors3();
+    Object.defineProperty(exports2, "WatchError", { enumerable: true, get: function() {
+      return errors_1.WatchError;
+    } });
+    Object.defineProperty(exports2, "CommandTimeoutDuringMaintenanceError", { enumerable: true, get: function() {
+      return errors_1.CommandTimeoutDuringMaintenanceError;
+    } });
+    Object.defineProperty(exports2, "MaxRetriesPerRequestError", { enumerable: true, get: function() {
+      return errors_1.MaxRetriesPerRequestError;
+    } });
+    Object.defineProperty(exports2, "SocketTimeoutDuringMaintenanceError", { enumerable: true, get: function() {
+      return errors_1.SocketTimeoutDuringMaintenanceError;
     } });
     exports2.ReplyError = require_redis_errors().ReplyError;
     Object.defineProperty(exports2, "Promise", {
